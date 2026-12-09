@@ -1,0 +1,59 @@
+/* Theme tokens. Components use these names only; no raw colours, sizes or durations elsewhere. */
+:root {
+  --paper: #f4f6f9;
+  --sheet: #ffffff;
+  --ink: #0e1726;
+  --ink-2: #3b4559;
+  --muted: #6b7385;
+  --rule: #d9dee7;
+  --rule-strong: #b9c1cf;
+  --verified: #0b7a6e;
+  --verified-tint: #e3f2ef;
+  --caution: #a86a12;
+  --caution-tint: #f8eedc;
+  --error: #b3261e;
+  --error-tint: #f9e5e3;
+  --series-expl: #2f5d8a;
+  --series-prev: #c9783b;
+  --focus: #1f5fbf;
+
+  --font-ui: "IBM Plex Sans", system-ui, sans-serif;
+  --font-num: "IBM Plex Mono", ui-monospace, monospace;
+  --font-note: "IBM Plex Serif", Georgia, serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.25rem;
+  --leading: 1.5;
+  --leading-note: 1.65;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-s: 3px;
+  --radius-m: 6px;
+  --rail: 208px;
+  --measure: 72ch;
+  --content: 1120px;
+
+  --dur-quick: 160ms;
+  --dur-standard: 260ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-ui); font-size: var(--text-md); line-height: var(--leading); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+button { font: inherit; color: inherit; }
+table { border-collapse: collapse; width: 100%; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

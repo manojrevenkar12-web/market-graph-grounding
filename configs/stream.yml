@@ -1,0 +1,21 @@
+# The 60-day window run as production: users read explanations and flag some mistakes; reviewers diagnose flags;
+# fixes are mined from the diagnoses and shipped only through the regression gate.
+phase_split_day: 30          # learn on days 0-29, measure on days 30-59
+user_flag_rate: 0.40         # chance a reader flags an explanation that has a mistake
+user_false_flag: 0.01        # chance a reader flags a correct one (explanation, preview or link)
+page_views_per_day: 40       # Knowledge Graph company pages opened by analysts per day
+edge_flag_rate: 0.15         # chance an analyst flags a wrong link on a page they open
+missing_flag_rate: 0.05      # chance an analyst reports a material supplier missing from a page
+mining:
+  min_cases: 2               # a proposed end cue needs this many flagged cases
+  ngram: [2, 3]
+gate:
+  tolerance: 0.010           # a change may raise no error class by more than this (upper 95% bound, paired bootstrap)
+candidates:                  # changes proposed during the window
+  writer_fast:      {writer: fast}
+  writer_concise:   {prompt: concise}
+  extractor_fast:   {extractor: fast}
+  no_checker_frontier: {writer: frontier, checker: false}
+prompts:
+  default: {omission: 1.0, out_tokens: 1.0}
+  concise: {omission: 2.2, out_tokens: 0.7}

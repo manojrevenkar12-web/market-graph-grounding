@@ -1,0 +1,4882 @@
+{
+"C000": [
+{
+"company": "C134",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C010",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C150",
+"kind": "comp",
+"share": null
+}
+],
+"C001": [
+{
+"company": "C150",
+"kind": "supp",
+"share": 0.38
+},
+{
+"company": "C081",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C101",
+"kind": "comp",
+"share": null
+}
+],
+"C002": [
+{
+"company": "C000",
+"kind": "supp",
+"share": 0.35
+},
+{
+"company": "C272",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C022",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C172",
+"kind": "comp",
+"share": null
+}
+],
+"C003": [
+{
+"company": "C050",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C015",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C103",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C143",
+"kind": "comp",
+"share": null
+}
+],
+"C004": [
+{
+"company": "C044",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C164",
+"kind": "comp",
+"share": null
+}
+],
+"C005": [
+{
+"company": "C244",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C025",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C155",
+"kind": "comp",
+"share": null
+}
+],
+"C006": [
+{
+"company": "C086",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C196",
+"kind": "comp",
+"share": null
+}
+],
+"C007": [
+{
+"company": "C027",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C107",
+"kind": "comp",
+"share": null
+}
+],
+"C008": [
+{
+"company": "C048",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C138",
+"kind": "comp",
+"share": null
+}
+],
+"C009": [
+{
+"company": "C141",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C039",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C059",
+"kind": "comp",
+"share": null
+}
+],
+"C010": [
+{
+"company": "C214",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C254",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C000",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C030",
+"kind": "comp",
+"share": null
+}
+],
+"C011": [
+{
+"company": "C172",
+"kind": "supp",
+"share": 0.38
+},
+{
+"company": "C273",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C021",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C061",
+"kind": "comp",
+"share": null
+}
+],
+"C012": [
+{
+"company": "C042",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C262",
+"kind": "comp",
+"share": null
+}
+],
+"C013": [
+{
+"company": "C093",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C113",
+"kind": "comp",
+"share": null
+}
+],
+"C014": [
+{
+"company": "C134",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C154",
+"kind": "comp",
+"share": null
+}
+],
+"C015": [
+{
+"company": "C046",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C035",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C225",
+"kind": "comp",
+"share": null
+}
+],
+"C016": [
+{
+"company": "C036",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C236",
+"kind": "comp",
+"share": null
+}
+],
+"C017": [
+{
+"company": "C027",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C217",
+"kind": "comp",
+"share": null
+}
+],
+"C018": [
+{
+"company": "C111",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C132",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C097",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C128",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C208",
+"kind": "comp",
+"share": null
+}
+],
+"C019": [
+{
+"company": "C179",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C209",
+"kind": "comp",
+"share": null
+}
+],
+"C020": [
+{
+"company": "C154",
+"kind": "supp",
+"share": 0.37
+},
+{
+"company": "C030",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C100",
+"kind": "comp",
+"share": null
+}
+],
+"C021": [
+{
+"company": "C086",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C011",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C231",
+"kind": "comp",
+"share": null
+}
+],
+"C022": [
+{
+"company": "C150",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C002",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C212",
+"kind": "comp",
+"share": null
+}
+],
+"C023": [
+{
+"company": "C155",
+"kind": "supp",
+"share": 0.26
+},
+{
+"company": "C280",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C145",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C093",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C123",
+"kind": "comp",
+"share": null
+}
+],
+"C024": [
+{
+"company": "C074",
+"kind": "comp",
+"share": null
+}
+],
+"C025": [
+{
+"company": "C005",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C135",
+"kind": "comp",
+"share": null
+}
+],
+"C026": [
+{
+"company": "C065",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C235",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C136",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C266",
+"kind": "comp",
+"share": null
+}
+],
+"C027": [
+{
+"company": "C007",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C017",
+"kind": "comp",
+"share": null
+}
+],
+"C028": [
+{
+"company": "C057",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C052",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C118",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C248",
+"kind": "comp",
+"share": null
+}
+],
+"C029": [
+{
+"company": "C099",
+"kind": "comp",
+"share": null
+}
+],
+"C030": [
+{
+"company": "C134",
+"kind": "supp",
+"share": 0.25
+},
+{
+"company": "C010",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C020",
+"kind": "comp",
+"share": null
+}
+],
+"C031": [
+{
+"company": "C060",
+"kind": "supp",
+"share": 0.37
+},
+{
+"company": "C016",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C101",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C131",
+"kind": "comp",
+"share": null
+}
+],
+"C032": [
+{
+"company": "C162",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C192",
+"kind": "comp",
+"share": null
+}
+],
+"C033": [
+{
+"company": "C063",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C093",
+"kind": "comp",
+"share": null
+}
+],
+"C034": [
+{
+"company": "C104",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C234",
+"kind": "comp",
+"share": null
+}
+],
+"C035": [
+{
+"company": "C056",
+"kind": "supp",
+"share": 0.38
+},
+{
+"company": "C015",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C195",
+"kind": "comp",
+"share": null
+}
+],
+"C036": [
+{
+"company": "C105",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C283",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C016",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C066",
+"kind": "comp",
+"share": null
+}
+],
+"C037": [
+{
+"company": "C067",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C147",
+"kind": "comp",
+"share": null
+}
+],
+"C038": [
+{
+"company": "C011",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C068",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C128",
+"kind": "comp",
+"share": null
+}
+],
+"C039": [
+{
+"company": "C021",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C201",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C009",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C089",
+"kind": "comp",
+"share": null
+}
+],
+"C040": [
+{
+"company": "C120",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C220",
+"kind": "comp",
+"share": null
+}
+],
+"C041": [
+{
+"company": "C122",
+"kind": "supp",
+"share": 0.26
+},
+{
+"company": "C030",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C091",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C171",
+"kind": "comp",
+"share": null
+}
+],
+"C042": [
+{
+"company": "C012",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C242",
+"kind": "comp",
+"share": null
+}
+],
+"C043": [
+{
+"company": "C204",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C223",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C253",
+"kind": "comp",
+"share": null
+}
+],
+"C044": [
+{
+"company": "C106",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C004",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C094",
+"kind": "comp",
+"share": null
+}
+],
+"C045": [
+{
+"company": "C226",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C115",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C297",
+"kind": "comp",
+"share": null
+}
+],
+"C046": [
+{
+"company": "C106",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C256",
+"kind": "comp",
+"share": null
+}
+],
+"C047": [
+{
+"company": "C057",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C267",
+"kind": "comp",
+"share": null
+}
+],
+"C048": [
+{
+"company": "C147",
+"kind": "supp",
+"share": 0.39
+},
+{
+"company": "C027",
+"kind": "supp",
+"share": 0.35
+},
+{
+"company": "C008",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C168",
+"kind": "comp",
+"share": null
+}
+],
+"C049": [
+{
+"company": "C191",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C089",
+"kind": "comp",
+"share": null
+}
+],
+"C050": [
+{
+"company": "C090",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C160",
+"kind": "comp",
+"share": null
+}
+],
+"C051": [
+{
+"company": "C000",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C131",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C191",
+"kind": "comp",
+"share": null
+}
+],
+"C052": [
+{
+"company": "C092",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C232",
+"kind": "comp",
+"share": null
+}
+],
+"C053": [
+{
+"company": "C024",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C220",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C294",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C143",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C183",
+"kind": "comp",
+"share": null
+}
+],
+"C054": [
+{
+"company": "C293",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C136",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C064",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C114",
+"kind": "comp",
+"share": null
+}
+],
+"C055": [
+{
+"company": "C125",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C225",
+"kind": "comp",
+"share": null
+}
+],
+"C056": [
+{
+"company": "C290",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C195",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C186",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C196",
+"kind": "comp",
+"share": null
+}
+],
+"C057": [
+{
+"company": "C047",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C087",
+"kind": "comp",
+"share": null
+}
+],
+"C058": [
+{
+"company": "C081",
+"kind": "supp",
+"share": 0.37
+},
+{
+"company": "C012",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C087",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C138",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C198",
+"kind": "comp",
+"share": null
+}
+],
+"C059": [
+{
+"company": "C071",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C009",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C209",
+"kind": "comp",
+"share": null
+}
+],
+"C060": [
+{
+"company": "C080",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C100",
+"kind": "comp",
+"share": null
+}
+],
+"C061": [
+{
+"company": "C050",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C252",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C288",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C011",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C071",
+"kind": "comp",
+"share": null
+}
+],
+"C062": [
+{
+"company": "C140",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C132",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C212",
+"kind": "comp",
+"share": null
+}
+],
+"C063": [
+{
+"company": "C033",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C193",
+"kind": "comp",
+"share": null
+}
+],
+"C064": [
+{
+"company": "C054",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C124",
+"kind": "comp",
+"share": null
+}
+],
+"C065": [
+{
+"company": "C296",
+"kind": "comp",
+"share": null
+}
+],
+"C066": [
+{
+"company": "C035",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C065",
+"kind": "supp",
+"share": 0.25
+},
+{
+"company": "C205",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C036",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C206",
+"kind": "comp",
+"share": null
+}
+],
+"C067": [
+{
+"company": "C037",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C097",
+"kind": "comp",
+"share": null
+}
+],
+"C068": [
+{
+"company": "C107",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C038",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C248",
+"kind": "comp",
+"share": null
+}
+],
+"C069": [
+{
+"company": "C149",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C291",
+"kind": "comp",
+"share": null
+}
+],
+"C070": [
+{
+"company": "C140",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C160",
+"kind": "comp",
+"share": null
+}
+],
+"C071": [
+{
+"company": "C061",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C231",
+"kind": "comp",
+"share": null
+}
+],
+"C072": [
+{
+"company": "C092",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C273",
+"kind": "comp",
+"share": null
+}
+],
+"C073": [
+{
+"company": "C064",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C103",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C263",
+"kind": "comp",
+"share": null
+}
+],
+"C074": [
+{
+"company": "C006",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C024",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C154",
+"kind": "comp",
+"share": null
+}
+],
+"C075": [
+{
+"company": "C174",
+"kind": "supp",
+"share": 0.26
+},
+{
+"company": "C194",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C115",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C145",
+"kind": "comp",
+"share": null
+}
+],
+"C076": [
+{
+"company": "C146",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C156",
+"kind": "comp",
+"share": null
+}
+],
+"C077": [
+{
+"company": "C087",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C197",
+"kind": "comp",
+"share": null
+}
+],
+"C078": [
+{
+"company": "C248",
+"kind": "comp",
+"share": null
+}
+],
+"C079": [
+{
+"company": "C151",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C099",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C159",
+"kind": "comp",
+"share": null
+}
+],
+"C080": [
+{
+"company": "C060",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C170",
+"kind": "comp",
+"share": null
+}
+],
+"C081": [
+{
+"company": "C072",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C001",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C261",
+"kind": "comp",
+"share": null
+}
+],
+"C082": [
+{
+"company": "C262",
+"kind": "comp",
+"share": null
+}
+],
+"C083": [
+{
+"company": "C244",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C123",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C263",
+"kind": "comp",
+"share": null
+}
+],
+"C084": [
+{
+"company": "C006",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C104",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C287",
+"kind": "comp",
+"share": null
+}
+],
+"C085": [
+{
+"company": "C086",
+"kind": "supp",
+"share": 0.4
+},
+{
+"company": "C284",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C280",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C289",
+"kind": "comp",
+"share": null
+}
+],
+"C086": [
+{
+"company": "C006",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C216",
+"kind": "comp",
+"share": null
+}
+],
+"C087": [
+{
+"company": "C027",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C057",
+"kind": "comp",
+"share": null
+}
+],
+"C088": [
+{
+"company": "C102",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C007",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C270",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C278",
+"kind": "comp",
+"share": null
+}
+],
+"C089": [
+{
+"company": "C039",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C049",
+"kind": "comp",
+"share": null
+}
+],
+"C090": [
+{
+"company": "C024",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C104",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C050",
+"kind": "comp",
+"share": null
+}
+],
+"C091": [
+{
+"company": "C273",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C041",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C151",
+"kind": "comp",
+"share": null
+}
+],
+"C092": [
+{
+"company": "C052",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C072",
+"kind": "comp",
+"share": null
+}
+],
+"C093": [
+{
+"company": "C289",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C100",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C215",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C013",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C023",
+"kind": "comp",
+"share": null
+}
+],
+"C094": [
+{
+"company": "C044",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C194",
+"kind": "comp",
+"share": null
+}
+],
+"C095": [
+{
+"company": "C104",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C014",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C234",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C255",
+"kind": "comp",
+"share": null
+}
+],
+"C096": [
+{
+"company": "C146",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C176",
+"kind": "comp",
+"share": null
+}
+],
+"C097": [
+{
+"company": "C067",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C117",
+"kind": "comp",
+"share": null
+}
+],
+"C098": [
+{
+"company": "C102",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C231",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C077",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C277",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C298",
+"kind": "comp",
+"share": null
+}
+],
+"C099": [
+{
+"company": "C151",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C029",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C079",
+"kind": "comp",
+"share": null
+}
+],
+"C100": [
+{
+"company": "C020",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C060",
+"kind": "comp",
+"share": null
+}
+],
+"C101": [
+{
+"company": "C066",
+"kind": "supp",
+"share": 0.39
+},
+{
+"company": "C146",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C036",
+"kind": "supp",
+"share": 0.26
+},
+{
+"company": "C160",
+"kind": "supp",
+"share": 0.25
+},
+{
+"company": "C001",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C031",
+"kind": "comp",
+"share": null
+}
+],
+"C102": [
+{
+"company": "C112",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C122",
+"kind": "comp",
+"share": null
+}
+],
+"C103": [
+{
+"company": "C297",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C003",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C073",
+"kind": "comp",
+"share": null
+}
+],
+"C104": [
+{
+"company": "C236",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C076",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C034",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C084",
+"kind": "comp",
+"share": null
+}
+],
+"C105": [
+{
+"company": "C226",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C255",
+"kind": "comp",
+"share": null
+}
+],
+"C106": [
+{
+"company": "C046",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C275",
+"kind": "comp",
+"share": null
+}
+],
+"C107": [
+{
+"company": "C007",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C167",
+"kind": "comp",
+"share": null
+}
+],
+"C108": [
+{
+"company": "C021",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C161",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C111",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C198",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C238",
+"kind": "comp",
+"share": null
+}
+],
+"C109": [
+{
+"company": "C139",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C219",
+"kind": "comp",
+"share": null
+}
+],
+"C110": [
+{
+"company": "C054",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C160",
+"kind": "comp",
+"share": null
+}
+],
+"C111": [
+{
+"company": "C121",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C171",
+"kind": "comp",
+"share": null
+}
+],
+"C112": [
+{
+"company": "C102",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C132",
+"kind": "comp",
+"share": null
+}
+],
+"C113": [
+{
+"company": "C060",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C125",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C013",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C153",
+"kind": "comp",
+"share": null
+}
+],
+"C114": [
+{
+"company": "C246",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C054",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C287",
+"kind": "comp",
+"share": null
+}
+],
+"C115": [
+{
+"company": "C045",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C075",
+"kind": "comp",
+"share": null
+}
+],
+"C116": [
+{
+"company": "C245",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C296",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C136",
+"kind": "comp",
+"share": null
+}
+],
+"C117": [
+{
+"company": "C097",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C187",
+"kind": "comp",
+"share": null
+}
+],
+"C118": [
+{
+"company": "C282",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C161",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C028",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C168",
+"kind": "comp",
+"share": null
+}
+],
+"C119": [
+{
+"company": "C009",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C229",
+"kind": "comp",
+"share": null
+}
+],
+"C120": [
+{
+"company": "C040",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C170",
+"kind": "comp",
+"share": null
+}
+],
+"C121": [
+{
+"company": "C182",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C192",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C052",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C111",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C191",
+"kind": "comp",
+"share": null
+}
+],
+"C122": [
+{
+"company": "C102",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C132",
+"kind": "comp",
+"share": null
+}
+],
+"C123": [
+{
+"company": "C095",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C023",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C033",
+"kind": "comp",
+"share": null
+}
+],
+"C124": [
+{
+"company": "C066",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C064",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C144",
+"kind": "comp",
+"share": null
+}
+],
+"C125": [
+{
+"company": "C146",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C055",
+"kind": "comp",
+"share": null
+}
+],
+"C126": [
+{
+"company": "C115",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C146",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C281",
+"kind": "comp",
+"share": null
+}
+],
+"C127": [
+{
+"company": "C177",
+"kind": "comp",
+"share": null
+}
+],
+"C128": [
+{
+"company": "C007",
+"kind": "supp",
+"share": 0.38
+},
+{
+"company": "C067",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C018",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C038",
+"kind": "comp",
+"share": null
+}
+],
+"C129": [
+{
+"company": "C031",
+"kind": "supp",
+"share": 0.35
+},
+{
+"company": "C089",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C169",
+"kind": "comp",
+"share": null
+}
+],
+"C130": [
+{
+"company": "C190",
+"kind": "comp",
+"share": null
+}
+],
+"C131": [
+{
+"company": "C242",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C122",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C030",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C046",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C236",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C001",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C031",
+"kind": "comp",
+"share": null
+}
+],
+"C132": [
+{
+"company": "C062",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C112",
+"kind": "comp",
+"share": null
+}
+],
+"C133": [
+{
+"company": "C240",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C120",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C265",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C210",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C103",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C123",
+"kind": "comp",
+"share": null
+}
+],
+"C134": [
+{
+"company": "C014",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C224",
+"kind": "comp",
+"share": null
+}
+],
+"C135": [
+{
+"company": "C036",
+"kind": "supp",
+"share": 0.39
+},
+{
+"company": "C196",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C275",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C266",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C025",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C165",
+"kind": "comp",
+"share": null
+}
+],
+"C136": [
+{
+"company": "C280",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C026",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C116",
+"kind": "comp",
+"share": null
+}
+],
+"C137": [
+{
+"company": "C227",
+"kind": "comp",
+"share": null
+}
+],
+"C138": [
+{
+"company": "C237",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C067",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C112",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C008",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C058",
+"kind": "comp",
+"share": null
+}
+],
+"C139": [
+{
+"company": "C101",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C109",
+"kind": "comp",
+"share": null
+}
+],
+"C140": [
+{
+"company": "C070",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C160",
+"kind": "comp",
+"share": null
+}
+],
+"C141": [
+{
+"company": "C136",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C192",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C272",
+"kind": "supp",
+"share": 0.26
+},
+{
+"company": "C031",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C231",
+"kind": "comp",
+"share": null
+}
+],
+"C142": [
+{
+"company": "C192",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C202",
+"kind": "comp",
+"share": null
+}
+],
+"C143": [
+{
+"company": "C044",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C154",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C003",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C053",
+"kind": "comp",
+"share": null
+}
+],
+"C144": [
+{
+"company": "C281",
+"kind": "supp",
+"share": 0.35
+},
+{
+"company": "C124",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C154",
+"kind": "comp",
+"share": null
+}
+],
+"C145": [
+{
+"company": "C075",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C155",
+"kind": "comp",
+"share": null
+}
+],
+"C146": [
+{
+"company": "C076",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C096",
+"kind": "comp",
+"share": null
+}
+],
+"C147": [
+{
+"company": "C037",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C097",
+"kind": "comp",
+"share": null
+}
+],
+"C148": [
+{
+"company": "C001",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C262",
+"kind": "supp",
+"share": 0.31
+},
+{
+"company": "C237",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C087",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C208",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C270",
+"kind": "comp",
+"share": null
+}
+],
+"C149": [
+{
+"company": "C171",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C251",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C009",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C069",
+"kind": "comp",
+"share": null
+}
+],
+"C150": [
+{
+"company": "C000",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C210",
+"kind": "comp",
+"share": null
+}
+],
+"C151": [
+{
+"company": "C176",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C110",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C061",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C091",
+"kind": "comp",
+"share": null
+}
+],
+"C152": [
+{
+"company": "C202",
+"kind": "comp",
+"share": null
+}
+],
+"C153": [
+{
+"company": "C034",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C230",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C113",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C274",
+"kind": "comp",
+"share": null
+}
+],
+"C154": [
+{
+"company": "C014",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C054",
+"kind": "comp",
+"share": null
+}
+],
+"C155": [
+{
+"company": "C164",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C005",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C145",
+"kind": "comp",
+"share": null
+}
+],
+"C156": [
+{
+"company": "C135",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C289",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C076",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C176",
+"kind": "comp",
+"share": null
+}
+],
+"C157": [
+{
+"company": "C037",
+"kind": "comp",
+"share": null
+}
+],
+"C158": [
+{
+"company": "C197",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C072",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C008",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C138",
+"kind": "comp",
+"share": null
+}
+],
+"C159": [
+{
+"company": "C079",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C149",
+"kind": "comp",
+"share": null
+}
+],
+"C160": [
+{
+"company": "C050",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C070",
+"kind": "comp",
+"share": null
+}
+],
+"C161": [
+{
+"company": "C062",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C031",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C201",
+"kind": "comp",
+"share": null
+}
+],
+"C162": [
+{
+"company": "C100",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C032",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C132",
+"kind": "comp",
+"share": null
+}
+],
+"C163": [
+{
+"company": "C235",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C234",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C033",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C143",
+"kind": "comp",
+"share": null
+}
+],
+"C164": [
+{
+"company": "C279",
+"kind": "supp",
+"share": 0.31
+},
+{
+"company": "C156",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C004",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C044",
+"kind": "comp",
+"share": null
+}
+],
+"C165": [
+{
+"company": "C135",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C195",
+"kind": "comp",
+"share": null
+}
+],
+"C166": [
+{
+"company": "C146",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C176",
+"kind": "comp",
+"share": null
+}
+],
+"C167": [
+{
+"company": "C107",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C177",
+"kind": "comp",
+"share": null
+}
+],
+"C168": [
+{
+"company": "C048",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C118",
+"kind": "comp",
+"share": null
+}
+],
+"C169": [
+{
+"company": "C261",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C079",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C129",
+"kind": "comp",
+"share": null
+}
+],
+"C170": [
+{
+"company": "C030",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C080",
+"kind": "comp",
+"share": null
+}
+],
+"C171": [
+{
+"company": "C041",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C091",
+"kind": "comp",
+"share": null
+}
+],
+"C172": [
+{
+"company": "C160",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C020",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C200",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C002",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C092",
+"kind": "comp",
+"share": null
+}
+],
+"C173": [
+{
+"company": "C080",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C065",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C103",
+"kind": "comp",
+"share": null
+}
+],
+"C174": [
+{
+"company": "C126",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C194",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C204",
+"kind": "comp",
+"share": null
+}
+],
+"C175": [
+{
+"company": "C283",
+"kind": "comp",
+"share": null
+}
+],
+"C176": [
+{
+"company": "C096",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C156",
+"kind": "comp",
+"share": null
+}
+],
+"C177": [
+{
+"company": "C067",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C087",
+"kind": "comp",
+"share": null
+}
+],
+"C178": [
+{
+"company": "C217",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C227",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C187",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C298",
+"kind": "comp",
+"share": null
+}
+],
+"C179": [
+{
+"company": "C181",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C019",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C089",
+"kind": "comp",
+"share": null
+}
+],
+"C180": [
+{
+"company": "C134",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C120",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C240",
+"kind": "comp",
+"share": null
+}
+],
+"C181": [
+{
+"company": "C180",
+"kind": "supp",
+"share": 0.31
+},
+{
+"company": "C132",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C246",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C061",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C261",
+"kind": "comp",
+"share": null
+}
+],
+"C182": [
+{
+"company": "C040",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C212",
+"kind": "comp",
+"share": null
+}
+],
+"C183": [
+{
+"company": "C215",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C125",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C271",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C053",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C263",
+"kind": "comp",
+"share": null
+}
+],
+"C184": [
+{
+"company": "C004",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C194",
+"kind": "comp",
+"share": null
+}
+],
+"C185": [
+{
+"company": "C264",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C145",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C280",
+"kind": "comp",
+"share": null
+}
+],
+"C186": [
+{
+"company": "C290",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C056",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C176",
+"kind": "comp",
+"share": null
+}
+],
+"C187": [
+{
+"company": "C117",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C217",
+"kind": "comp",
+"share": null
+}
+],
+"C188": [
+{
+"company": "C121",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C157",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C277",
+"kind": "comp",
+"share": null
+}
+],
+"C189": [
+{
+"company": "C231",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C021",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C249",
+"kind": "comp",
+"share": null
+}
+],
+"C190": [
+{
+"company": "C120",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C130",
+"kind": "comp",
+"share": null
+}
+],
+"C191": [
+{
+"company": "C170",
+"kind": "supp",
+"share": 0.26
+},
+{
+"company": "C162",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C190",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C051",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C121",
+"kind": "comp",
+"share": null
+}
+],
+"C192": [
+{
+"company": "C032",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C142",
+"kind": "comp",
+"share": null
+}
+],
+"C193": [
+{
+"company": "C120",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C283",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C063",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C163",
+"kind": "comp",
+"share": null
+}
+],
+"C194": [
+{
+"company": "C126",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C094",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C174",
+"kind": "comp",
+"share": null
+}
+],
+"C195": [
+{
+"company": "C184",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C035",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C165",
+"kind": "comp",
+"share": null
+}
+],
+"C196": [
+{
+"company": "C006",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C056",
+"kind": "comp",
+"share": null
+}
+],
+"C197": [
+{
+"company": "C057",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C077",
+"kind": "comp",
+"share": null
+}
+],
+"C198": [
+{
+"company": "C137",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C171",
+"kind": "supp",
+"share": 0.29
+},
+{
+"company": "C038",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C058",
+"kind": "comp",
+"share": null
+}
+],
+"C199": [
+{
+"company": "C191",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C211",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C099",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C209",
+"kind": "comp",
+"share": null
+}
+],
+"C200": [
+{
+"company": "C084",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C154",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C190",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C288",
+"kind": "comp",
+"share": null
+}
+],
+"C201": [
+{
+"company": "C226",
+"kind": "supp",
+"share": 0.39
+},
+{
+"company": "C262",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C121",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C161",
+"kind": "comp",
+"share": null
+}
+],
+"C202": [
+{
+"company": "C230",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C032",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C122",
+"kind": "comp",
+"share": null
+}
+],
+"C203": [
+{
+"company": "C053",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C123",
+"kind": "comp",
+"share": null
+}
+],
+"C204": [
+{
+"company": "C044",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C074",
+"kind": "comp",
+"share": null
+}
+],
+"C205": [
+{
+"company": "C255",
+"kind": "comp",
+"share": null
+}
+],
+"C206": [
+{
+"company": "C105",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C066",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C166",
+"kind": "comp",
+"share": null
+}
+],
+"C207": [
+{
+"company": "C087",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C177",
+"kind": "comp",
+"share": null
+}
+],
+"C208": [
+{
+"company": "C299",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C018",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C148",
+"kind": "comp",
+"share": null
+}
+],
+"C209": [
+{
+"company": "C019",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C059",
+"kind": "comp",
+"share": null
+}
+],
+"C210": [
+{
+"company": "C150",
+"kind": "comp",
+"share": null
+}
+],
+"C211": [
+{
+"company": "C060",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C101",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C131",
+"kind": "comp",
+"share": null
+}
+],
+"C212": [
+{
+"company": "C140",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C022",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C062",
+"kind": "comp",
+"share": null
+}
+],
+"C213": [
+{
+"company": "C114",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C013",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C033",
+"kind": "comp",
+"share": null
+}
+],
+"C214": [
+{
+"company": "C154",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C174",
+"kind": "comp",
+"share": null
+}
+],
+"C215": [
+{
+"company": "C115",
+"kind": "comp",
+"share": null
+}
+],
+"C216": [
+{
+"company": "C225",
+"kind": "supp",
+"share": 0.25
+},
+{
+"company": "C045",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C006",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C086",
+"kind": "comp",
+"share": null
+}
+],
+"C217": [
+{
+"company": "C017",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C067",
+"kind": "comp",
+"share": null
+}
+],
+"C218": [
+{
+"company": "C127",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C217",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C181",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C041",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C067",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C118",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C138",
+"kind": "comp",
+"share": null
+}
+],
+"C219": [
+{
+"company": "C089",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C109",
+"kind": "comp",
+"share": null
+}
+],
+"C220": [
+{
+"company": "C020",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C040",
+"kind": "comp",
+"share": null
+}
+],
+"C221": [
+{
+"company": "C031",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C101",
+"kind": "comp",
+"share": null
+}
+],
+"C222": [
+{
+"company": "C172",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C242",
+"kind": "comp",
+"share": null
+}
+],
+"C223": [
+{
+"company": "C030",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C165",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C004",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C013",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C043",
+"kind": "comp",
+"share": null
+}
+],
+"C224": [
+{
+"company": "C134",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C244",
+"kind": "comp",
+"share": null
+}
+],
+"C225": [
+{
+"company": "C015",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C055",
+"kind": "comp",
+"share": null
+}
+],
+"C226": [
+{
+"company": "C280",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C096",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C196",
+"kind": "comp",
+"share": null
+}
+],
+"C227": [
+{
+"company": "C007",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C017",
+"kind": "comp",
+"share": null
+}
+],
+"C228": [
+{
+"company": "C017",
+"kind": "supp",
+"share": 0.23
+},
+{
+"company": "C058",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C270",
+"kind": "comp",
+"share": null
+}
+],
+"C229": [
+{
+"company": "C091",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C039",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C119",
+"kind": "comp",
+"share": null
+}
+],
+"C230": [
+{
+"company": "C060",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C276",
+"kind": "comp",
+"share": null
+}
+],
+"C231": [
+{
+"company": "C222",
+"kind": "supp",
+"share": 0.23
+},
+{
+"company": "C042",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C021",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C071",
+"kind": "comp",
+"share": null
+}
+],
+"C232": [
+{
+"company": "C002",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C052",
+"kind": "comp",
+"share": null
+}
+],
+"C233": [
+{
+"company": "C225",
+"kind": "supp",
+"share": 0.4
+},
+{
+"company": "C220",
+"kind": "supp",
+"share": 0.31
+},
+{
+"company": "C105",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C093",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C203",
+"kind": "comp",
+"share": null
+}
+],
+"C234": [
+{
+"company": "C034",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C154",
+"kind": "comp",
+"share": null
+}
+],
+"C235": [
+{
+"company": "C025",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C075",
+"kind": "comp",
+"share": null
+}
+],
+"C236": [
+{
+"company": "C255",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C016",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C186",
+"kind": "comp",
+"share": null
+}
+],
+"C237": [
+{
+"company": "C227",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C257",
+"kind": "comp",
+"share": null
+}
+],
+"C238": [
+{
+"company": "C037",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C131",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C187",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C241",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C108",
+"kind": "comp",
+"share": null
+}
+],
+"C239": [
+{
+"company": "C201",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C059",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C259",
+"kind": "comp",
+"share": null
+}
+],
+"C240": [
+{
+"company": "C180",
+"kind": "comp",
+"share": null
+}
+],
+"C241": [
+{
+"company": "C293",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C142",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C252",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C121",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C191",
+"kind": "comp",
+"share": null
+}
+],
+"C242": [
+{
+"company": "C042",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C222",
+"kind": "comp",
+"share": null
+}
+],
+"C243": [
+{
+"company": "C124",
+"kind": "supp",
+"share": 0.37
+},
+{
+"company": "C085",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C093",
+"kind": "comp",
+"share": null
+}
+],
+"C244": [
+{
+"company": "C074",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C104",
+"kind": "comp",
+"share": null
+}
+],
+"C245": [
+{
+"company": "C144",
+"kind": "supp",
+"share": 0.36
+},
+{
+"company": "C035",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C055",
+"kind": "comp",
+"share": null
+}
+],
+"C246": [
+{
+"company": "C145",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C016",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C066",
+"kind": "comp",
+"share": null
+}
+],
+"C247": [
+{
+"company": "C057",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C187",
+"kind": "comp",
+"share": null
+}
+],
+"C248": [
+{
+"company": "C241",
+"kind": "supp",
+"share": 0.23
+},
+{
+"company": "C028",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C068",
+"kind": "comp",
+"share": null
+}
+],
+"C249": [
+{
+"company": "C109",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C159",
+"kind": "comp",
+"share": null
+}
+],
+"C250": [
+{
+"company": "C295",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C234",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C060",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C170",
+"kind": "comp",
+"share": null
+}
+],
+"C251": [
+{
+"company": "C273",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C271",
+"kind": "supp",
+"share": 0.11
+},
+{
+"company": "C161",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C201",
+"kind": "comp",
+"share": null
+}
+],
+"C252": [
+{
+"company": "C242",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C273",
+"kind": "comp",
+"share": null
+}
+],
+"C253": [
+{
+"company": "C200",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C287",
+"kind": "supp",
+"share": 0.1
+},
+{
+"company": "C043",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C103",
+"kind": "comp",
+"share": null
+}
+],
+"C254": [
+{
+"company": "C026",
+"kind": "supp",
+"share": 0.27
+},
+{
+"company": "C216",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C174",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C224",
+"kind": "comp",
+"share": null
+}
+],
+"C255": [
+{
+"company": "C026",
+"kind": "supp",
+"share": 0.38
+},
+{
+"company": "C293",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C095",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C105",
+"kind": "comp",
+"share": null
+}
+],
+"C256": [
+{
+"company": "C046",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C186",
+"kind": "comp",
+"share": null
+}
+],
+"C257": [
+{
+"company": "C187",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C237",
+"kind": "comp",
+"share": null
+}
+],
+"C258": [
+{
+"company": "C257",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C028",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C068",
+"kind": "comp",
+"share": null
+}
+],
+"C259": [
+{
+"company": "C129",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C239",
+"kind": "comp",
+"share": null
+}
+],
+"C260": [
+{
+"company": "C000",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C050",
+"kind": "comp",
+"share": null
+}
+],
+"C261": [
+{
+"company": "C011",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C081",
+"kind": "comp",
+"share": null
+}
+],
+"C262": [
+{
+"company": "C090",
+"kind": "supp",
+"share": 0.31
+},
+{
+"company": "C012",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C022",
+"kind": "comp",
+"share": null
+}
+],
+"C263": [
+{
+"company": "C205",
+"kind": "supp",
+"share": 0.23
+},
+{
+"company": "C073",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C083",
+"kind": "comp",
+"share": null
+}
+],
+"C264": [
+{
+"company": "C214",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C234",
+"kind": "comp",
+"share": null
+}
+],
+"C265": [
+{
+"company": "C035",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C055",
+"kind": "comp",
+"share": null
+}
+],
+"C266": [
+{
+"company": "C026",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C196",
+"kind": "comp",
+"share": null
+}
+],
+"C267": [
+{
+"company": "C047",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C057",
+"kind": "comp",
+"share": null
+}
+],
+"C268": [
+{
+"company": "C202",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C248",
+"kind": "comp",
+"share": null
+}
+],
+"C269": [
+{
+"company": "C001",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C199",
+"kind": "comp",
+"share": null
+}
+],
+"C270": [
+{
+"company": "C041",
+"kind": "supp",
+"share": 0.31
+},
+{
+"company": "C107",
+"kind": "supp",
+"share": 0.25
+},
+{
+"company": "C088",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C108",
+"kind": "comp",
+"share": null
+}
+],
+"C271": [
+{
+"company": "C287",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C220",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C250",
+"kind": "comp",
+"share": null
+}
+],
+"C272": [
+{
+"company": "C040",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C050",
+"kind": "comp",
+"share": null
+}
+],
+"C273": [
+{
+"company": "C210",
+"kind": "supp",
+"share": null
+},
+{
+"company": "C072",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C102",
+"kind": "comp",
+"share": null
+}
+],
+"C274": [
+{
+"company": "C145",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C023",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C153",
+"kind": "comp",
+"share": null
+}
+],
+"C275": [
+{
+"company": "C165",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C075",
+"kind": "supp",
+"share": 0.18
+},
+{
+"company": "C046",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C106",
+"kind": "comp",
+"share": null
+}
+],
+"C276": [
+{
+"company": "C150",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C230",
+"kind": "comp",
+"share": null
+}
+],
+"C277": [
+{
+"company": "C041",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C018",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C098",
+"kind": "comp",
+"share": null
+}
+],
+"C278": [
+{
+"company": "C171",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C147",
+"kind": "supp",
+"share": 0.17
+},
+{
+"company": "C022",
+"kind": "supp",
+"share": 0.13
+},
+{
+"company": "C088",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C168",
+"kind": "comp",
+"share": null
+}
+],
+"C279": [
+{
+"company": "C135",
+"kind": "supp",
+"share": 0.24
+},
+{
+"company": "C185",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C176",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C206",
+"kind": "comp",
+"share": null
+}
+],
+"C280": [
+{
+"company": "C116",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C085",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C135",
+"kind": "comp",
+"share": null
+}
+],
+"C281": [
+{
+"company": "C126",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C206",
+"kind": "comp",
+"share": null
+}
+],
+"C282": [
+{
+"company": "C167",
+"kind": "comp",
+"share": null
+}
+],
+"C283": [
+{
+"company": "C054",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C135",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C175",
+"kind": "comp",
+"share": null
+}
+],
+"C284": [
+{
+"company": "C176",
+"kind": "supp",
+"share": 0.19
+},
+{
+"company": "C004",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C034",
+"kind": "comp",
+"share": null
+}
+],
+"C285": [
+{
+"company": "C164",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C288",
+"kind": "supp",
+"share": 0.22
+},
+{
+"company": "C153",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C274",
+"kind": "comp",
+"share": null
+}
+],
+"C286": [
+{
+"company": "C199",
+"kind": "comp",
+"share": null
+}
+],
+"C287": [
+{
+"company": "C014",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C084",
+"kind": "comp",
+"share": null
+}
+],
+"C288": [
+{
+"company": "C200",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C271",
+"kind": "comp",
+"share": null
+}
+],
+"C289": [
+{
+"company": "C075",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C085",
+"kind": "comp",
+"share": null
+}
+],
+"C290": [
+{
+"company": "C204",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C005",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C296",
+"kind": "comp",
+"share": null
+}
+],
+"C291": [
+{
+"company": "C071",
+"kind": "supp",
+"share": 0.38
+},
+{
+"company": "C069",
+"kind": "comp",
+"share": null
+}
+],
+"C292": [
+{
+"company": "C222",
+"kind": "supp",
+"share": 0.33
+},
+{
+"company": "C111",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C037",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C267",
+"kind": "supp",
+"share": 0.16
+},
+{
+"company": "C299",
+"kind": "supp",
+"share": 0.15
+},
+{
+"company": "C072",
+"kind": "supp",
+"share": 0.14
+},
+{
+"company": "C108",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C118",
+"kind": "comp",
+"share": null
+}
+],
+"C293": [
+{
+"company": "C085",
+"kind": "supp",
+"share": 0.2
+},
+{
+"company": "C066",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C086",
+"kind": "comp",
+"share": null
+}
+],
+"C294": [
+{
+"company": "C174",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C120",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C250",
+"kind": "comp",
+"share": null
+}
+],
+"C295": [
+{
+"company": "C074",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C164",
+"kind": "comp",
+"share": null
+}
+],
+"C296": [
+{
+"company": "C065",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C290",
+"kind": "comp",
+"share": null
+}
+],
+"C297": [
+{
+"company": "C045",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C055",
+"kind": "comp",
+"share": null
+}
+],
+"C298": [
+{
+"company": "C247",
+"kind": "supp",
+"share": 0.34
+},
+{
+"company": "C212",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C261",
+"kind": "supp",
+"share": 0.3
+},
+{
+"company": "C242",
+"kind": "supp",
+"share": 0.28
+},
+{
+"company": "C127",
+"kind": "supp",
+"share": 0.21
+},
+{
+"company": "C047",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C207",
+"kind": "supp",
+"share": 0.12
+},
+{
+"company": "C058",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C098",
+"kind": "comp",
+"share": null
+}
+],
+"C299": [
+{
+"company": "C020",
+"kind": "supp",
+"share": 0.32
+},
+{
+"company": "C021",
+"kind": "comp",
+"share": null
+},
+{
+"company": "C081",
+"kind": "comp",
+"share": null
+}
+]
+}

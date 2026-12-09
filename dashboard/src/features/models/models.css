@@ -1,0 +1,4 @@
+.routes { background: var(--sheet); border: 1px solid var(--rule); }
+.routes th, .routes td { text-align: left; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--rule); font-weight: 400; }
+.routes th { font-size: var(--text-sm); color: var(--muted); }
+.unchecked td { color: var(--error); }

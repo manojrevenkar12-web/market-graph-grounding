@@ -1,0 +1,801 @@
+{
+"split": "dev",
+"examples": [
+{
+"company": "C155",
+"day": 6,
+"designs": {
+"doc_rag": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+"Fenwick Mobility (FENM), a customer of Fuvane Engineering (FUVE), reported results on the day."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+"Fandara Mobility (FANM), a customer that accounts for about 26% of Fuvane Engineering (FUVE)'s revenue, reported Q1 FY2027 revenue of $792 million, up 0% year on year, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+"Fandara Mobility (FANM), a customer that accounts for about 26% of Fuvane Engineering (FUVE)'s revenue, reported Q1 FY2027 revenue of $792 million, up 0% year on year, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+"Fandara Mobility (FANM), a customer that accounts for about 26% of Fuvane Engineering (FUVE)'s revenue, reported Q1 FY2027 revenue of $792 million, up 0% year on year, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+"Fenwick Mobility (FENM), a customer of Fuvane Engineering (FUVE), reported results on the day."
+],
+"wrong_connection": false
+}
+},
+"truth": "cust:EARN-C023:E0221"
+},
+{
+"company": "C236",
+"day": 8,
+"designs": {
+"doc_rag": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Corvid Power (CORP) fell 9.4% on day 8.",
+"Mawynn Data Systems (MAWD), a customer of Corvid Power (CORP), reported results on the day."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Corvid Power (CORP) fell 9.4% on day 8.",
+"Quarvane Chemicals (QUAC), a customer that accounts for about 33% of Corvid Power (CORP)'s revenue, reported Q4 FY2026 revenue of $2.4 billion, down 6% year on year, and EPS missed consensus by 12%."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": false,
+"financial_context": false,
+"hallucination": false,
+"omission": true,
+"text": [
+"Corvid Power (CORP) fell 9.4% on day 8."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": false,
+"financial_context": false,
+"hallucination": false,
+"omission": true,
+"text": [
+"Corvid Power (CORP) fell 9.4% on day 8."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Corvid Power (CORP) fell 9.4% on day 8.",
+"Mawynn Data Systems (MAWD), a customer of Corvid Power (CORP), reported results on the day."
+],
+"wrong_connection": false
+}
+},
+"truth": "cust:EARN-C104:E0334"
+},
+{
+"company": "C080",
+"day": 9,
+"designs": {
+"doc_rag": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+"Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+"Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of $3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+"Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+"Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+"Traders also pointed to an analyst upgrade."
+],
+"wrong_connection": false
+}
+},
+"truth": "cust:EARN-C173:E0108"
+},
+{
+"company": "C220",
+"day": 9,
+"designs": {
+"doc_rag": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Staston Microdevices (STAM) rose 4.6% on day 9.",
+"Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Staston Microdevices (STAM) rose 4.6% on day 9.",
+"Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Staston Microdevices (STAM) rose 4.6% on day 9.",
+"Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Staston Microdevices (STAM) rose 4.6% on day 9.",
+"Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Staston Microdevices (STAM) rose 4.6% on day 9.",
+"Lumen Automotive (LUMA), a customer of Staston Microdevices (STAM), reported results on the day."
+],
+"wrong_connection": false
+}
+},
+"truth": "cust:EARN-C233:E0307"
+},
+{
+"company": "C006",
+"day": 3,
+"designs": {
+"doc_rag": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Stedex Power (STEP) rose 4.8% on day 3.",
+"The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Stedex Power (STEP) rose 4.8% on day 3.",
+"The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% year on year, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Stedex Power (STEP) rose 4.8% on day 3.",
+"The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Stedex Power (STEP) rose 4.8% on day 3.",
+"The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": true,
+"hallucination": false,
+"omission": false,
+"text": [
+"Stedex Power (STEP) rose 4.8% on day 3.",
+"The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+],
+"wrong_connection": false
+}
+},
+"truth": "own:EARN-C006"
+},
+{
+"company": "C074",
+"day": 0,
+"designs": {
+"doc_rag": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": false,
+"text": [
+"Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+"Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+],
+"wrong_connection": true
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+"No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": false,
+"text": [
+"Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+"Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+],
+"wrong_connection": true
+},
+"graph_verified": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": false,
+"text": [
+"Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+"Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+],
+"wrong_connection": true
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": false,
+"text": [
+"Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+"Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+],
+"wrong_connection": true
+}
+},
+"truth": "none"
+},
+{
+"company": "C231",
+"day": 1,
+"designs": {
+"doc_rag": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Warston Networks (WARN) rose 4.1% on day 1.",
+"No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Warston Networks (WARN) rose 4.1% on day 1.",
+"No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Warston Networks (WARN) rose 4.1% on day 1.",
+"No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": true,
+"financial_context": false,
+"hallucination": false,
+"omission": false,
+"text": [
+"Warston Networks (WARN) rose 4.1% on day 1.",
+"No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": false,
+"text": [
+"Warston Networks (WARN) rose 4.1% on day 1.",
+"Traders also pointed to a broker downgrade."
+],
+"wrong_connection": false
+}
+},
+"truth": "none"
+},
+{
+"company": "C210",
+"day": 2,
+"designs": {
+"doc_rag": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Hartora Silicon (HASB) rose 3.3% on day 2.",
+"Traders also pointed to a broker downgrade."
+],
+"wrong_connection": false
+},
+"full": {
+"clean": false,
+"financial_context": false,
+"hallucination": false,
+"omission": true,
+"text": [
+"Hartora Silicon (HASB) rose 3.3% on day 2.",
+"No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+],
+"wrong_connection": false
+},
+"graph_raw": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Hartora Silicon (HASB) rose 3.3% on day 2.",
+"Traders also pointed to a broker downgrade."
+],
+"wrong_connection": false
+},
+"graph_verified": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Hartora Silicon (HASB) rose 3.3% on day 2.",
+"Traders also pointed to a broker downgrade."
+],
+"wrong_connection": false
+},
+"llm_only": {
+"clean": false,
+"financial_context": false,
+"hallucination": true,
+"omission": true,
+"text": [
+"Hartora Silicon (HASB) rose 3.3% on day 2.",
+"Traders also pointed to a broker downgrade."
+],
+"wrong_connection": false
+}
+},
+"truth": "cust:EARN-C273:E0293"
+}
+],
+"names": {
+"C000": "Cumora Semiconductor (CUMS)",
+"C001": "Carrick Networks (CARN)",
+"C002": "Sordex Electronics (SORE)",
+"C003": "Solith Mobility (SOLM)",
+"C004": "Aldridge Materials (ALDM)",
+"C005": "Vivane Engineering (VIVE)",
+"C006": "Stedex Power (STEP)",
+"C007": "Ditora Biosciences (DITB)",
+"C008": "Gevane Stores (GEVS)",
+"C009": "Tadex Financial (TADF)",
+"C010": "Lorell Microdevices (LORM)",
+"C011": "Davane Data Systems (DAVD)",
+"C012": "Treston Electronics (TREE)",
+"C013": "Vantage Mobility (VANM)",
+"C014": "Trorbrook Chemicals (TROC)",
+"C015": "Hollis Freight (HOLF)",
+"C016": "Penwynn Utilities (PENU)",
+"C017": "Manvik Biosciences (MANB)",
+"C018": "Nemont Markets (NEMM)",
+"C019": "Lilex Capital (LILC)",
+"C020": "Upland Silicon (UPLS)",
+"C021": "Marwynn Cloud (MARC)",
+"C022": "Wewynn Computing (WEWC)",
+"C023": "Fandara Mobility (FANM)",
+"C024": "Langley Chemicals (LANC)",
+"C025": "Lansdown Industries (LANI)",
+"C026": "Starmora Power (STAP)",
+"C027": "Dorlex Therapeutics (DORT)",
+"C028": "Quandex Retail (QUAR)",
+"C029": "Renwynn Financial (RENF)",
+"C030": "Montague Silicon (MONS)",
+"C031": "Renrell Data Systems (REND)",
+"C032": "Worrell Computing (WORC)",
+"C033": "Bruston Mobility (BRUM)",
+"C034": "Kinsale Materials (KINM)",
+"C035": "Brightwater Engineering (BRIE)",
+"C036": "Relvane Utilities (RELU)",
+"C037": "Stanmore Pharma (STPB)",
+"C038": "Nelex Retail (NELR)",
+"C039": "Lirell Financial (LIRF)",
+"C040": "Ashby Silicon (ASHS)",
+"C041": "Netherby Data Systems (NETD)",
+"C042": "Stequist Devices (STED)",
+"C043": "Fenwick Mobility (FENM)",
+"C044": "Marston Chemicals (MACB)",
+"C045": "Ormond Industries (ORMI)",
+"C046": "Delmora Utilities (DELU)",
+"C047": "Branvik Biosciences (BRAB)",
+"C048": "Brarmont Retail (BRAR)",
+"C049": "Driftwood Financial (DRIF)",
+"C050": "Hawthorne Semiconductor (HAWS)",
+"C051": "Kendara Data Systems (KEND)",
+"C052": "Delmont Computing (DELC)",
+"C053": "Lumen Automotive (LUMA)",
+"C054": "Zarmont Chemicals (ZARC)",
+"C055": "Trandara Industries (TRAI)",
+"C056": "Tamarind Energy (TAME)",
+"C057": "Stodex Therapeutics (STOT)",
+"C058": "Hirell Markets (HIRM)",
+"C059": "Fowynn Bank (FOWB)",
+"C060": "Fuston Microdevices (FUSM)",
+"C061": "Guvik Data Systems (GUVD)",
+"C062": "Greystone Devices (GRED)",
+"C063": "Horwynn Motors (HORM)",
+"C064": "Ivory Metals (IVOM)",
+"C065": "Parlith Engineering (PARE)",
+"C066": "Cobalt Energy (COBE)",
+"C067": "Nimbus Biosciences (NIMB)",
+"C068": "Grantley Retail (GRAR)",
+"C069": "Larchmont Bank (LARB)",
+"C070": "Ruston Semiconductor (RUSS)",
+"C071": "Marlow Data Systems (MARD)",
+"C072": "Elstree Computing (ELSC)",
+"C073": "Hayward Mobility (HAYM)",
+"C074": "Rowan Chemicals (ROWC)",
+"C075": "Ralex Industries (RALI)",
+"C076": "Kirkwood Energy (KIRE)",
+"C077": "Kendrick Therapeutics (KENT)",
+"C078": "Fanston Stores (FANS)",
+"C079": "Apex Capital (APEC)",
+"C080": "Trudex Microdevices (TRUM)",
+"C081": "Silith Networks (SILN)",
+"C082": "Fairhaven Computing (FAIC)",
+"C083": "Sellex Mobility (SELM)",
+"C084": "Lemora Chemicals (LEMC)",
+"C085": "Northwind Freight (NORF)",
+"C086": "Memont Utilities (MEMU)",
+"C087": "Ember Therapeutics (EMBT)",
+"C088": "Juniper Stores (JUNS)",
+"C089": "Redwood Capital (REDC)",
+"C090": "Porvane Microdevices (PORM)",
+"C091": "Ostler Cloud (OSTC)",
+"C092": "Atlas Electronics (ATLE)",
+"C093": "Corquist Mobility (CORM)",
+"C094": "Folex Chemicals (FOLC)",
+"C095": "Harlex Freight (HARF)",
+"C096": "Hartwell Utilities (HARU)",
+"C097": "Granite Biosciences (GRAB)",
+"C098": "Prescott Markets (PREM)",
+"C099": "Quevik Bank (QUEB)",
+"C100": "Murell Microdevices (MURM)",
+"C101": "Narquist Networks (NARN)",
+"C102": "Danforth Electronics (DANE)",
+"C103": "Millbrook Mobility (MILM)",
+"C104": "Quarvane Chemicals (QUAC)",
+"C105": "Yarrow Freight (YARF)",
+"C106": "Wren Energy (WREE)",
+"C107": "Galloway Biosciences (GALB)",
+"C108": "Standara Retail (STAR)",
+"C109": "Rimont Financial (RIMF)",
+"C110": "Nivik Microdevices (NIVM)",
+"C111": "Tanmont Data Systems (TAND)",
+"C112": "Calder Devices (CALD)",
+"C113": "Ironwood Motors (IROM)",
+"C114": "Velex Materials (VELM)",
+"C115": "Penbrook Engineering (PENE)",
+"C116": "Quarry Utilities (QUAU)",
+"C117": "Rurell Pharma (RURP)",
+"C118": "Trovane Retail (TROR)",
+"C119": "Cenmont Capital (CENC)",
+"C120": "Hardex Semiconductor (HARS)",
+"C121": "Ashgrove Cloud (ASHC)",
+"C122": "Jasper Computing (JASC)",
+"C123": "Hadley Motors (HADM)",
+"C124": "Pinnacle Metals (PINM)",
+"C125": "Kingsmere Industries (KINI)",
+"C126": "Stanrell Utilities (STAU)",
+"C127": "Dawynn Biosciences (DAWB)",
+"C128": "Umber Stores (UMBS)",
+"C129": "Stuvane Capital (STUC)",
+"C130": "Nesbitt Semiconductor (NESS)",
+"C131": "Mawynn Data Systems (MAWD)",
+"C132": "Oxley Computing (OXLC)",
+"C133": "Paxton Automotive (PAXA)",
+"C134": "Davenant Metals (DAVM)",
+"C135": "Newbury Engineering (NEWE)",
+"C136": "Thorne Utilities (THOU)",
+"C137": "Ingram Therapeutics (INGT)",
+"C138": "Arbor Markets (ARBM)",
+"C139": "Venlex Bank (VENB)",
+"C140": "Trevelyan Silicon (TRES)",
+"C141": "Bramwell Cloud (BRAC)",
+"C142": "Stellex Electronics (STEE)",
+"C143": "Zandex Motors (ZANM)",
+"C144": "Wormora Materials (WORM)",
+"C145": "Whitcombe Freight (WHIF)",
+"C146": "Thurlow Energy (THUE)",
+"C147": "Rainford Pharma (RAIP)",
+"C148": "Hendex Stores (HENS)",
+"C149": "Torlex Financial (TORF)",
+"C150": "Zarell Microdevices (ZARM)",
+"C151": "Westmere Data Systems (WESD)",
+"C152": "Penrose Devices (PEND)",
+"C153": "Stantora Automotive (STAA)",
+"C154": "Farvik Materials (FARM)",
+"C155": "Fuvane Engineering (FUVE)",
+"C156": "Pirell Utilities (PIRU)",
+"C157": "Wexford Biosciences (WEXB)",
+"C158": "Ridgeline Stores (RIDS)",
+"C159": "Selith Financial (SELF)",
+"C160": "Riquist Silicon (RIQS)",
+"C161": "Glacier Networks (GLAN)",
+"C162": "Didex Electronics (DIDE)",
+"C163": "Pemberton Mobility (PEMM)",
+"C164": "Waverley Metals (WAVM)",
+"C165": "Ranbrook Industries (RANI)",
+"C166": "Crowther Power (CROP)",
+"C167": "Carwynn Biosciences (CARB)",
+"C168": "Fenmont Markets (FEMB)",
+"C169": "Broquist Financial (BROF)",
+"C170": "Gumont Microdevices (GUMM)",
+"C171": "Venvik Cloud (VENC)",
+"C172": "Manwynn Electronics (MANE)",
+"C173": "Quenmora Automotive (QUEA)",
+"C174": "Dandex Metals (DANM)",
+"C175": "Norcross Engineering (NORE)",
+"C176": "Oakridge Energy (OAKE)",
+"C177": "Brelrell Therapeutics (BRET)",
+"C178": "Selwyn Stores (SELS)",
+"C179": "Revik Capital (REVC)",
+"C180": "Blackthorn Semiconductor (BLAS)",
+"C181": "Zartora Networks (ZARN)",
+"C182": "Bellamy Computing (BELC)",
+"C183": "Wenston Automotive (WENA)",
+"C184": "Quenvane Metals (QUEM)",
+"C185": "Valemont Industries (VALI)",
+"C186": "Fanlex Power (FANP)",
+"C187": "Onyx Therapeutics (ONYT)",
+"C188": "Sheridan Retail (SHER)",
+"C189": "Branlith Bank (BRBB)",
+"C190": "Kubrook Semiconductor (KUBS)",
+"C191": "Howynn Networks (HOWN)",
+"C192": "Horquist Electronics (HORE)",
+"C193": "Pimora Automotive (PIMA)",
+"C194": "Mavane Chemicals (MAVC)",
+"C195": "Taston Freight (TASF)",
+"C196": "Durward Utilities (DURU)",
+"C197": "Thistle Pharma (THIP)",
+"C198": "Chalmers Stores (CHAS)",
+"C199": "Pelex Bank (PELB)",
+"C200": "Winslow Microdevices (WINM)",
+"C201": "Glenmore Cloud (GLEC)",
+"C202": "Linwood Devices (LIND)",
+"C203": "Meridian Motors (MERM)",
+"C204": "Silverton Materials (SILM)",
+"C205": "Mellex Industries (MELI)",
+"C206": "Sable Power (SABP)",
+"C207": "Larkspur Therapeutics (LART)",
+"C208": "Ramsey Stores (RAMS)",
+"C209": "Farleigh Bank (FARB)",
+"C210": "Hartora Silicon (HASB)",
+"C211": "Quill Cloud (QUIC)",
+"C212": "Lanmont Computing (LACB)",
+"C213": "Pembroke Mobility (PEMB)",
+"C214": "Solace Materials (SOMB)",
+"C215": "Copperfield Freight (COPF)",
+"C216": "Wenlex Power (WENP)",
+"C217": "Suwynn Therapeutics (SUWT)",
+"C218": "Hordex Stores (HORS)",
+"C219": "Amberley Bank (AMBB)",
+"C220": "Staston Microdevices (STAM)",
+"C221": "Pevik Cloud (PEVC)",
+"C222": "Lelston Devices (LELD)",
+"C223": "Bluefin Motors (BLUM)",
+"C224": "Kestrel Metals (KESM)",
+"C225": "Lockwood Industries (LOCI)",
+"C226": "Everly Utilities (EVEU)",
+"C227": "Karlith Biosciences (KARB)",
+"C228": "Canbrook Stores (CANS)",
+"C229": "Harbor Capital (HARC)",
+"C230": "Brebrook Microdevices (BREM)",
+"C231": "Warston Networks (WARN)",
+"C232": "Vega Electronics (VEGE)",
+"C233": "Giwynn Automotive (GIWA)",
+"C234": "Ellison Chemicals (ELLC)",
+"C235": "Danvik Freight (DANF)",
+"C236": "Corvid Power (CORP)",
+"C237": "Quardex Therapeutics (QUAT)",
+"C238": "Orion Markets (ORIM)",
+"C239": "Indigo Financial (INDF)",
+"C240": "Foxhall Silicon (FOXS)",
+"C241": "Stubrook Data Systems (STUD)",
+"C242": "Eastwick Computing (EASC)",
+"C243": "Tidewater Automotive (TIDA)",
+"C244": "Mayfield Materials (MAYM)",
+"C245": "Melmont Engineering (MELE)",
+"C246": "Dunmore Energy (DUNE)",
+"C247": "Lavane Pharma (LAVP)",
+"C248": "Fendex Markets (FEMC)",
+"C249": "Lenrell Financial (LENF)",
+"C250": "Trumora Silicon (TRUS)",
+"C251": "Wuston Data Systems (WUSD)",
+"C252": "Elmstead Devices (ELMD)",
+"C253": "Yardley Mobility (YARM)",
+"C254": "Tunstall Metals (TUNM)",
+"C255": "Moorland Industries (MOOI)",
+"C256": "Talith Utilities (TALU)",
+"C257": "Inglewood Therapeutics (INTB)",
+"C258": "Diston Retail (DISR)",
+"C259": "Henwynn Financial (HENF)",
+"C260": "Ganmont Semiconductor (GANS)",
+"C261": "Zephyr Cloud (ZEPC)",
+"C262": "Radcliffe Devices (RADD)",
+"C263": "Rookwood Motors (ROOM)",
+"C264": "Gevik Chemicals (GEVC)",
+"C265": "Brodex Engineering (BROE)",
+"C266": "Nardara Utilities (NARU)",
+"C267": "Galith Pharma (GALP)",
+"C268": "Helios Retail (HELR)",
+"C269": "Peldex Capital (PELC)",
+"C270": "Cumora Markets (CUMM)",
+"C271": "Solith Silicon (SOLS)",
+"C272": "Stedex Silicon (STES)",
+"C273": "Tadex Devices (TADD)",
+"C274": "Treston Mobility (TREM)",
+"C275": "Hollis Utilities (HOLU)",
+"C276": "Nemont Silicon (NEMS)",
+"C277": "Marwynn Markets (MARM)",
+"C278": "Langley Markets (LANM)",
+"C279": "Dorlex Energy (DORE)",
+"C280": "Montague Industries (MONI)",
+"C281": "Bruston Power (BRUP)",
+"C282": "Relvane Biosciences (RELB)",
+"C283": "Lirell Freight (LIFB)",
+"C284": "Stequist Materials (STEM)",
+"C285": "Ormond Motors (ORMM)",
+"C286": "Brarmont Capital (BRCB)",
+"C287": "Kendara Metals (KENM)",
+"C288": "Zarmont Microdevices (ZAMB)",
+"C289": "Stodex Freight (STOF)",
+"C290": "Fuston Engineering (FUSE)",
+"C291": "Horwynn Financial (HORF)",
+"C292": "Cobalt Markets (COBM)",
+"C293": "Larchmont Energy (LARE)",
+"C294": "Elstree Silicon (ELSS)",
+"C295": "Ralex Materials (RALM)",
+"C296": "Fanston Freight (FANF)",
+"C297": "Silith Freight (SILF)",
+"C298": "Lemora Markets (LEMM)",
+"C299": "Ember Networks (EMBN)"
+}
+}

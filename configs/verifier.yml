@@ -1,0 +1,10 @@
+# Cue lexicons the edge verifier starts with (v1). The feedback loop may add end cues and aliases, only through
+# the regression gate.
+supply: ["customer", "supplier", "supply", "source", "shipments", "sales to", "purchases", "agreement", "contract", "partnership", "% of"]
+negation: ["contrary to", "do not have", "is not a customer", "not among"]
+hypothetical: ["discussions", "potential", "could become", "expressed interest"]
+competitor: ["compete", "unlike", "rival"]
+end: ["ended", "no longer"]
+to_customer: ["customer", "supply ", "shipments of", "sales to", "% of revenue", "of total revenue"]
+from_supplier: ["source ", "supplier of", "purchases of"]
+aliases: {}

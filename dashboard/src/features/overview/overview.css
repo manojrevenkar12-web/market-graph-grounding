@@ -1,0 +1,22 @@
+.page-title { font-size: var(--text-xl); font-weight: 600; margin: 0 0 var(--space-2); letter-spacing: -0.01em; }
+.lede { color: var(--ink-2); max-width: var(--measure); margin: 0 0 var(--space-5); }
+.ov-controls { margin-bottom: var(--space-4); }
+.matrix { background: var(--sheet); border: 1px solid var(--rule); }
+.matrix th, .matrix td { text-align: left; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--rule); font-weight: 400; }
+.matrix thead th { font-size: var(--text-sm); color: var(--muted); font-weight: 500; cursor: help; }
+.matrix tbody th { font-weight: 500; white-space: nowrap; }
+.row-ours th, .row-ours td { background: var(--verified-tint); }
+.row-ours th { font-weight: 600; }
+.cell-num { font-family: var(--font-num); font-size: var(--text-sm); display: block; }
+.cell-track { display: block; height: 4px; background: var(--rule); margin-top: var(--space-1); width: 96px; }
+.cell-bar { display: block; height: 100%; background: var(--error); transform-origin: left; }
+.col-clean { border-left: 1px solid var(--rule-strong); }
+.clean-num { font-family: var(--font-num); font-size: var(--text-lg); }
+.row-ours .clean-num { color: var(--verified); font-weight: 500; }
+.footnote { color: var(--muted); font-size: var(--text-sm); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); margin: var(--space-6) 0 0; }
+.facts div { border-top: 2px solid var(--ink); padding-top: var(--space-2); }
+.facts dt { font-size: var(--text-sm); color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--font-num); font-size: var(--text-lg); }
+.facts small { color: var(--muted); font-size: var(--text-xs); margin-left: var(--space-1); }
+@media (max-width: 860px) { .cell-track { width: 48px; } .matrix th, .matrix td { padding: var(--space-2); } }

@@ -1,0 +1,42 @@
+# Simulated model tiers. Prices are assumed list-price-like figures per million tokens, not quotes; latency is
+# a per-call constant plus per output token. error_scale multiplies every mistake rate below.
+tiers:
+  fast:     {price_in: 0.10, price_out: 0.40, latency_s: 0.5, ms_per_out_token: 4, error_scale: 1.7}
+  balanced: {price_in: 1.25, price_out: 10.0, latency_s: 1.2, ms_per_out_token: 12, error_scale: 1.0}
+  frontier: {price_in: 5.00, price_out: 25.0, latency_s: 2.5, ms_per_out_token: 22, error_scale: 0.55}
+default_extractor: balanced
+default_writer: balanced
+extraction:                  # per-sentence mistake rates at error_scale 1.0
+  omit: 0.07
+  street_miss: 0.40          # cannot resolve a nickname
+  namesake: 0.30             # picks the other company with the same short name
+  flip: 0.04                 # supplier and customer swapped
+  miss_end: 0.20             # reads an ended contract as live
+  neg: 0.12                  # reads a denial as a relationship
+  hyp: 0.16                  # reads early talks as a relationship
+  comp_supply: 0.05          # reads a competitor as a customer
+  fabricate: 0.006           # cites a sentence that states no relationship
+  reflect_catch: 0.50        # reflection pass: share of its own mistakes it removes
+  reflect_drop: 0.04         # reflection pass: share of correct candidates it wrongly removes
+writing:
+  hallucination: 0.07        # adds a cause not in the evidence
+  wrong_connection: 0.06     # misstates a relationship in a driver sentence
+  omission: 0.06             # leaves out the main driver
+  financial_context: 0.09    # per driver sentence: unit, basis, currency, beat/miss, fiscal period, share
+  text_only_share: 0.35      # of financial-context mistakes, the share that is only in the text
+  refuse_abstain: 0.35       # invents a cause when the evidence says there is none
+memory:                      # what the model 'remembers' about supply links from pre-training
+  memory_asof: -250
+  memory_forget: 0.30
+  memory_namesake: 0.12
+  memory_fabricate: 0.15
+llm_only:                    # no evidence pack: the model works from headlines and memory
+  financial_context_factor: 2.0
+  refuse_abstain: 0.85
+tokens:
+  extract_in_base: 500
+  extract_in_per_sentence: 40
+  extract_out_base: 30
+  extract_out_per_candidate: 45
+  reflect_in: 700
+  reflect_out: 100

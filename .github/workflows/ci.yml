@@ -1,0 +1,67 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests
+      - run: pytest -q
+      - name: Dev claims hold on the committed results
+        run: mgg claims
+      - name: README and charts are generated from results
+        run: |
+          mgg readme
+          git diff --exit-code README.md docs/charts/designs.svg docs/charts/routing.svg
+
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -e ".[dev]"
+      - name: The dev study reproduces on a fresh machine
+        run: |
+          cp results/dev.json /tmp/dev.json
+          mgg dev
+          python - <<'PY'
+          import json
+          a, b = json.load(open("/tmp/dev.json")), json.load(open("results/dev.json"))
+          for d in a["designs"]:
+              for s in ("explanations", "previews"):
+                  for m in ("clean_share", "hallucination", "wrong_connection", "omission", "financial_context"):
+                      x, y = a["designs"][d][s][m], b["designs"][d][s][m]
+                      assert abs(x - y) <= 0.01, (d, s, m, x, y)
+          assert abs(a["graph"]["verified"]["precision"] - b["graph"]["verified"]["precision"]) <= 0.01
+          print("dev study reproduced")
+          PY
+
+  graphd:
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: graphd }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.22" }
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - name: Unit tests and the Python parity test
+        run: go test ./...
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: dashboard }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: dashboard/package-lock.json }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

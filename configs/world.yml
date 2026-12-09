@@ -1,0 +1,19 @@
+# The simulated universe. Dev and held-out are different universes (different companies, links and luck).
+splits:
+  dev: {seed: 7, companies: 300}
+  heldout: {seed: 2027, companies: 300}
+days: 60                     # trading days in the study window
+namesake_pairs: 30           # short names shared by two companies in different sectors
+street_share: 0.15           # companies the docs sometimes call by a nickname the alias table does not know
+edge_end_share: 0.16         # supply relationships that end (before or during the window)
+edge_new_share: 0.08         # supply relationships that start
+market:
+  market_sd: 0.009
+  noise_sd: 0.011
+  news_rate: 0.004           # company news no covered source reports (correct answer: no identifiable driver)
+  news_sd: 0.05
+  theme_shock_rate: 0.05
+  theme_shock_sd: 0.02
+  move_threshold: 0.035      # abnormal moves this large get an explanation
+  effects: {own: 0.035, customer: 0.14, supplier: 0.006, competitor: 0.008}
+  vendor_error_rate: 0.012   # earnings records the data vendor delivers wrong (unit scaling, calendar period label)

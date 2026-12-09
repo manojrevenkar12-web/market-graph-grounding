@@ -1,0 +1,8834 @@
+{
+"as_of_day": 59,
+"names": {
+"C000": "Cumora Semiconductor (CUMS)",
+"C001": "Carrick Networks (CARN)",
+"C002": "Sordex Electronics (SORE)",
+"C003": "Solith Mobility (SOLM)",
+"C004": "Aldridge Materials (ALDM)",
+"C005": "Vivane Engineering (VIVE)",
+"C006": "Stedex Power (STEP)",
+"C007": "Ditora Biosciences (DITB)",
+"C008": "Gevane Stores (GEVS)",
+"C009": "Tadex Financial (TADF)",
+"C010": "Lorell Microdevices (LORM)",
+"C011": "Davane Data Systems (DAVD)",
+"C012": "Treston Electronics (TREE)",
+"C013": "Vantage Mobility (VANM)",
+"C014": "Trorbrook Chemicals (TROC)",
+"C015": "Hollis Freight (HOLF)",
+"C016": "Penwynn Utilities (PENU)",
+"C017": "Manvik Biosciences (MANB)",
+"C018": "Nemont Markets (NEMM)",
+"C019": "Lilex Capital (LILC)",
+"C020": "Upland Silicon (UPLS)",
+"C021": "Marwynn Cloud (MARC)",
+"C022": "Wewynn Computing (WEWC)",
+"C023": "Fandara Mobility (FANM)",
+"C024": "Langley Chemicals (LANC)",
+"C025": "Lansdown Industries (LANI)",
+"C026": "Starmora Power (STAP)",
+"C027": "Dorlex Therapeutics (DORT)",
+"C028": "Quandex Retail (QUAR)",
+"C029": "Renwynn Financial (RENF)",
+"C030": "Montague Silicon (MONS)",
+"C031": "Renrell Data Systems (REND)",
+"C032": "Worrell Computing (WORC)",
+"C033": "Bruston Mobility (BRUM)",
+"C034": "Kinsale Materials (KINM)",
+"C035": "Brightwater Engineering (BRIE)",
+"C036": "Relvane Utilities (RELU)",
+"C037": "Stanmore Pharma (STPB)",
+"C038": "Nelex Retail (NELR)",
+"C039": "Lirell Financial (LIRF)",
+"C040": "Ashby Silicon (ASHS)",
+"C041": "Netherby Data Systems (NETD)",
+"C042": "Stequist Devices (STED)",
+"C043": "Fenwick Mobility (FENM)",
+"C044": "Marston Chemicals (MACB)",
+"C045": "Ormond Industries (ORMI)",
+"C046": "Delmora Utilities (DELU)",
+"C047": "Branvik Biosciences (BRAB)",
+"C048": "Brarmont Retail (BRAR)",
+"C049": "Driftwood Financial (DRIF)",
+"C050": "Hawthorne Semiconductor (HAWS)",
+"C051": "Kendara Data Systems (KEND)",
+"C052": "Delmont Computing (DELC)",
+"C053": "Lumen Automotive (LUMA)",
+"C054": "Zarmont Chemicals (ZARC)",
+"C055": "Trandara Industries (TRAI)",
+"C056": "Tamarind Energy (TAME)",
+"C057": "Stodex Therapeutics (STOT)",
+"C058": "Hirell Markets (HIRM)",
+"C059": "Fowynn Bank (FOWB)",
+"C060": "Fuston Microdevices (FUSM)",
+"C061": "Guvik Data Systems (GUVD)",
+"C062": "Greystone Devices (GRED)",
+"C063": "Horwynn Motors (HORM)",
+"C064": "Ivory Metals (IVOM)",
+"C065": "Parlith Engineering (PARE)",
+"C066": "Cobalt Energy (COBE)",
+"C067": "Nimbus Biosciences (NIMB)",
+"C068": "Grantley Retail (GRAR)",
+"C069": "Larchmont Bank (LARB)",
+"C070": "Ruston Semiconductor (RUSS)",
+"C071": "Marlow Data Systems (MARD)",
+"C072": "Elstree Computing (ELSC)",
+"C073": "Hayward Mobility (HAYM)",
+"C074": "Rowan Chemicals (ROWC)",
+"C075": "Ralex Industries (RALI)",
+"C076": "Kirkwood Energy (KIRE)",
+"C077": "Kendrick Therapeutics (KENT)",
+"C078": "Fanston Stores (FANS)",
+"C079": "Apex Capital (APEC)",
+"C080": "Trudex Microdevices (TRUM)",
+"C081": "Silith Networks (SILN)",
+"C082": "Fairhaven Computing (FAIC)",
+"C083": "Sellex Mobility (SELM)",
+"C084": "Lemora Chemicals (LEMC)",
+"C085": "Northwind Freight (NORF)",
+"C086": "Memont Utilities (MEMU)",
+"C087": "Ember Therapeutics (EMBT)",
+"C088": "Juniper Stores (JUNS)",
+"C089": "Redwood Capital (REDC)",
+"C090": "Porvane Microdevices (PORM)",
+"C091": "Ostler Cloud (OSTC)",
+"C092": "Atlas Electronics (ATLE)",
+"C093": "Corquist Mobility (CORM)",
+"C094": "Folex Chemicals (FOLC)",
+"C095": "Harlex Freight (HARF)",
+"C096": "Hartwell Utilities (HARU)",
+"C097": "Granite Biosciences (GRAB)",
+"C098": "Prescott Markets (PREM)",
+"C099": "Quevik Bank (QUEB)",
+"C100": "Murell Microdevices (MURM)",
+"C101": "Narquist Networks (NARN)",
+"C102": "Danforth Electronics (DANE)",
+"C103": "Millbrook Mobility (MILM)",
+"C104": "Quarvane Chemicals (QUAC)",
+"C105": "Yarrow Freight (YARF)",
+"C106": "Wren Energy (WREE)",
+"C107": "Galloway Biosciences (GALB)",
+"C108": "Standara Retail (STAR)",
+"C109": "Rimont Financial (RIMF)",
+"C110": "Nivik Microdevices (NIVM)",
+"C111": "Tanmont Data Systems (TAND)",
+"C112": "Calder Devices (CALD)",
+"C113": "Ironwood Motors (IROM)",
+"C114": "Velex Materials (VELM)",
+"C115": "Penbrook Engineering (PENE)",
+"C116": "Quarry Utilities (QUAU)",
+"C117": "Rurell Pharma (RURP)",
+"C118": "Trovane Retail (TROR)",
+"C119": "Cenmont Capital (CENC)",
+"C120": "Hardex Semiconductor (HARS)",
+"C121": "Ashgrove Cloud (ASHC)",
+"C122": "Jasper Computing (JASC)",
+"C123": "Hadley Motors (HADM)",
+"C124": "Pinnacle Metals (PINM)",
+"C125": "Kingsmere Industries (KINI)",
+"C126": "Stanrell Utilities (STAU)",
+"C127": "Dawynn Biosciences (DAWB)",
+"C128": "Umber Stores (UMBS)",
+"C129": "Stuvane Capital (STUC)",
+"C130": "Nesbitt Semiconductor (NESS)",
+"C131": "Mawynn Data Systems (MAWD)",
+"C132": "Oxley Computing (OXLC)",
+"C133": "Paxton Automotive (PAXA)",
+"C134": "Davenant Metals (DAVM)",
+"C135": "Newbury Engineering (NEWE)",
+"C136": "Thorne Utilities (THOU)",
+"C137": "Ingram Therapeutics (INGT)",
+"C138": "Arbor Markets (ARBM)",
+"C139": "Venlex Bank (VENB)",
+"C140": "Trevelyan Silicon (TRES)",
+"C141": "Bramwell Cloud (BRAC)",
+"C142": "Stellex Electronics (STEE)",
+"C143": "Zandex Motors (ZANM)",
+"C144": "Wormora Materials (WORM)",
+"C145": "Whitcombe Freight (WHIF)",
+"C146": "Thurlow Energy (THUE)",
+"C147": "Rainford Pharma (RAIP)",
+"C148": "Hendex Stores (HENS)",
+"C149": "Torlex Financial (TORF)",
+"C150": "Zarell Microdevices (ZARM)",
+"C151": "Westmere Data Systems (WESD)",
+"C152": "Penrose Devices (PEND)",
+"C153": "Stantora Automotive (STAA)",
+"C154": "Farvik Materials (FARM)",
+"C155": "Fuvane Engineering (FUVE)",
+"C156": "Pirell Utilities (PIRU)",
+"C157": "Wexford Biosciences (WEXB)",
+"C158": "Ridgeline Stores (RIDS)",
+"C159": "Selith Financial (SELF)",
+"C160": "Riquist Silicon (RIQS)",
+"C161": "Glacier Networks (GLAN)",
+"C162": "Didex Electronics (DIDE)",
+"C163": "Pemberton Mobility (PEMM)",
+"C164": "Waverley Metals (WAVM)",
+"C165": "Ranbrook Industries (RANI)",
+"C166": "Crowther Power (CROP)",
+"C167": "Carwynn Biosciences (CARB)",
+"C168": "Fenmont Markets (FEMB)",
+"C169": "Broquist Financial (BROF)",
+"C170": "Gumont Microdevices (GUMM)",
+"C171": "Venvik Cloud (VENC)",
+"C172": "Manwynn Electronics (MANE)",
+"C173": "Quenmora Automotive (QUEA)",
+"C174": "Dandex Metals (DANM)",
+"C175": "Norcross Engineering (NORE)",
+"C176": "Oakridge Energy (OAKE)",
+"C177": "Brelrell Therapeutics (BRET)",
+"C178": "Selwyn Stores (SELS)",
+"C179": "Revik Capital (REVC)",
+"C180": "Blackthorn Semiconductor (BLAS)",
+"C181": "Zartora Networks (ZARN)",
+"C182": "Bellamy Computing (BELC)",
+"C183": "Wenston Automotive (WENA)",
+"C184": "Quenvane Metals (QUEM)",
+"C185": "Valemont Industries (VALI)",
+"C186": "Fanlex Power (FANP)",
+"C187": "Onyx Therapeutics (ONYT)",
+"C188": "Sheridan Retail (SHER)",
+"C189": "Branlith Bank (BRBB)",
+"C190": "Kubrook Semiconductor (KUBS)",
+"C191": "Howynn Networks (HOWN)",
+"C192": "Horquist Electronics (HORE)",
+"C193": "Pimora Automotive (PIMA)",
+"C194": "Mavane Chemicals (MAVC)",
+"C195": "Taston Freight (TASF)",
+"C196": "Durward Utilities (DURU)",
+"C197": "Thistle Pharma (THIP)",
+"C198": "Chalmers Stores (CHAS)",
+"C199": "Pelex Bank (PELB)",
+"C200": "Winslow Microdevices (WINM)",
+"C201": "Glenmore Cloud (GLEC)",
+"C202": "Linwood Devices (LIND)",
+"C203": "Meridian Motors (MERM)",
+"C204": "Silverton Materials (SILM)",
+"C205": "Mellex Industries (MELI)",
+"C206": "Sable Power (SABP)",
+"C207": "Larkspur Therapeutics (LART)",
+"C208": "Ramsey Stores (RAMS)",
+"C209": "Farleigh Bank (FARB)",
+"C210": "Hartora Silicon (HASB)",
+"C211": "Quill Cloud (QUIC)",
+"C212": "Lanmont Computing (LACB)",
+"C213": "Pembroke Mobility (PEMB)",
+"C214": "Solace Materials (SOMB)",
+"C215": "Copperfield Freight (COPF)",
+"C216": "Wenlex Power (WENP)",
+"C217": "Suwynn Therapeutics (SUWT)",
+"C218": "Hordex Stores (HORS)",
+"C219": "Amberley Bank (AMBB)",
+"C220": "Staston Microdevices (STAM)",
+"C221": "Pevik Cloud (PEVC)",
+"C222": "Lelston Devices (LELD)",
+"C223": "Bluefin Motors (BLUM)",
+"C224": "Kestrel Metals (KESM)",
+"C225": "Lockwood Industries (LOCI)",
+"C226": "Everly Utilities (EVEU)",
+"C227": "Karlith Biosciences (KARB)",
+"C228": "Canbrook Stores (CANS)",
+"C229": "Harbor Capital (HARC)",
+"C230": "Brebrook Microdevices (BREM)",
+"C231": "Warston Networks (WARN)",
+"C232": "Vega Electronics (VEGE)",
+"C233": "Giwynn Automotive (GIWA)",
+"C234": "Ellison Chemicals (ELLC)",
+"C235": "Danvik Freight (DANF)",
+"C236": "Corvid Power (CORP)",
+"C237": "Quardex Therapeutics (QUAT)",
+"C238": "Orion Markets (ORIM)",
+"C239": "Indigo Financial (INDF)",
+"C240": "Foxhall Silicon (FOXS)",
+"C241": "Stubrook Data Systems (STUD)",
+"C242": "Eastwick Computing (EASC)",
+"C243": "Tidewater Automotive (TIDA)",
+"C244": "Mayfield Materials (MAYM)",
+"C245": "Melmont Engineering (MELE)",
+"C246": "Dunmore Energy (DUNE)",
+"C247": "Lavane Pharma (LAVP)",
+"C248": "Fendex Markets (FEMC)",
+"C249": "Lenrell Financial (LENF)",
+"C250": "Trumora Silicon (TRUS)",
+"C251": "Wuston Data Systems (WUSD)",
+"C252": "Elmstead Devices (ELMD)",
+"C253": "Yardley Mobility (YARM)",
+"C254": "Tunstall Metals (TUNM)",
+"C255": "Moorland Industries (MOOI)",
+"C256": "Talith Utilities (TALU)",
+"C257": "Inglewood Therapeutics (INTB)",
+"C258": "Diston Retail (DISR)",
+"C259": "Henwynn Financial (HENF)",
+"C260": "Ganmont Semiconductor (GANS)",
+"C261": "Zephyr Cloud (ZEPC)",
+"C262": "Radcliffe Devices (RADD)",
+"C263": "Rookwood Motors (ROOM)",
+"C264": "Gevik Chemicals (GEVC)",
+"C265": "Brodex Engineering (BROE)",
+"C266": "Nardara Utilities (NARU)",
+"C267": "Galith Pharma (GALP)",
+"C268": "Helios Retail (HELR)",
+"C269": "Peldex Capital (PELC)",
+"C270": "Cumora Markets (CUMM)",
+"C271": "Solith Silicon (SOLS)",
+"C272": "Stedex Silicon (STES)",
+"C273": "Tadex Devices (TADD)",
+"C274": "Treston Mobility (TREM)",
+"C275": "Hollis Utilities (HOLU)",
+"C276": "Nemont Silicon (NEMS)",
+"C277": "Marwynn Markets (MARM)",
+"C278": "Langley Markets (LANM)",
+"C279": "Dorlex Energy (DORE)",
+"C280": "Montague Industries (MONI)",
+"C281": "Bruston Power (BRUP)",
+"C282": "Relvane Biosciences (RELB)",
+"C283": "Lirell Freight (LIFB)",
+"C284": "Stequist Materials (STEM)",
+"C285": "Ormond Motors (ORMM)",
+"C286": "Brarmont Capital (BRCB)",
+"C287": "Kendara Metals (KENM)",
+"C288": "Zarmont Microdevices (ZAMB)",
+"C289": "Stodex Freight (STOF)",
+"C290": "Fuston Engineering (FUSE)",
+"C291": "Horwynn Financial (HORF)",
+"C292": "Cobalt Markets (COBM)",
+"C293": "Larchmont Energy (LARE)",
+"C294": "Elstree Silicon (ELSS)",
+"C295": "Ralex Materials (RALM)",
+"C296": "Fanston Freight (FANF)",
+"C297": "Silith Freight (SILF)",
+"C298": "Lemora Markets (LEMM)",
+"C299": "Ember Networks (EMBN)"
+},
+"focus": [
+"C000",
+"C001",
+"C002",
+"C003",
+"C005",
+"C008",
+"C009",
+"C010",
+"C011",
+"C013",
+"C015",
+"C018",
+"C020",
+"C021",
+"C022",
+"C023",
+"C024",
+"C026",
+"C028",
+"C030",
+"C031",
+"C034",
+"C035",
+"C036",
+"C038",
+"C039",
+"C041",
+"C043",
+"C044",
+"C045",
+"C048",
+"C049",
+"C051",
+"C053",
+"C054",
+"C056",
+"C058",
+"C059",
+"C060",
+"C061",
+"C062",
+"C066",
+"C068",
+"C071",
+"C073",
+"C074",
+"C075",
+"C076",
+"C079",
+"C081",
+"C083",
+"C084",
+"C085",
+"C088",
+"C090",
+"C091",
+"C093",
+"C095",
+"C098",
+"C099"
+],
+"edges": [
+{
+"rel": "supplies",
+"src": "C000",
+"dst": "C002",
+"share": 0.35,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of chips to Sordex Electronics grew in the quarter; Sordex Electronics was 35% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of memory to SORE grew in the quarter; SORE was 35% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Cumora Semiconductor is a key supplier of accelerators to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C000",
+"dst": "C051",
+"share": 0.11,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply accelerators to Kendara Data Systems, which accounted for 11% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply memory to Kendara Data Systems, which accounted for 11% of revenue."
+},
+{
+"day": 42,
+"doc": "call",
+"text": "Our purchases of wafers from Cumora Semiconductor increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C001",
+"dst": "C148",
+"share": 0.32,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Hendex Stores remained one of our largest customers, at 32% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply hosting to Hendex Stores, which accounted for 32% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of compute capacity from Carrick increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C001",
+"dst": "C229",
+"share": 0.06,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Harbor Capital represented 6% of total revenue."
+},
+{
+"day": 12,
+"doc": "call",
+"text": "Carrick Networks is a key supplier of hosting to us."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We supply cloud services to Harbor Capital, which accounted for 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C001",
+"dst": "C269",
+"share": 0.12,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Peldex Capital remained one of our largest customers, at 12% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Carrick is a key supplier of cloud services to us."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We continued our partnership with Peldex Capital."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C004",
+"dst": "C223",
+"share": 0.11,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Bluefin Motors remained one of our largest customers, at 11% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source specialty chemicals primarily from Aldridge Materials."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Our purchases of copper from Aldridge Materials increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C005",
+"dst": "C123",
+"share": 0.08,
+"score": 0.972,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source transformers primarily from VIVE."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of machinery to Hadley grew in the quarter; Hadley was 8% of revenue."
+},
+{
+"day": 9,
+"doc": "call",
+"text": "VIVE is a key supplier of machinery to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C006",
+"dst": "C074",
+"share": 0.32,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Rowan Chemicals represented 32% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source electricity primarily from Stedex."
+},
+{
+"day": 3,
+"doc": "call",
+"text": "Sales to Rowan represented 32% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C006",
+"dst": "C084",
+"share": 0.13,
+"score": 0.912,
+"status": "accepted",
+"sources": [
+{
+"day": 23,
+"doc": "notice",
+"text": "We entered into a supply agreement with Lemora, expected to represent about 13% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C007",
+"dst": "C088",
+"share": 0.27,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Ditora Biosciences is a key supplier of biologics to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source vaccines primarily from Ditora."
+},
+{
+"day": 57,
+"doc": "call",
+"text": "We source obesity drugs primarily from Ditora Biosciences."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C007",
+"dst": "C128",
+"share": 0.38,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Ditora Biosciences is a key supplier of obesity drugs to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply vaccines to UMBS, which accounted for 38% of revenue."
+},
+{
+"day": 46,
+"doc": "call",
+"text": "Sales to Umber Stores represented 38% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C010",
+"dst": "C103",
+"share": 0.06,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of wafers from Lorell increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Millbrook Mobility remained one of our largest customers, at 6% of revenue."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "We wound down our contract with Millbrook in the quarter."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C011",
+"dst": "C038",
+"share": 0.29,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We supply cloud services to Nelex Retail, which accounted for 29% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source cloud services primarily from Davane."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "NELR remained one of our largest customers, at 29% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C011",
+"dst": "C286",
+"share": 0.08,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "DAVD is a key supplier of hosting to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source cloud services primarily from DAVD."
+},
+{
+"day": 17,
+"doc": "call",
+"text": "We continued our partnership with Davane Data Systems."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C012",
+"dst": "C058",
+"share": 0.34,
+"score": 0.969,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "HIRM remained one of our largest customers, at 34% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of laptops to Hirell grew in the quarter; Hirell was 34% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Treston Electronics is a key supplier of laptops to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C012",
+"dst": "C198",
+"share": 0.06,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Treston Electronics."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Treston is a key supplier of handsets to us."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "Sales to Chalmers represented 6% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C014",
+"dst": "C095",
+"share": 0.21,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Harlex Freight remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source specialty chemicals primarily from TROC."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Harlex remained one of our largest customers, at 21% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C014",
+"dst": "C296",
+"share": 0.05,
+"score": 0.97,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Fanston remained one of our largest customers, at 5% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Trorbrook Chemicals is a key supplier of lithium to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of lithium to Fanston Freight grew in the quarter; Fanston Freight was 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C015",
+"dst": "C003",
+"share": null,
+"score": 0.79,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source transformers primarily from Hollis Freight."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Solith Mobility."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of turbines from Hollis Freight increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C016",
+"dst": "C031",
+"share": null,
+"score": 0.952,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of power from Penwynn Utilities increased."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "Renrell transitioned to an alternative supplier."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C017",
+"dst": "C228",
+"share": 0.23,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "MANB is a key supplier of vaccines to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of obesity drugs to Canbrook grew in the quarter; Canbrook was 23% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply biologics to Canbrook Stores, which accounted for 23% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C020",
+"dst": "C172",
+"share": 0.29,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with MANE."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of memory from UPLS increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of memory from Upland Silicon increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C020",
+"dst": "C299",
+"share": 0.32,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply accelerators to EMBN, which accounted for 32% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of accelerators from Upland increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply memory to EMBN, which accounted for 32% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C021",
+"dst": "C039",
+"share": 0.32,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Lirell represented 32% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Lirell Financial."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of compute capacity from Marwynn Cloud increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C021",
+"dst": "C108",
+"share": 0.21,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of cloud services to Standara grew in the quarter; Standara was 21% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply compute capacity to Standara Retail, which accounted for 21% of revenue."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We source cloud services primarily from Marwynn."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C021",
+"dst": "C189",
+"share": 0.12,
+"score": 0.974,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "MARC is a key supplier of cloud services to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Branlith represented 12% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source hosting primarily from Marwynn Cloud."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C022",
+"dst": "C278",
+"share": 0.13,
+"score": 0.899,
+"status": "accepted",
+"sources": [
+{
+"day": 39,
+"doc": "notice",
+"text": "We entered into a supply agreement with Langley, expected to represent about 13% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C024",
+"dst": "C053",
+"share": 0.3,
+"score": 0.968,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply lithium to Lumen, which accounted for 30% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source copper primarily from Langley."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "Sales to Lumen represented 30% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C024",
+"dst": "C090",
+"share": 0.34,
+"score": 0.951,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source lithium primarily from Langley."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to PORM represented 34% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C025",
+"dst": "C036",
+"share": 0.06,
+"score": 0.934,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of turbines to Relvane grew in the quarter; Relvane was 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C026",
+"dst": "C254",
+"share": 0.27,
+"score": 0.947,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of natural gas from Starmora Power increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Tunstall Metals represented 27% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C026",
+"dst": "C255",
+"share": 0.38,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source power primarily from Starmora Power."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Moorland represented 38% of total revenue."
+},
+{
+"day": 53,
+"doc": "call",
+"text": "We supply electricity to Moorland Industries, which accounted for 38% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C027",
+"dst": "C048",
+"share": 0.35,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We supply obesity drugs to Brarmont, which accounted for 35% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Dorlex Therapeutics is a key supplier of vaccines to us."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "We supply obesity drugs to Brarmont, which accounted for 35% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C030",
+"dst": "C041",
+"share": 0.12,
+"score": 0.979,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source wafers primarily from Montague Silicon."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Netherby Data Systems remained one of our largest customers, at 12% of revenue."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "Sales to Netherby represented 12% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C030",
+"dst": "C131",
+"share": 0.14,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of wafers from MONS increased."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "We supply chips to Mawynn, which accounted for 14% of revenue."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "Montague Silicon is a key supplier of accelerators to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C030",
+"dst": "C223",
+"share": 0.22,
+"score": 0.97,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply memory to Bluefin, which accounted for 22% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of accelerators from Montague Silicon increased."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "We supply accelerators to Bluefin Motors, which accounted for 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C031",
+"dst": "C129",
+"share": 0.35,
+"score": 0.938,
+"status": "accepted",
+"sources": [
+{
+"day": 5,
+"doc": "notice",
+"text": "We entered into a supply agreement with Stuvane, expected to represent about 35% of revenue."
+},
+{
+"day": 50,
+"doc": "call",
+"text": "Sales to Stuvane Capital represented 35% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C032",
+"dst": "C208",
+"share": 0.08,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of laptops to Ramsey Stores grew in the quarter; Ramsey Stores was 8% of revenue."
+},
+{
+"day": 16,
+"doc": "call",
+"text": "We supply laptops to RAMS, which accounted for 8% of revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "Worrell is a key supplier of handsets to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C034",
+"dst": "C153",
+"share": 0.3,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Stantora Automotive remained one of our largest customers, at 30% of revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "STAA remained one of our largest customers, at 30% of revenue."
+},
+{
+"day": 40,
+"doc": "call",
+"text": "We source copper primarily from KINM."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C035",
+"dst": "C066",
+"share": 0.36,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source transformers primarily from Brightwater."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Cobalt Energy represented 36% of total revenue."
+},
+{
+"day": 23,
+"doc": "call",
+"text": "Sales to Cobalt Energy represented 36% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C036",
+"dst": "C101",
+"share": 0.26,
+"score": 0.966,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Narquist represented 26% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of natural gas from RELU increased."
+},
+{
+"day": 16,
+"doc": "call",
+"text": "Shipments of power to Narquist Networks grew in the quarter; Narquist Networks was 26% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C036",
+"dst": "C135",
+"share": 0.39,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of power from Relvane Utilities increased."
+},
+{
+"day": 16,
+"doc": "call",
+"text": "Sales to Newbury represented 39% of total revenue."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "Relvane Utilities is a key supplier of power to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C037",
+"dst": "C238",
+"share": 0.17,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source obesity drugs primarily from Stanmore Pharma."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Stanmore is a key supplier of obesity drugs to us."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "Shipments of biologics to Orion Markets grew in the quarter; Orion Markets was 17% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C037",
+"dst": "C292",
+"share": 0.2,
+"score": 0.901,
+"status": "accepted",
+"sources": [
+{
+"day": -28,
+"doc": "notice",
+"text": "We entered into a supply agreement with Cobalt Markets, expected to represent about 20% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C040",
+"dst": "C133",
+"share": 0.08,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of chips from Ashby Silicon increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of memory to Paxton grew in the quarter; Paxton was 8% of revenue."
+},
+{
+"day": 38,
+"doc": "call",
+"text": "Sales to Paxton represented 8% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C040",
+"dst": "C182",
+"share": 0.29,
+"score": 0.966,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Bellamy."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Ashby Silicon is a key supplier of wafers to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply chips to Bellamy, which accounted for 29% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C041",
+"dst": "C218",
+"share": null,
+"score": 0.644,
+"status": "review_accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source cloud services primarily from NETD."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of cloud services from NETD increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C041",
+"dst": "C270",
+"share": 0.31,
+"score": 0.906,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply cloud services to Cumora, which accounted for 31% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of hosting to Cumora grew in the quarter; Cumora was 31% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C041",
+"dst": "C277",
+"share": 0.24,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of cloud services from NETD increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of hosting to Marwynn Markets grew in the quarter; Marwynn Markets was 24% of revenue."
+},
+{
+"day": 54,
+"doc": "call",
+"text": "Marwynn Markets transitioned to an alternative supplier."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C042",
+"dst": "C231",
+"share": 0.11,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "STED is a key supplier of laptops to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of servers to Warston Networks grew in the quarter; Warston Networks was 11% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Stequist Devices is a key supplier of laptops to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C044",
+"dst": "C143",
+"share": 0.36,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply specialty chemicals to Zandex Motors, which accounted for 36% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply lithium to Zandex Motors, which accounted for 36% of revenue."
+},
+{
+"day": 11,
+"doc": "notice",
+"text": "We wound down our contract with Zandex Motors in the quarter."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C044",
+"dst": "C285",
+"share": 0.08,
+"score": 0.953,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of lithium from Marston Chemicals increased."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "We supply copper to ORMM, which accounted for 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C045",
+"dst": "C216",
+"share": 0.18,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We supply machinery to Wenlex Power, which accounted for 18% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ormond Industries is a key supplier of machinery to us."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "Sales to Wenlex Power represented 18% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C046",
+"dst": "C015",
+"share": 0.12,
+"score": 0.958,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of power to Hollis grew in the quarter; Hollis was 12% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply power to Hollis Freight, which accounted for 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C046",
+"dst": "C131",
+"share": 0.11,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of electricity from Delmora increased."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "Delmora Utilities is a key supplier of electricity to us."
+},
+{
+"day": 42,
+"doc": "call",
+"text": "Shipments of power to MAWD grew in the quarter; MAWD was 11% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C047",
+"dst": "C298",
+"share": 0.12,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source obesity drugs primarily from Branvik."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to LEMM represented 12% of total revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "Our purchases of obesity drugs from Branvik Biosciences increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C050",
+"dst": "C003",
+"share": 0.21,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of chips from Hawthorne increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply wafers to Solith Mobility, which accounted for 21% of revenue."
+},
+{
+"day": 39,
+"doc": "call",
+"text": "Hawthorne is a key supplier of chips to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C050",
+"dst": "C061",
+"share": 0.18,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of chips from Hawthorne increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Guvik represented 18% of total revenue."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "We supply accelerators to Guvik Data Systems, which accounted for 18% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C052",
+"dst": "C028",
+"share": 0.17,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Quandex represented 17% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of handsets from Delmont Computing increased."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "Delmont Computing is a key supplier of servers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C052",
+"dst": "C121",
+"share": 0.18,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Ashgrove Cloud remained one of our largest customers, at 18% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ashgrove Cloud remained one of our largest customers, at 18% of revenue."
+},
+{
+"day": 8,
+"doc": "call",
+"text": "Delmont Computing is a key supplier of laptops to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C054",
+"dst": "C110",
+"share": 0.12,
+"score": 0.913,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply lithium to Nivik Microdevices, which accounted for 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C054",
+"dst": "C175",
+"share": 0.08,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of lithium to NORE grew in the quarter; NORE was 8% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Norcross represented 8% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Zarmont Chemicals is a key supplier of copper to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C054",
+"dst": "C283",
+"share": 0.12,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of lithium to Lirell Freight grew in the quarter; Lirell Freight was 12% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Lirell."
+},
+{
+"day": 17,
+"doc": "call",
+"text": "We supply specialty chemicals to Lirell Freight, which accounted for 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C056",
+"dst": "C035",
+"share": 0.38,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of power from TAME increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of power to Brightwater Engineering grew in the quarter; Brightwater Engineering was 38% of revenue."
+},
+{
+"day": 41,
+"doc": "call",
+"text": "We supply natural gas to Brightwater, which accounted for 38% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C057",
+"dst": "C008",
+"share": 0.07,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Gevane Stores represented 7% of total revenue."
+},
+{
+"day": 28,
+"doc": "call",
+"text": "We supply vaccines to Gevane Stores, which accounted for 7% of revenue."
+},
+{
+"day": 31,
+"doc": "call",
+"text": "We continued our partnership with Stodex Therapeutics."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C057",
+"dst": "C028",
+"share": 0.28,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of vaccines to Quandex Retail grew in the quarter; Quandex Retail was 28% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Quandex remained one of our largest customers, at 28% of revenue."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "STOT is a key supplier of obesity drugs to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C060",
+"dst": "C031",
+"share": 0.37,
+"score": 0.972,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply accelerators to Renrell, which accounted for 37% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply chips to Renrell, which accounted for 37% of revenue."
+},
+{
+"day": 46,
+"doc": "call",
+"text": "Sales to Renrell Data Systems represented 37% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C060",
+"dst": "C113",
+"share": 0.14,
+"score": 0.934,
+"status": "accepted",
+"sources": [
+{
+"day": 43,
+"doc": "notice",
+"text": "We entered into a supply agreement with Ironwood, expected to represent about 14% of revenue."
+},
+{
+"day": 46,
+"doc": "call",
+"text": "Shipments of wafers to Ironwood Motors grew in the quarter; Ironwood Motors was 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C060",
+"dst": "C211",
+"share": 0.12,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Quill Cloud represented 12% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of accelerators from Fuston Microdevices increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Quill remained one of our largest customers, at 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C062",
+"dst": "C161",
+"share": 0.16,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source servers primarily from Greystone."
+},
+{
+"day": 14,
+"doc": "call",
+"text": "We source handsets primarily from GRED."
+},
+{
+"day": 43,
+"doc": "call",
+"text": "Sales to Glacier Networks represented 16% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C064",
+"dst": "C073",
+"share": 0.15,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply specialty chemicals to Hayward, which accounted for 15% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of lithium from Ivory Metals increased."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of specialty chemicals to Hayward grew in the quarter; Hayward was 15% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C065",
+"dst": "C026",
+"share": 0.2,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Starmora remained one of our largest customers, at 20% of revenue."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "Sales to Starmora Power represented 20% of total revenue."
+},
+{
+"day": 53,
+"doc": "call",
+"text": "We source machinery primarily from Parlith."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C065",
+"dst": "C066",
+"share": 0.25,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of machinery to Cobalt grew in the quarter; Cobalt was 25% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of turbines from Parlith increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "PARE is a key supplier of transformers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C065",
+"dst": "C173",
+"share": null,
+"score": 0.618,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of turbines from Parlith Engineering increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Quenmora Automotive."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C066",
+"dst": "C101",
+"share": 0.39,
+"score": 0.929,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of electricity to Narquist grew in the quarter; Narquist was 39% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C066",
+"dst": "C124",
+"share": 0.1,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of electricity from Cobalt increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source electricity primarily from Cobalt."
+},
+{
+"day": 35,
+"doc": "call",
+"text": "Pinnacle remained one of our largest customers, at 10% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C067",
+"dst": "C128",
+"share": 0.21,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "NIMB is a key supplier of biologics to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply vaccines to Umber, which accounted for 21% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "UMBS remained one of our largest customers, at 21% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C067",
+"dst": "C138",
+"share": 0.12,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply biologics to ARBM, which accounted for 12% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Arbor Markets represented 12% of total revenue."
+},
+{
+"day": 23,
+"doc": "call",
+"text": "We supply vaccines to Arbor Markets, which accounted for 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C067",
+"dst": "C218",
+"share": null,
+"score": 0.576,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source vaccines primarily from Nimbus Biosciences."
+},
+{
+"day": 23,
+"doc": "call",
+"text": "We continued our partnership with Hordex Stores."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C070",
+"dst": "C172",
+"share": 0.06,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply accelerators to Manwynn, which accounted for 6% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Manwynn Electronics remained one of our largest customers, at 6% of revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "Ruston Semiconductor is a key supplier of chips to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C071",
+"dst": "C059",
+"share": 0.21,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Fowynn remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Fowynn Bank remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": 55,
+"doc": "call",
+"text": "MARD is a key supplier of hosting to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C071",
+"dst": "C291",
+"share": 0.38,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of hosting from Marlow increased."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Shipments of cloud services to Horwynn Financial grew in the quarter; Horwynn Financial was 38% of revenue."
+},
+{
+"day": 33,
+"doc": "call",
+"text": "We continued our partnership with Marlow Data Systems."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C072",
+"dst": "C081",
+"share": 0.36,
+"score": 0.98,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of laptops to Silith grew in the quarter; Silith was 36% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Silith Networks."
+},
+{
+"day": 31,
+"doc": "call",
+"text": "Our purchases of handsets from Elstree increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C072",
+"dst": "C158",
+"share": 0.15,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Elstree is a key supplier of servers to us."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "Our purchases of handsets from Elstree increased."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We continued our partnership with Ridgeline."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C072",
+"dst": "C292",
+"share": 0.14,
+"score": 0.882,
+"status": "accepted",
+"sources": [
+{
+"day": 32,
+"doc": "notice",
+"text": "We entered into a supply agreement with Cobalt Markets, expected to represent about 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C074",
+"dst": "C060",
+"share": 0.07,
+"score": 0.968,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of lithium to Fuston Microdevices grew in the quarter; Fuston Microdevices was 7% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source copper primarily from ROWC."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source copper primarily from Rowan."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C075",
+"dst": "C236",
+"share": 0.05,
+"score": 0.957,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply machinery to Corvid, which accounted for 5% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of turbines to Corvid grew in the quarter; Corvid was 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C075",
+"dst": "C275",
+"share": 0.18,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with HOLU."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Hollis Utilities represented 18% of total revenue."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Sales to Hollis represented 18% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C076",
+"dst": "C104",
+"share": 0.15,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Quarvane represented 15% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of electricity from Kirkwood Energy increased."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "Quarvane Chemicals remained one of our largest customers, at 15% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C077",
+"dst": "C098",
+"share": 0.14,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Prescott remained one of our largest customers, at 14% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of vaccines from KENT increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of obesity drugs from KENT increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C080",
+"dst": "C133",
+"share": 0.05,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Paxton Automotive represented 5% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source chips primarily from Trudex Microdevices."
+},
+{
+"day": 3,
+"doc": "call",
+"text": "Shipments of chips to Paxton Automotive grew in the quarter; Paxton Automotive was 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C080",
+"dst": "C173",
+"share": 0.29,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Quenmora Automotive represented 29% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Quenmora Automotive remained one of our largest customers, at 29% of revenue."
+},
+{
+"day": 3,
+"doc": "call",
+"text": "Sales to Quenmora represented 29% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C081",
+"dst": "C058",
+"share": 0.37,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source cloud services primarily from Silith."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Hirell remained one of our largest customers, at 37% of revenue."
+},
+{
+"day": 31,
+"doc": "call",
+"text": "HIRM remained one of our largest customers, at 37% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C084",
+"dst": "C200",
+"share": 0.3,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Lemora is a key supplier of specialty chemicals to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Winslow Microdevices represented 30% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source specialty chemicals primarily from Lemora."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C085",
+"dst": "C243",
+"share": 0.24,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of turbines from Northwind increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Tidewater remained one of our largest customers, at 24% of revenue."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "We source turbines primarily from Northwind Freight."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C085",
+"dst": "C293",
+"share": 0.2,
+"score": 0.91,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply machinery to Larchmont, which accounted for 20% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source machinery primarily from Northwind Freight."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C086",
+"dst": "C021",
+"share": 0.17,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "MARC remained one of our largest customers, at 17% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Marwynn Cloud remained one of our largest customers, at 17% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Marwynn represented 17% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C086",
+"dst": "C085",
+"share": 0.4,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source natural gas primarily from Memont Utilities."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply electricity to Northwind Freight, which accounted for 40% of revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "We supply power to Northwind, which accounted for 40% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C086",
+"dst": "C141",
+"share": 0.08,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source natural gas primarily from Memont."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Bramwell Cloud remained one of our largest customers, at 8% of revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "We supply electricity to Bramwell Cloud, which accounted for 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C087",
+"dst": "C058",
+"share": 0.19,
+"score": 0.964,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of biologics from Ember Therapeutics increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Hirell Markets remained one of our largest customers, at 19% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of obesity drugs from Ember Therapeutics increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C087",
+"dst": "C148",
+"share": null,
+"score": 0.413,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of vaccines from Ember Therapeutics increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C090",
+"dst": "C262",
+"share": 0.31,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source accelerators primarily from Porvane Microdevices."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply accelerators to Radcliffe, which accounted for 31% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source accelerators primarily from PORM."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C091",
+"dst": "C048",
+"share": 0.07,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of cloud services from Ostler Cloud increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Brarmont remained one of our largest customers, at 7% of revenue."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "Our purchases of cloud services from Ostler Cloud increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C091",
+"dst": "C229",
+"share": 0.33,
+"score": 0.978,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source cloud services primarily from Ostler Cloud."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Harbor Capital represented 33% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Ostler Cloud."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C092",
+"dst": "C051",
+"share": 0.08,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Kendara Data Systems represented 8% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply laptops to Kendara, which accounted for 8% of revenue."
+},
+{
+"day": 23,
+"doc": "call",
+"text": "Kendara Data Systems remained one of our largest customers, at 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C092",
+"dst": "C081",
+"share": 0.08,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of servers to Silith Networks grew in the quarter; Silith Networks was 8% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply handsets to Silith Networks, which accounted for 8% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "SILN remained one of our largest customers, at 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C094",
+"dst": "C105",
+"share": 0.06,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of lithium from Folex increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source lithium primarily from Folex."
+},
+{
+"day": 48,
+"doc": "call",
+"text": "FOLC is a key supplier of lithium to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C095",
+"dst": "C123",
+"share": 0.14,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of machinery from Harlex increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Hadley represented 14% of total revenue."
+},
+{
+"day": -10,
+"doc": "notice",
+"text": "We wound down our contract with HADM in the quarter."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C095",
+"dst": "C279",
+"share": 0.05,
+"score": 0.978,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to DORE represented 5% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of machinery to Dorlex Energy grew in the quarter; Dorlex Energy was 5% of revenue."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "Sales to Dorlex Energy represented 5% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C096",
+"dst": "C151",
+"share": 0.08,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of natural gas to Westmere grew in the quarter; Westmere was 8% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Westmere Data Systems represented 8% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Hartwell Utilities is a key supplier of natural gas to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C097",
+"dst": "C018",
+"share": 0.1,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply biologics to Nemont Markets, which accounted for 10% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Granite is a key supplier of vaccines to us."
+},
+{
+"day": 42,
+"doc": "call",
+"text": "Sales to Nemont Markets represented 10% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C097",
+"dst": "C238",
+"share": 0.05,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source vaccines primarily from GRAB."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply obesity drugs to Orion, which accounted for 5% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source obesity drugs primarily from GRAB."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C100",
+"dst": "C093",
+"share": 0.14,
+"score": 0.963,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Murell Microdevices is a key supplier of memory to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply accelerators to Corquist Mobility, which accounted for 14% of revenue."
+},
+{
+"day": 4,
+"doc": "call",
+"text": "Shipments of memory to Corquist Mobility grew in the quarter; Corquist Mobility was 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C100",
+"dst": "C162",
+"share": 0.1,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Didex Electronics."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of memory from Murell increased."
+},
+{
+"day": 4,
+"doc": "call",
+"text": "Didex Electronics remained one of our largest customers, at 10% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C101",
+"dst": "C028",
+"share": 0.09,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of compute capacity from Narquist Networks increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of hosting to Quandex Retail grew in the quarter; Quandex Retail was 9% of revenue."
+},
+{
+"day": 48,
+"doc": "call",
+"text": "We supply cloud services to Quandex Retail, which accounted for 9% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C101",
+"dst": "C139",
+"share": 0.28,
+"score": 0.967,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply compute capacity to Venlex Bank, which accounted for 28% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Venlex remained one of our largest customers, at 28% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of compute capacity to Venlex grew in the quarter; Venlex was 28% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C102",
+"dst": "C088",
+"share": 0.29,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of handsets from Danforth Electronics increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Juniper Stores remained one of our largest customers, at 29% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to JUNS represented 29% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C102",
+"dst": "C098",
+"share": 0.27,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of servers to Prescott Markets grew in the quarter; Prescott Markets was 27% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Prescott represented 27% of total revenue."
+},
+{
+"day": 44,
+"doc": "call",
+"text": "We source handsets primarily from Danforth Electronics."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C102",
+"dst": "C231",
+"share": 0.09,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Warston remained one of our largest customers, at 9% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Danforth is a key supplier of laptops to us."
+},
+{
+"day": 33,
+"doc": "call",
+"text": "We continued our partnership with WARN."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C104",
+"dst": "C090",
+"share": 0.21,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Porvane Microdevices represented 21% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Porvane represented 21% of total revenue."
+},
+{
+"day": 31,
+"doc": "call",
+"text": "Our purchases of copper from Quarvane Chemicals increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C104",
+"dst": "C095",
+"share": 0.22,
+"score": 0.978,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of lithium from Quarvane increased."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply lithium to Harlex Freight, which accounted for 22% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply specialty chemicals to Harlex Freight, which accounted for 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C104",
+"dst": "C210",
+"share": 0.07,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Hartora represented 7% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply specialty chemicals to HASB, which accounted for 7% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of lithium to Hartora Silicon grew in the quarter; Hartora Silicon was 7% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C105",
+"dst": "C036",
+"share": 0.34,
+"score": 0.962,
+"status": "accepted",
+"sources": [
+{
+"day": 29,
+"doc": "notice",
+"text": "We entered into a supply agreement with Relvane Utilities, expected to represent about 34% of revenue."
+},
+{
+"day": 48,
+"doc": "call",
+"text": "Relvane Utilities remained one of our largest customers, at 34% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C105",
+"dst": "C206",
+"share": 0.14,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Sable Power represented 14% of total revenue."
+},
+{
+"day": 48,
+"doc": "call",
+"text": "We supply transformers to Sable Power, which accounted for 14% of revenue."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "Our purchases of turbines from Yarrow Freight increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C105",
+"dst": "C233",
+"share": 0.11,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "GIWA remained one of our largest customers, at 11% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of turbines to Giwynn Automotive grew in the quarter; Giwynn Automotive was 11% of revenue."
+},
+{
+"day": 48,
+"doc": "call",
+"text": "Shipments of machinery to Giwynn Automotive grew in the quarter; Giwynn Automotive was 11% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C106",
+"dst": "C044",
+"share": 0.12,
+"score": 0.912,
+"status": "accepted",
+"sources": [
+{
+"day": 27,
+"doc": "notice",
+"text": "We entered into a supply agreement with Marston, expected to represent about 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C107",
+"dst": "C068",
+"share": 0.27,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Galloway Biosciences is a key supplier of biologics to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of obesity drugs to Grantley grew in the quarter; Grantley was 27% of revenue."
+},
+{
+"day": 57,
+"doc": "call",
+"text": "Galloway Biosciences is a key supplier of biologics to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C107",
+"dst": "C128",
+"share": 0.08,
+"score": 0.954,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Umber remained one of our largest customers, at 8% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source obesity drugs primarily from Galloway."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C107",
+"dst": "C270",
+"share": 0.25,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of obesity drugs from Galloway increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of obesity drugs to CUMM grew in the quarter; CUMM was 25% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of obesity drugs from Galloway Biosciences increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C110",
+"dst": "C151",
+"share": 0.18,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source accelerators primarily from Nivik Microdevices."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to WESD represented 18% of total revenue."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "WESD transitioned to an alternative supplier."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C111",
+"dst": "C018",
+"share": 0.24,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply cloud services to Nemont Markets, which accounted for 24% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply compute capacity to Nemont, which accounted for 24% of revenue."
+},
+{
+"day": 36,
+"doc": "call",
+"text": "Sales to Nemont Markets represented 24% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C111",
+"dst": "C108",
+"share": null,
+"score": 0.956,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Tanmont Data Systems is a key supplier of cloud services to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of cloud services from Tanmont Data Systems increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C111",
+"dst": "C292",
+"share": 0.21,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of hosting from Tanmont increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Cobalt remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source cloud services primarily from Tanmont."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C112",
+"dst": "C138",
+"share": 0.1,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply servers to Arbor Markets, which accounted for 10% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Calder Devices is a key supplier of laptops to us."
+},
+{
+"day": 4,
+"doc": "call",
+"text": "We source servers primarily from Calder Devices."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C114",
+"dst": "C213",
+"share": null,
+"score": 0.897,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Velex Materials is a key supplier of lithium to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C115",
+"dst": "C076",
+"share": 0.06,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply turbines to Kirkwood Energy, which accounted for 6% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Penbrook Engineering is a key supplier of machinery to us."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "We source machinery primarily from Penbrook."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C115",
+"dst": "C126",
+"share": 0.24,
+"score": 0.923,
+"status": "accepted",
+"sources": [
+{
+"day": -9,
+"doc": "notice",
+"text": "We entered into a supply agreement with Stanrell Utilities, expected to represent about 24% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C116",
+"dst": "C011",
+"share": 0.05,
+"score": 0.979,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source electricity primarily from Quarry."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of power to Davane Data Systems grew in the quarter; Davane Data Systems was 5% of revenue."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "Our purchases of electricity from Quarry Utilities increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C116",
+"dst": "C185",
+"share": 0.06,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of electricity to Valemont Industries grew in the quarter; Valemont Industries was 6% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Quarry Utilities is a key supplier of natural gas to us."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Valemont Industries remained one of our largest customers, at 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C116",
+"dst": "C280",
+"share": 0.33,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Montague."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source natural gas primarily from Quarry."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Montague remained one of our largest customers, at 33% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C117",
+"dst": "C168",
+"share": 0.06,
+"score": 0.973,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Rurell."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of obesity drugs to Fenmont grew in the quarter; Fenmont was 6% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source vaccines primarily from Rurell."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C117",
+"dst": "C208",
+"share": 0.05,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Ramsey Stores remained one of our largest customers, at 5% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of biologics to RAMS grew in the quarter; RAMS was 5% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply obesity drugs to Ramsey, which accounted for 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C120",
+"dst": "C133",
+"share": 0.33,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of chips from HARS increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply accelerators to Paxton, which accounted for 33% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Hardex Semiconductor is a key supplier of chips to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C120",
+"dst": "C193",
+"share": 0.32,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of chips to Pimora grew in the quarter; Pimora was 32% of revenue."
+},
+{
+"day": 18,
+"doc": "call",
+"text": "Our purchases of memory from Hardex Semiconductor increased."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Shipments of memory to Pimora grew in the quarter; Pimora was 32% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C121",
+"dst": "C058",
+"share": 0.06,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source cloud services primarily from Ashgrove Cloud."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to HIRM represented 6% of total revenue."
+},
+{
+"day": 8,
+"doc": "call",
+"text": "Hirell Markets remained one of our largest customers, at 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C121",
+"dst": "C188",
+"share": 0.2,
+"score": 0.913,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We supply hosting to Sheridan, which accounted for 20% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C122",
+"dst": "C041",
+"share": 0.26,
+"score": 0.96,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Netherby Data Systems remained one of our largest customers, at 26% of revenue."
+},
+{
+"day": 54,
+"doc": "call",
+"text": "Jasper Computing is a key supplier of servers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C122",
+"dst": "C131",
+"share": 0.27,
+"score": 0.945,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Mawynn Data Systems represented 27% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply laptops to MAWD, which accounted for 27% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C124",
+"dst": "C243",
+"share": 0.37,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Pinnacle Metals is a key supplier of copper to us."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "Our purchases of lithium from Pinnacle increased."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "Shipments of lithium to Tidewater grew in the quarter; Tidewater was 37% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C125",
+"dst": "C113",
+"share": null,
+"score": 0.491,
+"status": "review_accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of machinery from Kingsmere Industries increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C125",
+"dst": "C183",
+"share": 0.18,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Kingsmere Industries."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Wenston represented 18% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Wenston Automotive represented 18% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C126",
+"dst": "C174",
+"share": 0.34,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Dandex Metals remained one of our largest customers, at 34% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Dandex Metals remained one of our largest customers, at 34% of revenue."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "Dandex Metals remained one of our largest customers, at 34% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C126",
+"dst": "C194",
+"share": 0.3,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of natural gas to MAVC grew in the quarter; MAVC was 30% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of natural gas from Stanrell increased."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Mavane Chemicals remained one of our largest customers, at 30% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C127",
+"dst": "C218",
+"share": 0.32,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of obesity drugs from Dawynn increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source obesity drugs primarily from Dawynn Biosciences."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of obesity drugs to Hordex grew in the quarter; Hordex was 32% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C127",
+"dst": "C298",
+"share": 0.21,
+"score": 0.979,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Lemora represented 21% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Lemora remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": 23,
+"doc": "call",
+"text": "Lemora Markets remained one of our largest customers, at 21% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C130",
+"dst": "C212",
+"share": 0.06,
+"score": 0.967,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply memory to Lanmont Computing, which accounted for 6% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source chips primarily from Nesbitt Semiconductor."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to LACB represented 6% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C131",
+"dst": "C238",
+"share": null,
+"score": 0.652,
+"status": "review_accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of hosting from MAWD increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C132",
+"dst": "C018",
+"share": 0.11,
+"score": 0.952,
+"status": "accepted",
+"sources": [
+{
+"day": 9,
+"doc": "notice",
+"text": "We entered into a supply agreement with Nemont Markets, expected to represent about 11% of revenue."
+},
+{
+"day": 31,
+"doc": "call",
+"text": "Nemont remained one of our largest customers, at 11% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C132",
+"dst": "C181",
+"share": 0.18,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Zartora represented 18% of total revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source servers primarily from Oxley."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Zartora represented 18% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C134",
+"dst": "C000",
+"share": 0.12,
+"score": 0.921,
+"status": "accepted",
+"sources": [
+{
+"day": 42,
+"doc": "notice",
+"text": "We entered into a supply agreement with CUMS, expected to represent about 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C134",
+"dst": "C030",
+"share": 0.25,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of copper to Montague grew in the quarter; Montague was 25% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Montague Silicon remained one of our largest customers, at 25% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of lithium to Montague Silicon grew in the quarter; Montague Silicon was 25% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C134",
+"dst": "C180",
+"share": 0.28,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with Davenant Metals."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Blackthorn represented 28% of total revenue."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "We supply lithium to Blackthorn Semiconductor, which accounted for 28% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C135",
+"dst": "C156",
+"share": 0.18,
+"score": 0.98,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of turbines to Pirell grew in the quarter; Pirell was 18% of revenue."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "We source turbines primarily from Newbury Engineering."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "Pirell Utilities remained one of our largest customers, at 18% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C135",
+"dst": "C279",
+"share": 0.24,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Newbury Engineering is a key supplier of machinery to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source machinery primarily from Newbury Engineering."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to DORE represented 24% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C136",
+"dst": "C034",
+"share": 0.09,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Kinsale Materials."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply electricity to Kinsale, which accounted for 9% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Thorne Utilities is a key supplier of power to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C136",
+"dst": "C054",
+"share": 0.1,
+"score": 0.893,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply electricity to ZARC, which accounted for 10% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C136",
+"dst": "C141",
+"share": 0.32,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Bramwell Cloud remained one of our largest customers, at 32% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Bramwell Cloud represented 32% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of natural gas from Thorne Utilities increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C137",
+"dst": "C198",
+"share": 0.33,
+"score": 0.915,
+"status": "accepted",
+"sources": [
+{
+"day": 57,
+"doc": "call",
+"text": "Chalmers Stores remained one of our largest customers, at 33% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C140",
+"dst": "C011",
+"share": 0.09,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source memory primarily from Trevelyan Silicon."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply chips to Davane Data Systems, which accounted for 9% of revenue."
+},
+{
+"day": 50,
+"doc": "call",
+"text": "We supply accelerators to DAVD, which accounted for 9% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C140",
+"dst": "C062",
+"share": 0.36,
+"score": 0.966,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "GRED remained one of our largest customers, at 36% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Greystone remained one of our largest customers, at 36% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of accelerators from Trevelyan Silicon increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C140",
+"dst": "C212",
+"share": 0.15,
+"score": 0.951,
+"status": "accepted",
+"sources": [
+{
+"day": 5,
+"doc": "notice",
+"text": "We entered into a supply agreement with Lanmont Computing, expected to represent about 15% of revenue."
+},
+{
+"day": 50,
+"doc": "call",
+"text": "Sales to Lanmont Computing represented 15% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C141",
+"dst": "C009",
+"share": 0.14,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Tadex Financial represented 14% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Bramwell Cloud."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with TADF."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C141",
+"dst": "C229",
+"share": 0.07,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to HARC represented 7% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Bramwell Cloud is a key supplier of compute capacity to us."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Harbor remained one of our largest customers, at 7% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C142",
+"dst": "C241",
+"share": 0.2,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Stellex Electronics."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source handsets primarily from Stellex."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Shipments of laptops to Stubrook grew in the quarter; Stubrook was 20% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C142",
+"dst": "C299",
+"share": 0.06,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "EMBN remained one of our largest customers, at 6% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Stellex is a key supplier of handsets to us."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Sales to EMBN represented 6% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C144",
+"dst": "C245",
+"share": 0.36,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of lithium to MELE grew in the quarter; MELE was 36% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Melmont Engineering remained one of our largest customers, at 36% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply copper to Melmont, which accounted for 36% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C145",
+"dst": "C023",
+"share": 0.11,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of transformers to Fandara grew in the quarter; Fandara was 11% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply machinery to Fandara Mobility, which accounted for 11% of revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "We supply machinery to Fandara, which accounted for 11% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C145",
+"dst": "C246",
+"share": 0.24,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of transformers from WHIF increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Dunmore Energy."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of turbines to Dunmore Energy grew in the quarter; Dunmore Energy was 24% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C145",
+"dst": "C274",
+"share": 0.16,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of machinery to TREM grew in the quarter; TREM was 16% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Whitcombe is a key supplier of machinery to us."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "Our purchases of machinery from Whitcombe Freight increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C146",
+"dst": "C101",
+"share": 0.29,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of power to Narquist Networks grew in the quarter; Narquist Networks was 29% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Thurlow is a key supplier of power to us."
+},
+{
+"day": 48,
+"doc": "call",
+"text": "We continued our partnership with Thurlow."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C146",
+"dst": "C125",
+"share": 0.36,
+"score": 0.957,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Thurlow is a key supplier of power to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of natural gas to KINI grew in the quarter; KINI was 36% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C147",
+"dst": "C048",
+"share": 0.39,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Brarmont represented 39% of total revenue."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "We supply obesity drugs to Brarmont Retail, which accounted for 39% of revenue."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "Our purchases of biologics from RAIP increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C147",
+"dst": "C278",
+"share": 0.17,
+"score": 0.974,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Langley remained one of our largest customers, at 17% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of biologics from Rainford Pharma increased."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "We supply vaccines to Langley Markets, which accounted for 17% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C150",
+"dst": "C001",
+"share": 0.38,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "CARN remained one of our largest customers, at 38% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of wafers to Carrick Networks grew in the quarter; Carrick Networks was 38% of revenue."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We source chips primarily from Zarell Microdevices."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C150",
+"dst": "C022",
+"share": 0.27,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Wewynn Computing remained one of our largest customers, at 27% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Wewynn remained one of our largest customers, at 27% of revenue."
+},
+{
+"day": 14,
+"doc": "call",
+"text": "Sales to Wewynn represented 27% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C151",
+"dst": "C048",
+"share": 0.09,
+"score": 0.979,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply compute capacity to Brarmont Retail, which accounted for 9% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Brarmont Retail represented 9% of total revenue."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "Brarmont Retail remained one of our largest customers, at 9% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C151",
+"dst": "C079",
+"share": 0.12,
+"score": 0.932,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Apex remained one of our largest customers, at 12% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C151",
+"dst": "C099",
+"share": 0.29,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source hosting primarily from Westmere Data Systems."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of hosting to QUEB grew in the quarter; QUEB was 29% of revenue."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "We supply compute capacity to Quevik Bank, which accounted for 29% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C152",
+"dst": "C221",
+"share": 0.07,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source laptops primarily from Penrose Devices."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply handsets to PEVC, which accounted for 7% of revenue."
+},
+{
+"day": 20,
+"doc": "call",
+"text": "Sales to Pevik represented 7% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C154",
+"dst": "C020",
+"share": 0.37,
+"score": 0.887,
+"status": "accepted",
+"sources": [
+{
+"day": 4,
+"doc": "notice",
+"text": "We entered into a supply agreement with UPLS, expected to represent about 37% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C154",
+"dst": "C143",
+"share": 0.14,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply copper to ZANM, which accounted for 14% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply specialty chemicals to Zandex, which accounted for 14% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of specialty chemicals from Farvik Materials increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C154",
+"dst": "C200",
+"share": null,
+"score": 0.894,
+"status": "accepted",
+"sources": [
+{
+"day": 47,
+"doc": "call",
+"text": "Farvik is a key supplier of lithium to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C155",
+"dst": "C023",
+"share": 0.26,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source transformers primarily from Fuvane."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of turbines from Fuvane increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Fandara Mobility."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C155",
+"dst": "C043",
+"share": 0.06,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with Fuvane Engineering."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Fenwick Mobility remained one of our largest customers, at 6% of revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "We supply machinery to Fenwick Mobility, which accounted for 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C155",
+"dst": "C126",
+"share": 0.08,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with FUVE."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Stanrell remained one of our largest customers, at 8% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of turbines to Stanrell Utilities grew in the quarter; Stanrell Utilities was 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C156",
+"dst": "C164",
+"share": 0.19,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of natural gas from Pirell Utilities increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Waverley."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source electricity primarily from PIRU."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C157",
+"dst": "C048",
+"share": 0.07,
+"score": 0.92,
+"status": "accepted",
+"sources": [
+{
+"day": 50,
+"doc": "call",
+"text": "Brarmont Retail remained one of our largest customers, at 7% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C157",
+"dst": "C188",
+"share": 0.13,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Sheridan Retail represented 13% of total revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of biologics to Sheridan grew in the quarter; Sheridan was 13% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Wexford is a key supplier of vaccines to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C160",
+"dst": "C101",
+"share": 0.25,
+"score": 0.958,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source wafers primarily from RIQS."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Narquist Networks represented 25% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C160",
+"dst": "C172",
+"share": 0.3,
+"score": 0.978,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of wafers to MANE grew in the quarter; MANE was 30% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Manwynn Electronics represented 30% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Riquist Silicon is a key supplier of wafers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C161",
+"dst": "C108",
+"share": 0.12,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -29,
+"doc": "notice",
+"text": "We entered into a supply agreement with STAR, expected to represent about 12% of revenue."
+},
+{
+"day": 14,
+"doc": "call",
+"text": "We supply hosting to STAR, which accounted for 12% of revenue."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "GLAN is a key supplier of cloud services to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C161",
+"dst": "C118",
+"share": 0.22,
+"score": 0.955,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source hosting primarily from Glacier Networks."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Trovane remained one of our largest customers, at 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C162",
+"dst": "C191",
+"share": 0.19,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of laptops from DIDE increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Didex Electronics is a key supplier of handsets to us."
+},
+{
+"day": 17,
+"doc": "call",
+"text": "We supply servers to Howynn Networks, which accounted for 19% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C164",
+"dst": "C155",
+"share": 0.18,
+"score": 0.958,
+"status": "accepted",
+"sources": [
+{
+"day": 7,
+"doc": "notice",
+"text": "We entered into a supply agreement with Fuvane, expected to represent about 18% of revenue."
+},
+{
+"day": 37,
+"doc": "call",
+"text": "Shipments of copper to FUVE grew in the quarter; FUVE was 18% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C164",
+"dst": "C285",
+"share": 0.22,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of copper from Waverley increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply specialty chemicals to Ormond Motors, which accounted for 22% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ormond Motors remained one of our largest customers, at 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C165",
+"dst": "C056",
+"share": 0.07,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply turbines to Tamarind, which accounted for 7% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of transformers from Ranbrook increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Tamarind."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C165",
+"dst": "C223",
+"share": 0.19,
+"score": 0.978,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Bluefin Motors remained one of our largest customers, at 19% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Ranbrook is a key supplier of turbines to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "BLUM remained one of our largest customers, at 19% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C165",
+"dst": "C275",
+"share": 0.21,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of machinery to Hollis grew in the quarter; Hollis was 21% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "RANI is a key supplier of transformers to us."
+},
+{
+"day": 34,
+"doc": "call",
+"text": "Sales to Hollis Utilities represented 21% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C166",
+"dst": "C194",
+"share": 0.05,
+"score": 0.973,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of power to Mavane Chemicals grew in the quarter; Mavane Chemicals was 5% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source natural gas primarily from Crowther."
+},
+{
+"day": 57,
+"doc": "call",
+"text": "Shipments of natural gas to Mavane grew in the quarter; Mavane was 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C167",
+"dst": "C088",
+"share": 0.07,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply obesity drugs to Juniper, which accounted for 7% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of biologics from Carwynn Biosciences increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of obesity drugs to Juniper grew in the quarter; Juniper was 7% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C170",
+"dst": "C191",
+"share": 0.26,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of wafers from Gumont Microdevices increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Gumont is a key supplier of wafers to us."
+},
+{
+"day": 56,
+"doc": "call",
+"text": "Howynn Networks remained one of our largest customers, at 26% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C171",
+"dst": "C149",
+"share": 0.17,
+"score": 0.925,
+"status": "accepted",
+"sources": [
+{
+"day": 51,
+"doc": "notice",
+"text": "We entered into a supply agreement with Torlex Financial, expected to represent about 17% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C171",
+"dst": "C198",
+"share": 0.29,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply hosting to Chalmers Stores, which accounted for 29% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source cloud services primarily from Venvik Cloud."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "Chalmers Stores remained one of our largest customers, at 29% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C171",
+"dst": "C278",
+"share": 0.19,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Langley Markets."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Langley Markets represented 19% of total revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "We supply hosting to Langley, which accounted for 19% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C172",
+"dst": "C011",
+"share": 0.38,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Manwynn Electronics is a key supplier of handsets to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "MANE is a key supplier of servers to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply handsets to Davane, which accounted for 38% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C174",
+"dst": "C075",
+"share": 0.26,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Ralex Industries remained one of our largest customers, at 26% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Ralex Industries represented 26% of total revenue."
+},
+{
+"day": 20,
+"doc": "call",
+"text": "Sales to Ralex Industries represented 26% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C174",
+"dst": "C145",
+"share": 0.06,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We supply copper to Whitcombe, which accounted for 6% of revenue."
+},
+{
+"day": 20,
+"doc": "call",
+"text": "Sales to Whitcombe Freight represented 6% of total revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "Our purchases of copper from Dandex Metals increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C174",
+"dst": "C294",
+"share": 0.34,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of lithium to Elstree grew in the quarter; Elstree was 34% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source specialty chemicals primarily from Dandex Metals."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Dandex Metals."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C175",
+"dst": "C043",
+"share": 0.05,
+"score": 0.972,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Fenwick Mobility represented 5% of total revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of machinery to FENM grew in the quarter; FENM was 5% of revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "Fenwick Mobility remained one of our largest customers, at 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C175",
+"dst": "C233",
+"share": 0.08,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of machinery to Giwynn Automotive grew in the quarter; Giwynn Automotive was 8% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of machinery from Norcross Engineering increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of turbines to Giwynn Automotive grew in the quarter; Giwynn Automotive was 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C176",
+"dst": "C151",
+"share": 0.27,
+"score": 0.936,
+"status": "accepted",
+"sources": [
+{
+"day": -27,
+"doc": "notice",
+"text": "We entered into a supply agreement with Westmere Data Systems, expected to represent about 27% of revenue."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "Oakridge is a key supplier of natural gas to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C176",
+"dst": "C284",
+"share": 0.19,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Stequist remained one of our largest customers, at 19% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source power primarily from Oakridge."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Stequist remained one of our largest customers, at 19% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C177",
+"dst": "C008",
+"share": 0.05,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Brelrell is a key supplier of biologics to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of vaccines from Brelrell Therapeutics increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply vaccines to Gevane Stores, which accounted for 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C180",
+"dst": "C181",
+"share": 0.31,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source memory primarily from Blackthorn."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Zartora Networks remained one of our largest customers, at 31% of revenue."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Our purchases of memory from Blackthorn increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C180",
+"dst": "C251",
+"share": 0.05,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of accelerators to Wuston Data Systems grew in the quarter; Wuston Data Systems was 5% of revenue."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "We continued our partnership with Blackthorn Semiconductor."
+},
+{
+"day": 53,
+"doc": "call",
+"text": "Sales to Wuston Data Systems represented 5% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C181",
+"dst": "C088",
+"share": 0.09,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of compute capacity from Zartora Networks increased."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Sales to Juniper Stores represented 9% of total revenue."
+},
+{
+"day": 57,
+"doc": "call",
+"text": "Our purchases of compute capacity from Zartora Networks increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C181",
+"dst": "C179",
+"share": 0.11,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source compute capacity primarily from ZARN."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of compute capacity to Revik grew in the quarter; Revik was 11% of revenue."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Sales to Revik Capital represented 11% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C181",
+"dst": "C218",
+"share": 0.1,
+"score": 0.963,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Hordex Stores remained one of our largest customers, at 10% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Zartora is a key supplier of cloud services to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C182",
+"dst": "C121",
+"share": 0.29,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source servers primarily from BELC."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ashgrove Cloud remained one of our largest customers, at 29% of revenue."
+},
+{
+"day": 8,
+"doc": "call",
+"text": "Our purchases of servers from Bellamy Computing increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C184",
+"dst": "C195",
+"share": 0.22,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of specialty chemicals to Taston grew in the quarter; Taston was 22% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Taston represented 22% of total revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "We supply copper to Taston Freight, which accounted for 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C185",
+"dst": "C279",
+"share": 0.22,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Dorlex Energy."
+},
+{
+"day": 12,
+"doc": "call",
+"text": "Sales to Dorlex Energy represented 22% of total revenue."
+},
+{
+"day": 54,
+"doc": "call",
+"text": "Valemont Industries is a key supplier of turbines to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C186",
+"dst": "C024",
+"share": 0.09,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Fanlex Power is a key supplier of power to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of electricity from Fanlex Power increased."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "We continued our partnership with Fanlex."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C187",
+"dst": "C178",
+"share": 0.15,
+"score": 0.934,
+"status": "accepted",
+"sources": [
+{
+"day": 24,
+"doc": "notice",
+"text": "We entered into a supply agreement with Selwyn Stores, expected to represent about 15% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C187",
+"dst": "C238",
+"share": null,
+"score": 0.513,
+"status": "review_accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source obesity drugs primarily from Onyx."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C190",
+"dst": "C191",
+"share": 0.1,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Howynn represented 10% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Kubrook Semiconductor is a key supplier of accelerators to us."
+},
+{
+"day": 3,
+"doc": "call",
+"text": "Howynn Networks remained one of our largest customers, at 10% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C191",
+"dst": "C049",
+"share": 0.24,
+"score": 0.967,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Driftwood Financial represented 24% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source compute capacity primarily from HOWN."
+},
+{
+"day": 6,
+"doc": "call",
+"text": "Sales to Driftwood represented 24% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C191",
+"dst": "C199",
+"share": 0.28,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply hosting to Pelex Bank, which accounted for 28% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source hosting primarily from Howynn."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of hosting to PELB grew in the quarter; PELB was 28% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C192",
+"dst": "C121",
+"share": 0.29,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Ashgrove remained one of our largest customers, at 29% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with Ashgrove Cloud."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply laptops to ASHC, which accounted for 29% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C192",
+"dst": "C141",
+"share": 0.27,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply laptops to Bramwell Cloud, which accounted for 27% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of laptops from HORE increased."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Our purchases of servers from Horquist Electronics increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C194",
+"dst": "C075",
+"share": 0.15,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of copper from Mavane Chemicals increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ralex Industries remained one of our largest customers, at 15% of revenue."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "We source copper primarily from Mavane."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C194",
+"dst": "C090",
+"share": 0.05,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Porvane remained one of our largest customers, at 5% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Porvane Microdevices represented 5% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Porvane."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C195",
+"dst": "C056",
+"share": null,
+"score": 0.465,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of transformers from Taston increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C196",
+"dst": "C135",
+"share": 0.36,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Newbury Engineering represented 36% of total revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of electricity from Durward Utilities increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Newbury Engineering represented 36% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C197",
+"dst": "C158",
+"share": 0.16,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of biologics from Thistle increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "RIDS remained one of our largest customers, at 16% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of biologics to Ridgeline grew in the quarter; Ridgeline was 16% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C200",
+"dst": "C172",
+"share": 0.13,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of wafers from Winslow increased."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of accelerators to Manwynn Electronics grew in the quarter; Manwynn Electronics was 13% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Manwynn Electronics represented 13% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C200",
+"dst": "C253",
+"share": 0.28,
+"score": 0.897,
+"status": "accepted",
+"sources": [
+{
+"day": -16,
+"doc": "notice",
+"text": "We entered into a supply agreement with Yardley Mobility, expected to represent about 28% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C201",
+"dst": "C039",
+"share": 0.19,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source hosting primarily from Glenmore Cloud."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply hosting to Lirell Financial, which accounted for 19% of revenue."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "We supply compute capacity to LIRF, which accounted for 19% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C201",
+"dst": "C239",
+"share": 0.19,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply cloud services to Indigo Financial, which accounted for 19% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source compute capacity primarily from Glenmore Cloud."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Indigo remained one of our largest customers, at 19% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C202",
+"dst": "C268",
+"share": 0.32,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of handsets from Linwood increased."
+},
+{
+"day": 26,
+"doc": "call",
+"text": "We source laptops primarily from Linwood Devices."
+},
+{
+"day": 35,
+"doc": "call",
+"text": "Shipments of servers to Helios grew in the quarter; Helios was 32% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C204",
+"dst": "C043",
+"share": 0.33,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source lithium primarily from Silverton Materials."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply copper to Fenwick Mobility, which accounted for 33% of revenue."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "We source copper primarily from Silverton."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C204",
+"dst": "C290",
+"share": 0.14,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of specialty chemicals from Silverton Materials increased."
+},
+{
+"day": 12,
+"doc": "call",
+"text": "Our purchases of specialty chemicals from Silverton Materials increased."
+},
+{
+"day": 22,
+"doc": "call",
+"text": "We supply copper to Fuston, which accounted for 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C205",
+"dst": "C066",
+"share": null,
+"score": 0.959,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Mellex Industries is a key supplier of transformers to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Mellex Industries is a key supplier of transformers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C205",
+"dst": "C263",
+"share": 0.23,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of turbines from MELI increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Rookwood Motors remained one of our largest customers, at 23% of revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "Mellex Industries is a key supplier of turbines to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C206",
+"dst": "C185",
+"share": 0.07,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of natural gas from Sable Power increased."
+},
+{
+"day": 12,
+"doc": "call",
+"text": "Our purchases of power from Sable increased."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We supply electricity to Valemont Industries, which accounted for 7% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C206",
+"dst": "C241",
+"share": 0.08,
+"score": 0.973,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "STUD remained one of our largest customers, at 8% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of power from Sable Power increased."
+},
+{
+"day": 7,
+"doc": "call",
+"text": "We source power primarily from Sable Power."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C207",
+"dst": "C298",
+"share": 0.12,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Lemora Markets remained one of our largest customers, at 12% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Larkspur Therapeutics is a key supplier of obesity drugs to us."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "We continued our partnership with Lemora Markets."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C210",
+"dst": "C133",
+"share": 0.17,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Hartora Silicon is a key supplier of wafers to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Paxton."
+},
+{
+"day": 44,
+"doc": "call",
+"text": "Shipments of memory to Paxton Automotive grew in the quarter; Paxton Automotive was 17% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C210",
+"dst": "C273",
+"share": null,
+"score": 0.432,
+"status": "review_accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of accelerators from Hartora Silicon increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C211",
+"dst": "C199",
+"share": 0.28,
+"score": 0.968,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Pelex remained one of our largest customers, at 28% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source cloud services primarily from Quill."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Pelex Bank represented 28% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C212",
+"dst": "C298",
+"share": 0.32,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Lanmont Computing is a key supplier of servers to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of handsets to Lemora Markets grew in the quarter; Lemora Markets was 32% of revenue."
+},
+{
+"day": 55,
+"doc": "call",
+"text": "Sales to Lemora Markets represented 32% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C214",
+"dst": "C010",
+"share": 0.3,
+"score": 0.957,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply specialty chemicals to Lorell, which accounted for 30% of revenue."
+},
+{
+"day": 5,
+"doc": "call",
+"text": "Sales to LORM represented 30% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C215",
+"dst": "C093",
+"share": null,
+"score": 0.401,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source turbines primarily from Copperfield Freight."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C215",
+"dst": "C183",
+"share": 0.34,
+"score": 0.928,
+"status": "accepted",
+"sources": [
+{
+"day": 39,
+"doc": "notice",
+"text": "We entered into a supply agreement with Wenston Automotive, expected to represent about 34% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C216",
+"dst": "C254",
+"share": 0.22,
+"score": 0.96,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of electricity to Tunstall grew in the quarter; Tunstall was 22% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "WENP is a key supplier of natural gas to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C217",
+"dst": "C178",
+"share": 0.3,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply biologics to Selwyn, which accounted for 30% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply biologics to Selwyn, which accounted for 30% of revenue."
+},
+{
+"day": 53,
+"doc": "call",
+"text": "Sales to Selwyn represented 30% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C217",
+"dst": "C218",
+"share": 0.16,
+"score": 0.969,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Hordex remained one of our largest customers, at 16% of revenue."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We source obesity drugs primarily from Suwynn."
+},
+{
+"day": 56,
+"doc": "call",
+"text": "We source biologics primarily from Suwynn."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C220",
+"dst": "C053",
+"share": 0.28,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Staston Microdevices is a key supplier of accelerators to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Lumen Automotive represented 28% of total revenue."
+},
+{
+"day": 11,
+"doc": "call",
+"text": "Sales to Lumen Automotive represented 28% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C220",
+"dst": "C233",
+"share": 0.31,
+"score": 0.893,
+"status": "accepted",
+"sources": [
+{
+"day": -15,
+"doc": "notice",
+"text": "We entered into a supply agreement with Giwynn, expected to represent about 31% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C222",
+"dst": "C231",
+"share": 0.23,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Warston Networks remained one of our largest customers, at 23% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of laptops to Warston grew in the quarter; Warston was 23% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of laptops to Warston Networks grew in the quarter; Warston Networks was 23% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C222",
+"dst": "C270",
+"share": 0.05,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply servers to Cumora Markets, which accounted for 5% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply laptops to Cumora, which accounted for 5% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source servers primarily from Lelston Devices."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C222",
+"dst": "C292",
+"share": 0.33,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply laptops to Cobalt, which accounted for 33% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply servers to Cobalt, which accounted for 33% of revenue."
+},
+{
+"day": 30,
+"doc": "call",
+"text": "Lelston Devices is a key supplier of servers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C224",
+"dst": "C053",
+"share": 0.05,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Lumen represented 5% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of lithium from Kestrel increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Lumen Automotive represented 5% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C225",
+"dst": "C216",
+"share": 0.25,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Wenlex Power."
+},
+{
+"day": 44,
+"doc": "call",
+"text": "We supply transformers to Wenlex, which accounted for 25% of revenue."
+},
+{
+"day": 55,
+"doc": "call",
+"text": "We source transformers primarily from Lockwood Industries."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C225",
+"dst": "C233",
+"share": 0.4,
+"score": 0.958,
+"status": "accepted",
+"sources": [
+{
+"day": 34,
+"doc": "notice",
+"text": "We entered into a supply agreement with Giwynn Automotive, expected to represent about 40% of revenue."
+},
+{
+"day": 44,
+"doc": "call",
+"text": "GIWA remained one of our largest customers, at 40% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C226",
+"dst": "C045",
+"share": 0.11,
+"score": 0.903,
+"status": "accepted",
+"sources": [
+{
+"day": -4,
+"doc": "notice",
+"text": "We entered into a supply agreement with Ormond Industries, expected to represent about 11% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C226",
+"dst": "C105",
+"share": 0.15,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source electricity primarily from EVEU."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply power to Yarrow Freight, which accounted for 15% of revenue."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Sales to Yarrow Freight represented 15% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C226",
+"dst": "C201",
+"share": 0.39,
+"score": 0.978,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source power primarily from EVEU."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Glenmore remained one of our largest customers, at 39% of revenue."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Shipments of electricity to Glenmore Cloud grew in the quarter; Glenmore Cloud was 39% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C227",
+"dst": "C178",
+"share": 0.21,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Selwyn remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "Our purchases of vaccines from Karlith Biosciences increased."
+},
+{
+"day": 56,
+"doc": "call",
+"text": "Shipments of vaccines to SELS grew in the quarter; SELS was 21% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C230",
+"dst": "C013",
+"share": 0.05,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of chips to VANM grew in the quarter; VANM was 5% of revenue."
+},
+{
+"day": 6,
+"doc": "call",
+"text": "Our purchases of accelerators from Brebrook Microdevices increased."
+},
+{
+"day": 15,
+"doc": "call",
+"text": "Vantage Mobility remained one of our largest customers, at 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C230",
+"dst": "C153",
+"share": 0.3,
+"score": 0.754,
+"status": "review_accepted",
+"sources": [
+{
+"day": 15,
+"doc": "call",
+"text": "Shipments of accelerators to Stantora grew in the quarter; Stantora was 30% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C230",
+"dst": "C202",
+"share": 0.3,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of memory from Brebrook Microdevices increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Linwood Devices remained one of our largest customers, at 30% of revenue."
+},
+{
+"day": 35,
+"doc": "call",
+"text": "Brebrook Microdevices is a key supplier of wafers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C231",
+"dst": "C098",
+"share": 0.21,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of cloud services from Warston Networks increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "PREM remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "Shipments of compute capacity to Prescott Markets grew in the quarter; Prescott Markets was 21% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C231",
+"dst": "C189",
+"share": 0.33,
+"score": 0.967,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply compute capacity to Branlith, which accounted for 33% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of hosting from Warston Networks increased."
+},
+{
+"day": 24,
+"doc": "call",
+"text": "BRBB remained one of our largest customers, at 33% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C232",
+"dst": "C031",
+"share": 0.05,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of laptops to Renrell Data Systems grew in the quarter; Renrell Data Systems was 5% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of laptops from Vega increased."
+},
+{
+"day": 33,
+"doc": "call",
+"text": "We supply handsets to Renrell, which accounted for 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C234",
+"dst": "C095",
+"share": 0.2,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Harlex Freight remained one of our largest customers, at 20% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Harlex Freight remained one of our largest customers, at 20% of revenue."
+},
+{
+"day": 47,
+"doc": "call",
+"text": "Shipments of lithium to Harlex Freight grew in the quarter; Harlex Freight was 20% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C234",
+"dst": "C163",
+"share": 0.15,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of lithium from Ellison Chemicals increased."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Pemberton Mobility represented 15% of total revenue."
+},
+{
+"day": 26,
+"doc": "call",
+"text": "We source specialty chemicals primarily from Ellison."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C234",
+"dst": "C250",
+"share": 0.3,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Trumora Silicon remained one of our largest customers, at 30% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source specialty chemicals primarily from Ellison Chemicals."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply lithium to Trumora Silicon, which accounted for 30% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C235",
+"dst": "C026",
+"share": 0.2,
+"score": 0.943,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Starmora Power represented 20% of total revenue."
+},
+{
+"day": 16,
+"doc": "call",
+"text": "We supply transformers to Starmora Power, which accounted for 20% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C235",
+"dst": "C163",
+"share": 0.34,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source machinery primarily from Danvik."
+},
+{
+"day": 16,
+"doc": "call",
+"text": "We supply machinery to Pemberton Mobility, which accounted for 34% of revenue."
+},
+{
+"day": 26,
+"doc": "call",
+"text": "Our purchases of machinery from DANF increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C236",
+"dst": "C104",
+"share": 0.33,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of electricity to QUAC grew in the quarter; QUAC was 33% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Quarvane."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "QUAC remained one of our largest customers, at 33% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C236",
+"dst": "C131",
+"share": null,
+"score": 0.692,
+"status": "review_accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We source electricity primarily from CORP."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "We continued our partnership with CORP."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C237",
+"dst": "C058",
+"share": 0.09,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Hirell Markets represented 9% of total revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source vaccines primarily from QUAT."
+},
+{
+"day": 42,
+"doc": "call",
+"text": "Shipments of obesity drugs to Hirell Markets grew in the quarter; Hirell Markets was 9% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C237",
+"dst": "C138",
+"share": 0.29,
+"score": 0.96,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of vaccines to Arbor Markets grew in the quarter; Arbor Markets was 29% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of biologics from Quardex increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C237",
+"dst": "C148",
+"share": 0.13,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Hendex Stores remained one of our largest customers, at 13% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply vaccines to Hendex, which accounted for 13% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Quardex Therapeutics is a key supplier of obesity drugs to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C240",
+"dst": "C133",
+"share": 0.34,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of chips from Foxhall Silicon increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Paxton."
+},
+{
+"day": 26,
+"doc": "call",
+"text": "Shipments of memory to Paxton grew in the quarter; Paxton was 34% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C241",
+"dst": "C108",
+"share": 0.09,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to STAR represented 9% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source compute capacity primarily from STUD."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source compute capacity primarily from Stubrook."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C241",
+"dst": "C238",
+"share": null,
+"score": 0.952,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Stubrook Data Systems is a key supplier of cloud services to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Stubrook Data Systems is a key supplier of hosting to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C241",
+"dst": "C248",
+"share": 0.23,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of cloud services to Fendex grew in the quarter; Fendex was 23% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "FEMC remained one of our largest customers, at 23% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source cloud services primarily from Stubrook."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C242",
+"dst": "C131",
+"share": 0.36,
+"score": 0.894,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of laptops to MAWD grew in the quarter; MAWD was 36% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C242",
+"dst": "C298",
+"share": 0.28,
+"score": 0.962,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Lemora Markets remained one of our largest customers, at 28% of revenue."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "Our purchases of laptops from Eastwick Computing increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C244",
+"dst": "C005",
+"share": null,
+"score": 0.691,
+"status": "review_accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of lithium from Mayfield Materials increased."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Vivane Engineering."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C244",
+"dst": "C083",
+"share": 0.13,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Sellex Mobility."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to SELM represented 13% of total revenue."
+},
+{
+"day": 9,
+"doc": "call",
+"text": "Sellex transitioned to an alternative supplier."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C245",
+"dst": "C116",
+"share": 0.1,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of transformers from Melmont Engineering increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Quarry Utilities represented 10% of total revenue."
+},
+{
+"day": 29,
+"doc": "call",
+"text": "Sales to Quarry Utilities represented 10% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C246",
+"dst": "C114",
+"share": 0.21,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Dunmore Energy is a key supplier of electricity to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We source natural gas primarily from Dunmore."
+},
+{
+"day": 57,
+"doc": "call",
+"text": "We did not renew our agreement with Velex Materials."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C246",
+"dst": "C181",
+"share": 0.17,
+"score": 0.96,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Zartora Networks represented 17% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply electricity to ZARN, which accounted for 17% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C247",
+"dst": "C298",
+"share": 0.34,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Lemora represented 34% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of obesity drugs to LEMM grew in the quarter; LEMM was 34% of revenue."
+},
+{
+"day": 10,
+"doc": "call",
+"text": "We supply biologics to Lemora Markets, which accounted for 34% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C251",
+"dst": "C149",
+"share": 0.17,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply compute capacity to Torlex, which accounted for 17% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source hosting primarily from Wuston Data Systems."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply hosting to Torlex Financial, which accounted for 17% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C251",
+"dst": "C188",
+"share": 0.09,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Wuston is a key supplier of cloud services to us."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply hosting to Sheridan, which accounted for 9% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply cloud services to Sheridan, which accounted for 9% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C252",
+"dst": "C061",
+"share": 0.18,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Elmstead is a key supplier of laptops to us."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply laptops to Guvik, which accounted for 18% of revenue."
+},
+{
+"day": 33,
+"doc": "call",
+"text": "We continued our partnership with Guvik Data Systems."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C252",
+"dst": "C241",
+"share": 0.2,
+"score": 0.977,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply handsets to Stubrook Data Systems, which accounted for 20% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Stubrook Data Systems represented 20% of total revenue."
+},
+{
+"day": 7,
+"doc": "call",
+"text": "We source servers primarily from Elmstead Devices."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C254",
+"dst": "C010",
+"share": 0.22,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with Lorell Microdevices."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of copper to Lorell Microdevices grew in the quarter; Lorell Microdevices was 22% of revenue."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "We source specialty chemicals primarily from TUNM."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C255",
+"dst": "C103",
+"share": 0.06,
+"score": 0.947,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Moorland Industries is a key supplier of transformers to us."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Millbrook Mobility remained one of our largest customers, at 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C255",
+"dst": "C236",
+"share": 0.18,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply turbines to Corvid, which accounted for 18% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of machinery from Moorland increased."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "Our purchases of transformers from MOOI increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C256",
+"dst": "C204",
+"share": 0.06,
+"score": 0.956,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Silverton represented 6% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Talith Utilities is a key supplier of power to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C257",
+"dst": "C258",
+"share": 0.2,
+"score": 0.95,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Diston remained one of our largest customers, at 20% of revenue."
+},
+{
+"day": 13,
+"doc": "call",
+"text": "DISR remained one of our largest customers, at 20% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C261",
+"dst": "C169",
+"share": 0.1,
+"score": 0.982,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Broquist Financial represented 10% of total revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of compute capacity to BROF grew in the quarter; BROF was 10% of revenue."
+},
+{
+"day": 8,
+"doc": "call",
+"text": "Broquist Financial remained one of our largest customers, at 10% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C261",
+"dst": "C298",
+"share": 0.3,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply compute capacity to Lemora Markets, which accounted for 30% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of hosting from Zephyr increased."
+},
+{
+"day": 21,
+"doc": "call",
+"text": "We source compute capacity primarily from Zephyr Cloud."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C262",
+"dst": "C148",
+"share": 0.31,
+"score": 0.892,
+"status": "accepted",
+"sources": [
+{
+"day": 1,
+"doc": "notice",
+"text": "We entered into a supply agreement with Hendex Stores, expected to represent about 31% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C262",
+"dst": "C201",
+"share": 0.34,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of laptops from Radcliffe increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply handsets to Glenmore, which accounted for 34% of revenue."
+},
+{
+"day": 25,
+"doc": "call",
+"text": "We source laptops primarily from Radcliffe."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C264",
+"dst": "C185",
+"share": 0.36,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": 12,
+"doc": "call",
+"text": "Gevik Chemicals is a key supplier of copper to us."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "We supply copper to Valemont, which accounted for 36% of revenue."
+},
+{
+"day": 57,
+"doc": "notice",
+"text": "We did not renew our agreement with Valemont."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C265",
+"dst": "C133",
+"share": 0.22,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source transformers primarily from BROE."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "Brodex is a key supplier of machinery to us."
+},
+{
+"day": 46,
+"doc": "call",
+"text": "PAXA remained one of our largest customers, at 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C266",
+"dst": "C135",
+"share": 0.16,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We source power primarily from Nardara Utilities."
+},
+{
+"day": 32,
+"doc": "call",
+"text": "Our purchases of power from Nardara Utilities increased."
+},
+{
+"day": 47,
+"doc": "call",
+"text": "Newbury remained one of our largest customers, at 16% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C266",
+"dst": "C161",
+"share": 0.07,
+"score": 0.938,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source power primarily from Nardara Utilities."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of electricity to Glacier Networks grew in the quarter; Glacier Networks was 7% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C267",
+"dst": "C292",
+"share": 0.16,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with Galith Pharma."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Cobalt Markets represented 16% of total revenue."
+},
+{
+"day": 38,
+"doc": "call",
+"text": "Sales to Cobalt represented 16% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C271",
+"dst": "C093",
+"share": 0.05,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source accelerators primarily from Solith Silicon."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "CORM remained one of our largest customers, at 5% of revenue."
+},
+{
+"day": 46,
+"doc": "call",
+"text": "We source chips primarily from Solith Silicon."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C271",
+"dst": "C183",
+"share": 0.18,
+"score": 0.971,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of chips from Solith Silicon increased."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to WENA represented 18% of total revenue."
+},
+{
+"day": 29,
+"doc": "call",
+"text": "Solith is a key supplier of chips to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C271",
+"dst": "C251",
+"share": 0.11,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source chips primarily from SOLS."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Wuston remained one of our largest customers, at 11% of revenue."
+},
+{
+"day": 45,
+"doc": "call",
+"text": "Our purchases of memory from Solith Silicon increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C272",
+"dst": "C002",
+"share": 0.22,
+"score": 0.968,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of accelerators to Sordex grew in the quarter; Sordex was 22% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We supply accelerators to Sordex, which accounted for 22% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sordex remained one of our largest customers, at 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C272",
+"dst": "C141",
+"share": 0.26,
+"score": 0.916,
+"status": "accepted",
+"sources": [
+{
+"day": 29,
+"doc": "notice",
+"text": "We entered into a supply agreement with Bramwell, expected to represent about 26% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C273",
+"dst": "C011",
+"share": 0.19,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source handsets primarily from Tadex."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Davane Data Systems."
+},
+{
+"day": 27,
+"doc": "call",
+"text": "Our purchases of handsets from Tadex Devices increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C273",
+"dst": "C091",
+"share": 0.22,
+"score": 0.968,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source servers primarily from TADD."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Ostler represented 22% of total revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of servers to Ostler grew in the quarter; Ostler was 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C273",
+"dst": "C251",
+"share": 0.14,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of servers to Wuston Data Systems grew in the quarter; Wuston Data Systems was 14% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Wuston Data Systems remained one of our largest customers, at 14% of revenue."
+},
+{
+"day": 2,
+"doc": "call",
+"text": "Shipments of handsets to Wuston Data Systems grew in the quarter; Wuston Data Systems was 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C275",
+"dst": "C135",
+"share": 0.22,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source power primarily from Hollis Utilities."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of electricity to Newbury grew in the quarter; Newbury was 22% of revenue."
+},
+{
+"day": 28,
+"doc": "call",
+"text": "We supply natural gas to Newbury Engineering, which accounted for 22% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C279",
+"dst": "C164",
+"share": 0.31,
+"score": 0.974,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source power primarily from Dorlex."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "We supply electricity to Waverley Metals, which accounted for 31% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source power primarily from Dorlex."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C280",
+"dst": "C023",
+"share": 0.15,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Montague Industries is a key supplier of machinery to us."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of transformers to Fandara grew in the quarter; Fandara was 15% of revenue."
+},
+{
+"day": 15,
+"doc": "call",
+"text": "We supply transformers to Fandara, which accounted for 15% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C280",
+"dst": "C136",
+"share": 0.34,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply machinery to Thorne Utilities, which accounted for 34% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Thorne Utilities represented 34% of total revenue."
+},
+{
+"day": 15,
+"doc": "call",
+"text": "Sales to Thorne Utilities represented 34% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C280",
+"dst": "C226",
+"share": 0.11,
+"score": 0.919,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to Everly Utilities represented 11% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C281",
+"dst": "C144",
+"share": 0.35,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Sales to Wormora represented 35% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Sales to Wormora represented 35% of total revenue."
+},
+{
+"day": 35,
+"doc": "call",
+"text": "Bruston Power is a key supplier of natural gas to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C282",
+"dst": "C118",
+"share": 0.29,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Trovane Retail remained one of our largest customers, at 29% of revenue."
+},
+{
+"day": 42,
+"doc": "call",
+"text": "RELB is a key supplier of biologics to us."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Trovane Retail remained one of our largest customers, at 29% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C283",
+"dst": "C036",
+"share": 0.21,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Relvane Utilities remained one of our largest customers, at 21% of revenue."
+},
+{
+"day": 16,
+"doc": "call",
+"text": "Lirell is a key supplier of machinery to us."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Relvane remained one of our largest customers, at 21% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C283",
+"dst": "C193",
+"share": 0.14,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "We supply transformers to Pimora, which accounted for 14% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Pimora Automotive represented 14% of total revenue."
+},
+{
+"day": 52,
+"doc": "call",
+"text": "Shipments of transformers to Pimora Automotive grew in the quarter; Pimora Automotive was 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C284",
+"dst": "C043",
+"share": 0.08,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of copper to FENM grew in the quarter; FENM was 8% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We continued our partnership with Fenwick Mobility."
+},
+{
+"day": 11,
+"doc": "call",
+"text": "Shipments of copper to FENM grew in the quarter; FENM was 8% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C284",
+"dst": "C085",
+"share": 0.1,
+"score": 0.964,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of specialty chemicals to Northwind grew in the quarter; Northwind was 10% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Northwind remained one of our largest customers, at 10% of revenue."
+},
+{
+"day": 11,
+"doc": "call",
+"text": "Shipments of specialty chemicals to Northwind Freight grew in the quarter; Northwind Freight was 10% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C287",
+"dst": "C253",
+"share": 0.1,
+"score": 0.984,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Our purchases of copper from Kendara Metals increased."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "We supply copper to Yardley, which accounted for 10% of revenue."
+},
+{
+"day": 43,
+"doc": "call",
+"text": "Sales to Yardley Mobility represented 10% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C287",
+"dst": "C271",
+"share": null,
+"score": 0.911,
+"status": "accepted",
+"sources": [
+{
+"day": 26,
+"doc": "call",
+"text": "Kendara Metals is a key supplier of copper to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C288",
+"dst": "C061",
+"share": 0.13,
+"score": 0.949,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of accelerators to Guvik grew in the quarter; Guvik was 13% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Zarmont Microdevices is a key supplier of wafers to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C288",
+"dst": "C285",
+"share": 0.22,
+"score": 0.975,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of accelerators from ZAMB increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply accelerators to ORMM, which accounted for 22% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Sales to Ormond Motors represented 22% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C289",
+"dst": "C093",
+"share": 0.3,
+"score": 0.965,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We continued our partnership with Corquist Mobility."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Our purchases of machinery from Stodex increased."
+},
+{
+"day": 53,
+"doc": "call",
+"text": "Shipments of turbines to CORM grew in the quarter; CORM was 30% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C289",
+"dst": "C156",
+"share": 0.12,
+"score": 0.973,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of machinery to Pirell Utilities grew in the quarter; Pirell Utilities was 12% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source transformers primarily from Stodex Freight."
+},
+{
+"day": 53,
+"doc": "call",
+"text": "Sales to Pirell Utilities represented 12% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C290",
+"dst": "C056",
+"share": 0.1,
+"score": 0.968,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source turbines primarily from Fuston."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "TAME remained one of our largest customers, at 10% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "We source transformers primarily from FUSE."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C290",
+"dst": "C186",
+"share": 0.22,
+"score": 0.986,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We continued our partnership with Fuston."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We supply turbines to Fanlex Power, which accounted for 22% of revenue."
+},
+{
+"day": 49,
+"doc": "call",
+"text": "Fuston Engineering is a key supplier of machinery to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C293",
+"dst": "C054",
+"share": 0.29,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Larchmont Energy is a key supplier of natural gas to us."
+},
+{
+"day": 17,
+"doc": "call",
+"text": "We source power primarily from Larchmont Energy."
+},
+{
+"day": 37,
+"doc": "call",
+"text": "Sales to ZARC represented 29% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C293",
+"dst": "C241",
+"share": 0.24,
+"score": 0.985,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "We source power primarily from Larchmont."
+},
+{
+"day": 7,
+"doc": "call",
+"text": "Our purchases of natural gas from Larchmont increased."
+},
+{
+"day": 37,
+"doc": "call",
+"text": "STUD remained one of our largest customers, at 24% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C293",
+"dst": "C255",
+"share": 0.12,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "We supply electricity to MOOI, which accounted for 12% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of electricity to Moorland Industries grew in the quarter; Moorland Industries was 12% of revenue."
+},
+{
+"day": 37,
+"doc": "call",
+"text": "Sales to MOOI represented 12% of total revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C294",
+"dst": "C053",
+"share": 0.16,
+"score": 0.981,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Lumen Automotive remained one of our largest customers, at 16% of revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We continued our partnership with Elstree Silicon."
+},
+{
+"day": 40,
+"doc": "call",
+"text": "Our purchases of memory from Elstree increased."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C294",
+"dst": "C071",
+"share": 0.06,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of memory to Marlow Data Systems grew in the quarter; Marlow Data Systems was 6% of revenue."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "Elstree Silicon is a key supplier of chips to us."
+},
+{
+"day": 19,
+"doc": "call",
+"text": "We supply memory to Marlow Data Systems, which accounted for 6% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C295",
+"dst": "C250",
+"share": 0.34,
+"score": 0.987,
+"status": "accepted",
+"sources": [
+{
+"day": -150,
+"doc": "call",
+"text": "Shipments of lithium to Trumora grew in the quarter; Trumora was 34% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Shipments of copper to Trumora grew in the quarter; Trumora was 34% of revenue."
+},
+{
+"day": 40,
+"doc": "call",
+"text": "RALM is a key supplier of specialty chemicals to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C296",
+"dst": "C116",
+"share": null,
+"score": 0.954,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source transformers primarily from FANF."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Fanston is a key supplier of turbines to us."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C297",
+"dst": "C053",
+"share": 0.05,
+"score": 0.97,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "We source turbines primarily from Silith."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Sales to LUMA represented 5% of total revenue."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of transformers to Lumen Automotive grew in the quarter; Lumen Automotive was 5% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C297",
+"dst": "C103",
+"share": 0.2,
+"score": 0.962,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Shipments of machinery to Millbrook grew in the quarter; Millbrook was 20% of revenue."
+},
+{
+"day": -150,
+"doc": "call",
+"text": "Our purchases of transformers from Silith Freight increased."
+},
+{
+"day": -90,
+"doc": "call",
+"text": "We source transformers primarily from Silith Freight."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C299",
+"dst": "C208",
+"share": 0.14,
+"score": 0.983,
+"status": "accepted",
+"sources": [
+{
+"day": -90,
+"doc": "call",
+"text": "Shipments of cloud services to RAMS grew in the quarter; RAMS was 14% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ember Networks is a key supplier of compute capacity to us."
+},
+{
+"day": 10,
+"doc": "call",
+"text": "We supply hosting to RAMS, which accounted for 14% of revenue."
+}
+]
+},
+{
+"rel": "supplies",
+"src": "C299",
+"dst": "C292",
+"share": 0.15,
+"score": 0.976,
+"status": "accepted",
+"sources": [
+{
+"day": -200,
+"doc": "filing",
+"text": "Our purchases of compute capacity from Ember increased."
+},
+{
+"day": -200,
+"doc": "filing",
+"text": "Cobalt remained one of our largest customers, at 15% of revenue."
+},
+{
+"day": -30,
+"doc": "call",
+"text": "Ember Networks is a key supplier of compute capacity to us."
+}
+]
+}
+]
+}

@@ -1,0 +1,1488 @@
+{
+ "ablations": {
+  "no_namesake_rule": {
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9067,
+    "cost_per_1k": 2.775,
+    "driver_accuracy": 0.8921,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 343,
+    "omission": 0.0875,
+    "wrong_connection": 0.0
+   },
+   "graph": {
+    "edges": 382,
+    "false": 21,
+    "precision": 0.9084,
+    "recall": 0.9747,
+    "review_items": 0,
+    "stale": 14,
+    "true_edges": 356
+   },
+   "previews": {
+    "calls_per_explanation": 1.21,
+    "clean_share": 0.9167,
+    "cost_per_1k": 2.585,
+    "driver_accuracy": 0.9167,
+    "financial_context": 0.0,
+    "hallucination": 0.0533,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.64,
+    "n": 300,
+    "omission": 0.0067,
+    "wrong_connection": 0.0267
+   }
+  },
+  "no_review": {
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9038,
+    "cost_per_1k": 2.776,
+    "driver_accuracy": 0.8892,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 343,
+    "omission": 0.0904,
+    "wrong_connection": 0.0
+   },
+   "graph": {
+    "edges": 364,
+    "false": 0,
+    "precision": 0.9203,
+    "recall": 0.941,
+    "review_items": 0,
+    "stale": 29,
+    "true_edges": 356
+   },
+   "previews": {
+    "calls_per_explanation": 1.21,
+    "clean_share": 0.9033,
+    "cost_per_1k": 2.545,
+    "driver_accuracy": 0.9033,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.64,
+    "n": 300,
+    "omission": 0.0467,
+    "wrong_connection": 0.0533
+   }
+  },
+  "no_temporal": {
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9096,
+    "cost_per_1k": 2.777,
+    "driver_accuracy": 0.895,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 343,
+    "omission": 0.0845,
+    "wrong_connection": 0.0
+   },
+   "graph": {
+    "edges": 379,
+    "false": 0,
+    "precision": 0.9156,
+    "recall": 0.9747,
+    "review_items": 0,
+    "stale": 32,
+    "true_edges": 356
+   },
+   "previews": {
+    "calls_per_explanation": 1.22,
+    "clean_share": 0.9133,
+    "cost_per_1k": 2.595,
+    "driver_accuracy": 0.9133,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.64,
+    "n": 300,
+    "omission": 0.0067,
+    "wrong_connection": 0.08
+   }
+  }
+ },
+ "checker": {
+  "explanations": {
+   "dropped": 64,
+   "failed": {
+    "cause not in evidence": 64,
+    "number": 16,
+    "relation not in graph": 25
+   },
+   "redrafted": 21,
+   "repaired_omission": 12
+  },
+  "previews": {
+   "dropped": 18,
+   "failed": {
+    "not in evidence": 9,
+    "number": 32,
+    "relation not in graph": 44
+   },
+   "redrafted": 62,
+   "repaired_omission": 21
+  }
+ },
+ "designs": {
+  "doc_rag": {
+   "clean_share": 0.5086,
+   "explanations": {
+    "calls_per_explanation": 8.34,
+    "clean_share": 0.5306,
+    "cost_per_1k": 22.073,
+    "driver_accuracy": 0.5977,
+    "financial_context": 0.0379,
+    "hallucination": 0.2653,
+    "latency_p50_s": 17.58,
+    "latency_p95_s": 23.52,
+    "n": 343,
+    "omission": 0.2741,
+    "wrong_connection": 0.0962
+   },
+   "previews": {
+    "calls_per_explanation": 3.0,
+    "clean_share": 0.4833,
+    "cost_per_1k": 4.597,
+    "driver_accuracy": 0.4833,
+    "financial_context": 0.0,
+    "hallucination": 0.0233,
+    "latency_p50_s": 5.4,
+    "latency_p95_s": 7.02,
+    "n": 300,
+    "omission": 0.3733,
+    "wrong_connection": 0.2133
+   }
+  },
+  "full": {
+   "clean_share": 0.9362,
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9096,
+    "cost_per_1k": 2.777,
+    "driver_accuracy": 0.895,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 343,
+    "omission": 0.0845,
+    "wrong_connection": 0.0
+   },
+   "previews": {
+    "calls_per_explanation": 1.21,
+    "clean_share": 0.9667,
+    "cost_per_1k": 2.552,
+    "driver_accuracy": 0.9667,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.64,
+    "n": 300,
+    "omission": 0.0067,
+    "wrong_connection": 0.0267
+   }
+  },
+  "graph_raw": {
+   "clean_share": 0.4557,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.6589,
+    "cost_per_1k": 2.713,
+    "driver_accuracy": 0.7522,
+    "financial_context": 0.0466,
+    "hallucination": 0.1953,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 3.36,
+    "n": 343,
+    "omission": 0.1108,
+    "wrong_connection": 0.0845
+   },
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.2233,
+    "cost_per_1k": 3.04,
+    "driver_accuracy": 0.2233,
+    "financial_context": 0.05,
+    "hallucination": 0.38,
+    "latency_p50_s": 3.36,
+    "latency_p95_s": 4.98,
+    "n": 300,
+    "omission": 0.0433,
+    "wrong_connection": 0.5867
+   }
+  },
+  "graph_verified": {
+   "clean_share": 0.7045,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.6647,
+    "cost_per_1k": 2.706,
+    "driver_accuracy": 0.7522,
+    "financial_context": 0.0466,
+    "hallucination": 0.1924,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 2.64,
+    "n": 343,
+    "omission": 0.1137,
+    "wrong_connection": 0.0758
+   },
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.75,
+    "cost_per_1k": 2.382,
+    "driver_accuracy": 0.75,
+    "financial_context": 0.06,
+    "hallucination": 0.02,
+    "latency_p50_s": 2.28,
+    "latency_p95_s": 3.9,
+    "n": 300,
+    "omission": 0.0367,
+    "wrong_connection": 0.1667
+   }
+  },
+  "llm_only": {
+   "clean_share": 0.3919,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.4227,
+    "cost_per_1k": 2.674,
+    "driver_accuracy": 0.4723,
+    "financial_context": 0.0379,
+    "hallucination": 0.481,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 2.64,
+    "n": 343,
+    "omission": 0.2653,
+    "wrong_connection": 0.1545
+   },
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.3567,
+    "cost_per_1k": 1.63,
+    "driver_accuracy": 0.3567,
+    "financial_context": 0.41,
+    "hallucination": 0.1633,
+    "latency_p50_s": 1.74,
+    "latency_p95_s": 2.82,
+    "n": 300,
+    "omission": 0.3,
+    "wrong_connection": 0.1167
+   }
+  }
+ },
+ "examples": [
+  {
+   "company": "C155",
+   "day": 6,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+      "Fenwick Mobility (FENM), a customer of Fuvane Engineering (FUVE), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+      "Fandara Mobility (FANM), a customer that accounts for about 26% of Fuvane Engineering (FUVE)'s revenue, reported Q1 FY2027 revenue of $792 million, up 0% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+      "Fandara Mobility (FANM), a customer that accounts for about 26% of Fuvane Engineering (FUVE)'s revenue, reported Q1 FY2027 revenue of $792 million, up 0% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+      "Fandara Mobility (FANM), a customer that accounts for about 26% of Fuvane Engineering (FUVE)'s revenue, reported Q1 FY2027 revenue of $792 million, up 0% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Fuvane Engineering (FUVE) rose 3.6% on day 6.",
+      "Fenwick Mobility (FENM), a customer of Fuvane Engineering (FUVE), reported results on the day."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "cust:EARN-C023:E0221"
+  },
+  {
+   "company": "C236",
+   "day": 8,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Corvid Power (CORP) fell 9.4% on day 8.",
+      "Mawynn Data Systems (MAWD), a customer of Corvid Power (CORP), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Corvid Power (CORP) fell 9.4% on day 8.",
+      "Quarvane Chemicals (QUAC), a customer that accounts for about 33% of Corvid Power (CORP)'s revenue, reported Q4 FY2026 revenue of $2.4 billion, down 6% year on year, and EPS missed consensus by 12%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Corvid Power (CORP) fell 9.4% on day 8."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Corvid Power (CORP) fell 9.4% on day 8."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Corvid Power (CORP) fell 9.4% on day 8.",
+      "Mawynn Data Systems (MAWD), a customer of Corvid Power (CORP), reported results on the day."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "cust:EARN-C104:E0334"
+  },
+  {
+   "company": "C080",
+   "day": 9,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+      "Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+      "Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of $3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+      "Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+      "Quenmora Automotive (QUEA), a customer that accounts for about 29% of Trudex Microdevices (TRUM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.5 billion, up 11% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Trudex Microdevices (TRUM) rose 5.2% on day 9.",
+      "Traders also pointed to an analyst upgrade."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "cust:EARN-C173:E0108"
+  },
+  {
+   "company": "C220",
+   "day": 9,
+   "designs": {
+    "doc_rag": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Staston Microdevices (STAM) rose 4.6% on day 9.",
+      "Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Staston Microdevices (STAM) rose 4.6% on day 9.",
+      "Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Staston Microdevices (STAM) rose 4.6% on day 9.",
+      "Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Staston Microdevices (STAM) rose 4.6% on day 9.",
+      "Giwynn Automotive (GIWA), a customer that accounts for about 31% of Staston Microdevices (STAM)'s revenue, reported Q3 FY2026 revenue of \u20ac3.2 billion, up 19% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Staston Microdevices (STAM) rose 4.6% on day 9.",
+      "Lumen Automotive (LUMA), a customer of Staston Microdevices (STAM), reported results on the day."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "cust:EARN-C233:E0307"
+  },
+  {
+   "company": "C006",
+   "day": 3,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Stedex Power (STEP) rose 4.8% on day 3.",
+      "The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Stedex Power (STEP) rose 4.8% on day 3.",
+      "The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Stedex Power (STEP) rose 4.8% on day 3.",
+      "The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Stedex Power (STEP) rose 4.8% on day 3.",
+      "The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": true,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Stedex Power (STEP) rose 4.8% on day 3.",
+      "The move followed its own results: Stedex Power (STEP) reported Q2 FY2027 revenue of $1.3 billion, up 17% quarter on quarter, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "own:EARN-C006"
+  },
+  {
+   "company": "C074",
+   "day": 0,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+      "Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+      "Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+      "Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Rowan Chemicals (ROWC) rose 6.3% on day 0.",
+      "Stedex Power (STEP), a customer of Rowan Chemicals (ROWC), reported results on the day."
+     ],
+     "wrong_connection": true
+    }
+   },
+   "truth": "none"
+  },
+  {
+   "company": "C231",
+   "day": 1,
+   "designs": {
+    "doc_rag": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Warston Networks (WARN) rose 4.1% on day 1.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Warston Networks (WARN) rose 4.1% on day 1.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Warston Networks (WARN) rose 4.1% on day 1.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Warston Networks (WARN) rose 4.1% on day 1.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Warston Networks (WARN) rose 4.1% on day 1.",
+      "Traders also pointed to a broker downgrade."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "none"
+  },
+  {
+   "company": "C210",
+   "day": 2,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Hartora Silicon (HASB) rose 3.3% on day 2.",
+      "Traders also pointed to a broker downgrade."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Hartora Silicon (HASB) rose 3.3% on day 2.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Hartora Silicon (HASB) rose 3.3% on day 2.",
+      "Traders also pointed to a broker downgrade."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Hartora Silicon (HASB) rose 3.3% on day 2.",
+      "Traders also pointed to a broker downgrade."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Hartora Silicon (HASB) rose 3.3% on day 2.",
+      "Traders also pointed to a broker downgrade."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "cust:EARN-C273:E0293"
+  }
+ ],
+ "extraction_methods": {
+  "reflect": {
+   "calls": 3752,
+   "cost_usd": 8.237,
+   "raw": {
+    "edges": 559,
+    "false": 197,
+    "precision": 0.6154,
+    "recall": 0.9663,
+    "review_items": 0,
+    "stale": 18,
+    "true_edges": 356
+   },
+   "verified": {
+    "edges": 359,
+    "false": 0,
+    "precision": 0.961,
+    "recall": 0.9691,
+    "review_items": 60,
+    "stale": 14,
+    "true_edges": 356
+   }
+  },
+  "sc3": {
+   "calls": 5628,
+   "cost_usd": 14.153,
+   "raw": {
+    "edges": 688,
+    "false": 322,
+    "precision": 0.5044,
+    "recall": 0.9747,
+    "review_items": 0,
+    "stale": 19,
+    "true_edges": 356
+   },
+   "verified": {
+    "edges": 363,
+    "false": 0,
+    "precision": 0.9559,
+    "recall": 0.9747,
+    "review_items": 64,
+    "stale": 16,
+    "true_edges": 356
+   }
+  },
+  "single": {
+   "calls": 1876,
+   "cost_usd": 4.719,
+   "raw": {
+    "edges": 783,
+    "false": 413,
+    "precision": 0.4419,
+    "recall": 0.9719,
+    "review_items": 0,
+    "stale": 24,
+    "true_edges": 356
+   },
+   "verified": {
+    "edges": 362,
+    "false": 0,
+    "precision": 0.9586,
+    "recall": 0.9747,
+    "review_items": 66,
+    "stale": 15,
+    "true_edges": 356
+   }
+  }
+ },
+ "fitted": {
+  "fingerprint": "570e9f8a139b9bbd",
+  "scorer": [
+   -2.324624,
+   1.78285,
+   2.136451,
+   2.420491,
+   0.344677,
+   -0.099538,
+   -2.534971,
+   -0.668356
+  ],
+  "sensitivities": {
+   "comp": -0.008678,
+   "cust": 0.139584,
+   "own": 0.034896,
+   "supp": 0.005381,
+   "theme": 0.668035
+  }
+ },
+ "graph": {
+  "candidates": 5351,
+  "extraction_cost_usd": 4.719,
+  "raw": {
+   "edges": 783,
+   "false": 413,
+   "precision": 0.4419,
+   "recall": 0.9719,
+   "review_items": 0,
+   "stale": 24,
+   "true_edges": 356
+  },
+  "reviews": 71,
+  "verified": {
+   "edges": 361,
+   "false": 0,
+   "precision": 0.9612,
+   "recall": 0.9747,
+   "review_items": 0,
+   "stale": 14,
+   "true_edges": 356
+  }
+ },
+ "routing": {
+  "balanced_checked": {
+   "checker": true,
+   "cost_per_1k": 2.672,
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9096,
+    "cost_per_1k": 2.777,
+    "driver_accuracy": 0.895,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 343,
+    "omission": 0.0845,
+    "wrong_connection": 0.0
+   },
+   "extractor": "balanced",
+   "graph": {
+    "edges": 361,
+    "false": 0,
+    "precision": 0.9612,
+    "recall": 0.9747,
+    "review_items": 0,
+    "stale": 14,
+    "true_edges": 356
+   },
+   "graph_build_usd": 4.719,
+   "previews": {
+    "calls_per_explanation": 1.21,
+    "clean_share": 0.9667,
+    "cost_per_1k": 2.552,
+    "driver_accuracy": 0.9667,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.64,
+    "n": 300,
+    "omission": 0.0067,
+    "wrong_connection": 0.0267
+   },
+   "writer": "balanced"
+  },
+  "balanced_extract_fast_write": {
+   "checker": true,
+   "cost_per_1k": 0.166,
+   "explanations": {
+    "calls_per_explanation": 1.09,
+    "clean_share": 0.9096,
+    "cost_per_1k": 0.175,
+    "driver_accuracy": 0.895,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 0.98,
+    "latency_p95_s": 1.72,
+    "n": 343,
+    "omission": 0.0845,
+    "wrong_connection": 0.0
+   },
+   "extractor": "balanced",
+   "graph": {
+    "edges": 361,
+    "false": 0,
+    "precision": 0.9612,
+    "recall": 0.9747,
+    "review_items": 0,
+    "stale": 14,
+    "true_edges": 356
+   },
+   "graph_build_usd": 4.719,
+   "previews": {
+    "calls_per_explanation": 1.32,
+    "clean_share": 0.9667,
+    "cost_per_1k": 0.155,
+    "driver_accuracy": 0.9667,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 1.04,
+    "latency_p95_s": 2.22,
+    "n": 300,
+    "omission": 0.0067,
+    "wrong_connection": 0.0267
+   },
+   "writer": "fast"
+  },
+  "fast_everywhere": {
+   "checker": true,
+   "cost_per_1k": 0.166,
+   "explanations": {
+    "calls_per_explanation": 1.09,
+    "clean_share": 0.9067,
+    "cost_per_1k": 0.175,
+    "driver_accuracy": 0.8921,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 0.98,
+    "latency_p95_s": 1.72,
+    "n": 343,
+    "omission": 0.0875,
+    "wrong_connection": 0.0
+   },
+   "extractor": "fast",
+   "graph": {
+    "edges": 363,
+    "false": 0,
+    "precision": 0.9504,
+    "recall": 0.9691,
+    "review_items": 0,
+    "stale": 18,
+    "true_edges": 356
+   },
+   "graph_build_usd": 0.26,
+   "previews": {
+    "calls_per_explanation": 1.32,
+    "clean_share": 0.96,
+    "cost_per_1k": 0.155,
+    "driver_accuracy": 0.96,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 1.04,
+    "latency_p95_s": 2.22,
+    "n": 300,
+    "omission": 0.0133,
+    "wrong_connection": 0.0267
+   },
+   "writer": "fast"
+  },
+  "frontier_extract_fast_write": {
+   "checker": true,
+   "cost_per_1k": 0.166,
+   "explanations": {
+    "calls_per_explanation": 1.09,
+    "clean_share": 0.9096,
+    "cost_per_1k": 0.175,
+    "driver_accuracy": 0.895,
+    "financial_context": 0.0,
+    "hallucination": 0.0058,
+    "latency_p50_s": 0.98,
+    "latency_p95_s": 1.72,
+    "n": 343,
+    "omission": 0.0845,
+    "wrong_connection": 0.0
+   },
+   "extractor": "frontier",
+   "graph": {
+    "edges": 357,
+    "false": 0,
+    "precision": 0.9748,
+    "recall": 0.9775,
+    "review_items": 0,
+    "stale": 9,
+    "true_edges": 356
+   },
+   "graph_build_usd": 14.358,
+   "previews": {
+    "calls_per_explanation": 1.32,
+    "clean_share": 0.9767,
+    "cost_per_1k": 0.155,
+    "driver_accuracy": 0.9767,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 1.04,
+    "latency_p95_s": 2.26,
+    "n": 300,
+    "omission": 0.0067,
+    "wrong_connection": 0.0167
+   },
+   "writer": "fast"
+  },
+  "frontier_no_checker": {
+   "checker": false,
+   "cost_per_1k": 8.413,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.7493,
+    "cost_per_1k": 9.003,
+    "driver_accuracy": 0.7959,
+    "financial_context": 0.0262,
+    "hallucination": 0.1283,
+    "latency_p50_s": 5.14,
+    "latency_p95_s": 5.14,
+    "n": 343,
+    "omission": 0.105,
+    "wrong_connection": 0.0496
+   },
+   "extractor": "frontier",
+   "graph": {
+    "edges": 357,
+    "false": 0,
+    "precision": 0.9748,
+    "recall": 0.9775,
+    "review_items": 0,
+    "stale": 9,
+    "true_edges": 356
+   },
+   "graph_build_usd": 14.358,
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.84,
+    "cost_per_1k": 7.738,
+    "driver_accuracy": 0.84,
+    "financial_context": 0.0367,
+    "hallucination": 0.0133,
+    "latency_p50_s": 4.48,
+    "latency_p95_s": 7.45,
+    "n": 300,
+    "omission": 0.03,
+    "wrong_connection": 0.1033
+   },
+   "writer": "frontier"
+  }
+ },
+ "scale": {
+  "check_ms_per_item": 4.098,
+  "daily_rebuild_ms": 10.3,
+  "historical_docs": 1228,
+  "incremental_usd_per_day": 0.0208,
+  "initial_build_usd": 3.473,
+  "naive_reextract_usd_per_day": 4.719,
+  "window_docs": 648
+ },
+ "seconds": 55.9,
+ "seed": 7,
+ "split": "dev",
+ "stream": {
+  "changes": {
+   "extractor_fast": {
+    "base_cost_per_1k": 2.762,
+    "clean_explanations": 0.8865,
+    "clean_previews": 0.9867,
+    "cost_per_1k": 2.762,
+    "gate": {
+     "clean": {
+      "diff": -0.003,
+      "hi": 0.0,
+      "lo": -0.009
+     },
+     "financial_context": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "hallucination": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "omission": {
+      "diff": 0.003,
+      "hi": 0.009,
+      "lo": 0.0
+     },
+     "ship": true,
+     "wrong_connection": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     }
+    },
+    "latency_p95_s": 4.56,
+    "ship": true
+   },
+   "no_checker_frontier": {
+    "base_cost_per_1k": 2.762,
+    "clean_explanations": 0.7297,
+    "clean_previews": 0.8467,
+    "cost_per_1k": 8.999,
+    "gate": {
+     "clean": {
+      "diff": -0.1522,
+      "hi": -0.1164,
+      "lo": -0.191
+     },
+     "financial_context": {
+      "diff": 0.0239,
+      "hi": 0.0418,
+      "lo": 0.009
+     },
+     "hallucination": {
+      "diff": 0.0776,
+      "hi": 0.1046,
+      "lo": 0.0507
+     },
+     "omission": {
+      "diff": 0.0299,
+      "hi": 0.0507,
+      "lo": 0.0119
+     },
+     "ship": false,
+     "wrong_connection": {
+      "diff": 0.0716,
+      "hi": 0.1015,
+      "lo": 0.0448
+     }
+    },
+    "latency_p95_s": 5.14,
+    "ship": false
+   },
+   "writer_concise": {
+    "base_cost_per_1k": 2.762,
+    "clean_explanations": 0.8865,
+    "clean_previews": 0.9933,
+    "cost_per_1k": 2.371,
+    "gate": {
+     "clean": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "financial_context": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "hallucination": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "omission": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "ship": true,
+     "wrong_connection": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     }
+    },
+    "latency_p95_s": 2.7,
+    "ship": true
+   },
+   "writer_fast": {
+    "base_cost_per_1k": 2.762,
+    "clean_explanations": 0.8865,
+    "clean_previews": 0.9933,
+    "cost_per_1k": 0.173,
+    "gate": {
+     "clean": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "financial_context": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "hallucination": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "omission": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "ship": true,
+     "wrong_connection": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     }
+    },
+    "latency_p95_s": 1.72,
+    "ship": true
+   }
+  },
+  "diagnosis": {
+   "causes": {
+    "ended, end not recognised": 3,
+    "ended, not yet disclosed": 7,
+    "missing: other": 2
+   },
+   "misread_sentences": 0,
+   "nickname_cases": 0,
+   "stale_sentences": 4
+  },
+  "fix_gate": {
+   "clean": {
+    "diff": 0.003,
+    "hi": 0.009,
+    "lo": 0.0
+   },
+   "financial_context": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "hallucination": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "omission": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "ship": true,
+   "wrong_connection": {
+    "diff": -0.003,
+    "hi": 0.0,
+    "lo": -0.009
+   }
+  },
+  "graph_end_of_a": {
+   "v1": {
+    "edges": 365,
+    "false": 0,
+    "precision": 0.9233,
+    "recall": 0.9466,
+    "review_items": 0,
+    "stale": 28,
+    "true_edges": 356
+   },
+   "v2": {
+    "edges": 361,
+    "false": 0,
+    "precision": 0.9335,
+    "recall": 0.9466,
+    "review_items": 42,
+    "stale": 24,
+    "true_edges": 356
+   }
+  },
+  "graph_end_of_b": {
+   "shipped": {
+    "edges": 352,
+    "false": 0,
+    "precision": 0.9858,
+    "recall": 0.9747,
+    "review_items": 0,
+    "stale": 5,
+    "true_edges": 356
+   },
+   "v1": {
+    "edges": 362,
+    "false": 0,
+    "precision": 0.9586,
+    "recall": 0.9747,
+    "review_items": 66,
+    "stale": 15,
+    "true_edges": 356
+   }
+  },
+  "graph_views": {
+   "false_reports": 25,
+   "missing_links_reported": 2,
+   "page_views": 1200,
+   "wrong_links_reported": 10
+  },
+  "mined": {
+   "aliases": [],
+   "end_cues": [
+    "alternative supplier",
+    "renew our agreement",
+    "down our contract"
+   ],
+   "hypothetical_cues": [
+    "expect to begin"
+   ]
+  },
+  "phase_a": {
+   "explanations": {
+    "calls_per_explanation": 1.05,
+    "clean_share": 0.8865,
+    "cost_per_1k": 2.762,
+    "driver_accuracy": 0.8757,
+    "financial_context": 0.0,
+    "hallucination": 0.0108,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 185,
+    "omission": 0.1027,
+    "wrong_connection": 0.0
+   },
+   "flagged": 16,
+   "flagged_with_mistake": 11,
+   "mistakes": 23,
+   "previews": {
+    "calls_per_explanation": 1.17,
+    "clean_share": 0.9867,
+    "cost_per_1k": 2.477,
+    "driver_accuracy": 0.9867,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.1,
+    "n": 150,
+    "omission": 0.0067,
+    "wrong_connection": 0.0067
+   }
+  },
+  "phase_b": {
+   "after": {
+    "explanations": {
+     "calls_per_explanation": 1.07,
+     "clean_share": 0.9367,
+     "cost_per_1k": 2.795,
+     "driver_accuracy": 0.9177,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.64,
+     "latency_p95_s": 4.56,
+     "n": 158,
+     "omission": 0.0633,
+     "wrong_connection": 0.0
+    },
+    "previews": {
+     "calls_per_explanation": 1.23,
+     "clean_share": 0.9733,
+     "cost_per_1k": 2.608,
+     "driver_accuracy": 0.9733,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.82,
+     "latency_p95_s": 5.64,
+     "n": 150,
+     "omission": 0.0067,
+     "wrong_connection": 0.02
+    }
+   },
+   "before": {
+    "explanations": {
+     "calls_per_explanation": 1.07,
+     "clean_share": 0.9367,
+     "cost_per_1k": 2.795,
+     "driver_accuracy": 0.9177,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.64,
+     "latency_p95_s": 4.56,
+     "n": 158,
+     "omission": 0.0633,
+     "wrong_connection": 0.0
+    },
+    "previews": {
+     "calls_per_explanation": 1.24,
+     "clean_share": 0.9467,
+     "cost_per_1k": 2.628,
+     "driver_accuracy": 0.9467,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.82,
+     "latency_p95_s": 5.64,
+     "n": 150,
+     "omission": 0.0067,
+     "wrong_connection": 0.0467
+    }
+   },
+   "clean_previews": {
+    "diff": 0.0267,
+    "hi": 0.0533,
+    "lo": 0.0067
+   },
+   "omission_previews": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "wrong_connection_previews": {
+    "diff": -0.0267,
+    "hi": -0.0067,
+    "lo": -0.0533
+   }
+  },
+  "reviewed_examples": {
+   "ends": 20,
+   "rejected": 10
+  },
+  "reviews_second_half": {
+   "shipped": 25,
+   "v1": 22
+  }
+ },
+ "world": {
+  "companies": 300,
+  "days": 60,
+  "documents": 1876,
+  "earnings_events": 300,
+  "moves": 343,
+  "moves_by_driver": {
+   "comp": 1,
+   "cust": 75,
+   "none": 104,
+   "own": 90,
+   "supp": 0,
+   "theme": 73
+  },
+  "namesakes": 30,
+  "sentences": 11520,
+  "supply_links": 422
+ }
+}

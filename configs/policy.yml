@@ -1,0 +1,14 @@
+graph:
+  label_sample: 400          # dev edges labelled by an expert once, to fit the edge scorer
+  accept_at: 0.80
+  reject_below: 0.35
+  review_budget: 120         # reviews in the first build
+  review_budget_daily: 4     # new reviews per daily rebuild after that
+  reviewer_error: 0.03
+  unreviewed: reject
+drivers:
+  main_share: 0.50           # the top candidate must explain half the abnormal move to be named the driver
+  secondary_share: 0.25
+eval:
+  causal_floor: 0.15         # a named cause whose true share of the move is below this is unsupported
+  bootstrap: 2000

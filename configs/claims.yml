@@ -1,0 +1,75 @@
+# Pre-registered claims. Written after the dev run, committed, then checked once against the held-out universe
+# (a different set of companies, links, documents and luck). Thresholds sit below the dev values on purpose.
+claims:
+  - id: full_vs_model_alone
+    why: The full system ships far more clean outputs (explanations and previews pooled) than the model alone.
+    check: designs.full.clean_share - designs.llm_only.clean_share >= 0.40
+  - id: full_clean_floor
+    why: At least 88% of everything the full system ships has none of the four error classes.
+    check: designs.full.clean_share >= 0.88
+  - id: explanations_rarely_invent_causes
+    why: Hallucinated causes in shipped explanations stay at or below 2%.
+    check: designs.full.explanations.hallucination <= 0.02
+  - id: checker_removes_invented_causes
+    why: The claim checker, not the graph, is what removes invented causes from explanations.
+    check: designs.graph_verified.explanations.hallucination - designs.full.explanations.hallucination >= 0.12
+  - id: verification_cuts_wrong_links
+    why: Verifying edges cuts wrong connections in impact previews by at least 30 points against a raw LLM-built graph.
+    check: designs.graph_raw.previews.wrong_connection - designs.graph_verified.previews.wrong_connection >= 0.30
+  - id: previews_wrong_links_low
+    why: Shipped impact previews have a wrong connection in at most 6% of cases.
+    check: designs.full.previews.wrong_connection <= 0.06
+  - id: graph_precision
+    why: Live supply links in the verified graph are at least 93% correct on the last day.
+    check: graph.verified.precision >= 0.93
+  - id: graph_recall_kept
+    why: Verification does not buy precision by dropping true links.
+    check: graph.verified.recall >= graph.raw.recall - 0.02
+  - id: graph_beats_document_retrieval
+    why: Previews built from the graph omit far fewer exposed suppliers than retrieving the reporter's own documents.
+    check: designs.doc_rag.previews.omission - designs.full.previews.omission >= 0.25
+  - id: retrieval_costs_more
+    why: Reading documents at question time costs at least 4x more per explanation than reading them once into a graph.
+    check: designs.doc_rag.explanations.cost_per_1k >= 4 * designs.full.explanations.cost_per_1k
+  - id: driver_accuracy
+    why: The full system names the true driver (or correctly says there is none) for at least 85% of large moves.
+    check: designs.full.explanations.driver_accuracy >= 0.85
+  - id: fast_writer_same_quality
+    why: Behind the checker, a fast writer model matches the balanced one on clean explanations within 2 points.
+    check: routing.balanced_extract_fast_write.explanations.clean_share >= routing.balanced_checked.explanations.clean_share - 0.02
+  - id: fast_writer_cost
+    why: The fast writer costs at most 10% of the balanced writer per output.
+    check: routing.balanced_extract_fast_write.cost_per_1k <= 0.1 * routing.balanced_checked.cost_per_1k
+  - id: checked_fast_beats_frontier_alone
+    why: A fast checked writer beats the frontier model without the checker by at least 10 points of clean explanations.
+    check: routing.balanced_extract_fast_write.explanations.clean_share - routing.frontier_no_checker.explanations.clean_share >= 0.10
+  - id: gate_blocks_frontier_without_checker
+    why: The regression gate refuses to ship the frontier model without the claim checker.
+    check: stream.changes.no_checker_frontier.ship == 0
+  - id: gate_ships_fast_writer
+    why: The regression gate ships the cheaper writer because no error class rises.
+    check: stream.changes.writer_fast.ship == 1
+  - id: mined_fixes_pass_gate
+    why: Fixes mined from reviewer decisions and analyst reports pass the gate on the days they were mined from.
+    check: stream.fix_gate.ship == 1
+  - id: mined_fixes_help_later
+    why: On the second half of the window (not used for mining) the shipped fixes raise live-link precision by at least 1 point.
+    check: stream.graph_end_of_b.shipped.precision - stream.graph_end_of_b.v1.precision >= 0.01
+  - id: costly_extraction_buys_nothing_after_verification
+    why: Reflection improves raw extraction precision by 10+ points but adds at most 1 point once edges are verified.
+    check: extraction_methods.reflect.verified.precision - extraction_methods.single.verified.precision <= 0.01
+  - id: reflection_helps_raw
+    why: The reflection pass does help an unverified graph (so the previous claim is not a broken method).
+    check: extraction_methods.reflect.raw.precision - extraction_methods.single.raw.precision >= 0.10
+  - id: time_matters
+    why: Ignoring when relationships ended adds at least 3 points of wrong connections to previews.
+    check: ablations.no_temporal.previews.wrong_connection - designs.full.previews.wrong_connection >= 0.03
+  - id: review_matters
+    why: Without the review queue for uncertain edges, previews get at least 1 point more wrong connections.
+    check: ablations.no_review.previews.wrong_connection - designs.full.previews.wrong_connection >= 0.01
+  - id: incremental_updates
+    why: Updating the graph from new documents only costs at least 100x less per day than re-reading the corpus daily.
+    check: scale.naive_reextract_usd_per_day >= 100 * scale.incremental_usd_per_day
+  - id: latency_fast_route
+    why: With the fast writer, 95% of explanations are ready within 2.5 seconds (simulated model latency plus code).
+    check: routing.balanced_extract_fast_write.explanations.latency_p95_s <= 2.5

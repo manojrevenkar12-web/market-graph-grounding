@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="0" y="16" fill="#1d2433" font-size="14" font-weight="600">Clean outputs against model cost per 1,000 outputs (log scale)</text>
+<line x1="115.5" y1="30" x2="115.5" y2="280" stroke="#e3e6ec"/><text x="115.5" y="296" fill="#6b7385" text-anchor="middle">$0.1</text>
+<line x1="300.0" y1="30" x2="300.0" y2="280" stroke="#e3e6ec"/><text x="300.0" y="296" fill="#6b7385" text-anchor="middle">$1</text>
+<line x1="484.5" y1="30" x2="484.5" y2="280" stroke="#e3e6ec"/><text x="484.5" y="296" fill="#6b7385" text-anchor="middle">$10</text>
+<line x1="60" y1="280.0" x2="540" y2="280.0" stroke="#e3e6ec"/><text x="52" y="284.0" fill="#6b7385" text-anchor="end">60%</text>
+<line x1="60" y1="217.5" x2="540" y2="217.5" stroke="#e3e6ec"/><text x="52" y="221.5" fill="#6b7385" text-anchor="end">70%</text>
+<line x1="60" y1="155.0" x2="540" y2="155.0" stroke="#e3e6ec"/><text x="52" y="159.0" fill="#6b7385" text-anchor="end">80%</text>
+<line x1="60" y1="92.5" x2="540" y2="92.5" stroke="#e3e6ec"/><text x="52" y="96.5" fill="#6b7385" text-anchor="end">90%</text>
+<line x1="60" y1="30.0" x2="540" y2="30.0" stroke="#e3e6ec"/><text x="52" y="34.0" fill="#6b7385" text-anchor="end">100%</text>
+<circle cx="470.6" cy="160.2" r="6" fill="#b23b3b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="156.1" cy="72.8" r="6" fill="#2f5d8a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="378.7" cy="69.8" r="6" fill="#2f5d8a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="156.1" cy="69.8" r="6" fill="#2f5d8a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="156.1" cy="66.9" r="6" fill="#2f5d8a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="555" cy="36" r="5" fill="#2f5d8a"/><text x="565" y="40" fill="#1d2433">Frontier extractor + fast writer ✓</text>
+<text x="565" y="54" fill="#6b7385">94.1% clean · $0.17</text>
+<circle cx="555" cy="76" r="5" fill="#2f5d8a"/><text x="565" y="80" fill="#1d2433">Balanced extractor + balanced writ</text>
+<text x="565" y="94" fill="#6b7385">93.6% clean · $2.67</text>
+<circle cx="555" cy="116" r="5" fill="#2f5d8a"/><text x="565" y="120" fill="#1d2433">Balanced extractor + fast writer ✓</text>
+<text x="565" y="134" fill="#6b7385">93.6% clean · $0.17</text>
+<circle cx="555" cy="156" r="5" fill="#2f5d8a"/><text x="565" y="160" fill="#1d2433">Fast extractor + fast writer ✓</text>
+<text x="565" y="174" fill="#6b7385">93.2% clean · $0.17</text>
+<circle cx="555" cy="196" r="5" fill="#b23b3b"/><text x="565" y="200" fill="#1d2433">Frontier model everywhere, no chec</text>
+<text x="565" y="214" fill="#6b7385">79.2% clean · $8.41</text>
+<text x="300" y="318" fill="#6b7385" text-anchor="middle">writer cost per 1,000 explanations and previews (USD, simulated prices)</text>
+</svg>
