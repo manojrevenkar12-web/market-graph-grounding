@@ -12,30 +12,30 @@
 <line x1="700.0" y1="28" x2="700.0" y2="238" stroke="#e3e6ec"/>
 <text x="700.0" y="254" fill="#6b7385" text-anchor="middle">100%</text>
 <text x="290" y="51" fill="#1d2433" text-anchor="end">Model alone (headlines + memory)</text>
-<rect x="300" y="34" width="169.1" height="13" rx="2" fill="#2f5d8a"/>
-<text x="475.1" y="44" fill="#1d2433">42%</text>
-<rect x="300" y="48" width="142.7" height="13" rx="2" fill="#c9783b"/>
-<text x="448.7" y="58" fill="#1d2433">36%</text>
+<rect x="300" y="34" width="161.6" height="13" rx="2" fill="#2f5d8a"/>
+<text x="467.6" y="44" fill="#1d2433">40%</text>
+<rect x="300" y="48" width="162.7" height="13" rx="2" fill="#c9783b"/>
+<text x="468.7" y="58" fill="#1d2433">41%</text>
 <text x="290" y="91" fill="#1d2433" text-anchor="end">Retrieve documents at question time</text>
-<rect x="300" y="74" width="212.2" height="13" rx="2" fill="#2f5d8a"/>
-<text x="518.2" y="84" fill="#1d2433">53%</text>
-<rect x="300" y="88" width="193.3" height="13" rx="2" fill="#c9783b"/>
-<text x="499.3" y="98" fill="#1d2433">48%</text>
+<rect x="300" y="74" width="242.4" height="13" rx="2" fill="#2f5d8a"/>
+<text x="548.4" y="84" fill="#1d2433">61%</text>
+<rect x="300" y="88" width="208.0" height="13" rx="2" fill="#c9783b"/>
+<text x="514.0" y="98" fill="#1d2433">52%</text>
 <text x="290" y="131" fill="#1d2433" text-anchor="end">Graph built by the LLM, unverified</text>
-<rect x="300" y="114" width="263.6" height="13" rx="2" fill="#2f5d8a"/>
-<text x="569.6" y="124" fill="#1d2433">66%</text>
-<rect x="300" y="128" width="89.3" height="13" rx="2" fill="#c9783b"/>
-<text x="395.3" y="138" fill="#1d2433">22%</text>
+<rect x="300" y="114" width="276.8" height="13" rx="2" fill="#2f5d8a"/>
+<text x="582.8" y="124" fill="#1d2433">69%</text>
+<rect x="300" y="128" width="93.3" height="13" rx="2" fill="#c9783b"/>
+<text x="399.3" y="138" fill="#1d2433">23%</text>
 <text x="290" y="171" fill="#1d2433" text-anchor="end">Verified graph, no claim checker</text>
-<rect x="300" y="154" width="265.9" height="13" rx="2" fill="#2f5d8a"/>
-<text x="571.9" y="164" fill="#1d2433">66%</text>
-<rect x="300" y="168" width="300.0" height="13" rx="2" fill="#c9783b"/>
-<text x="606.0" y="178" fill="#1d2433">75%</text>
+<rect x="300" y="154" width="278.2" height="13" rx="2" fill="#2f5d8a"/>
+<text x="584.2" y="164" fill="#1d2433">70%</text>
+<rect x="300" y="168" width="294.7" height="13" rx="2" fill="#c9783b"/>
+<text x="600.7" y="178" fill="#1d2433">74%</text>
 <text x="290" y="211" fill="#1d2433" text-anchor="end">Verified graph + claim checker (this repo)</text>
-<rect x="300" y="194" width="363.8" height="13" rx="2" fill="#2f5d8a"/>
-<text x="669.8" y="204" fill="#1d2433">91%</text>
-<rect x="300" y="208" width="386.7" height="13" rx="2" fill="#c9783b"/>
-<text x="692.7" y="218" fill="#1d2433">97%</text>
+<rect x="300" y="194" width="365.6" height="13" rx="2" fill="#2f5d8a"/>
+<text x="671.6" y="204" fill="#1d2433">91%</text>
+<rect x="300" y="208" width="389.3" height="13" rx="2" fill="#c9783b"/>
+<text x="695.3" y="218" fill="#1d2433">97%</text>
 <rect x="510" y="4" width="10" height="10" fill="#2f5d8a"/><text x="525" y="13" fill="#1d2433">move explanations</text>
 <rect x="640" y="4" width="10" height="10" fill="#c9783b"/><text x="655" y="13" fill="#1d2433">impact previews</text>
 </svg>

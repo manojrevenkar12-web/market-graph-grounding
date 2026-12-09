@@ -196,7 +196,9 @@ def render(root: Path) -> None:
         "reviewed_ends": f"{s['reviewed_examples']['ends']}", "reviewed_rejected": f"{s['reviewed_examples']['rejected']}",
         "b_prec_before": pct(s["graph_end_of_b"]["v1"]["precision"]), "b_prec_after": pct(s["graph_end_of_b"]["shipped"]["precision"]),
         "b_wc_before": pct(s["phase_b"]["before"]["previews"]["wrong_connection"]), "b_wc_after": pct(s["phase_b"]["after"]["previews"]["wrong_connection"]),
-        "b_wc_ci": f"{s['phase_b']['wrong_connection_previews']['lo'] * 100:+.1f} to {s['phase_b']['wrong_connection_previews']['hi'] * 100:+.1f} pts",
+        "b_wc_ci": (f"{s['phase_b']['wrong_connection_previews']['lo'] * 100:+.1f} to {s['phase_b']['wrong_connection_previews']['hi'] * 100:+.1f} pts, 95% paired bootstrap"
+                    + ("" if s["phase_b"]["wrong_connection_previews"]["hi"] < 0 else "; on its own that interval includes no change")),
+        "aliases": (" and learned a customer's nickname (" + ", ".join(f"“{a}”" for a in s["mined"]["aliases"]) + ")") if s["mined"]["aliases"] else "",
         "stale_b": f"{s['graph_end_of_b']['v1']['stale']} → {s['graph_end_of_b']['shipped']['stale']}",
         "checker_failed": ", ".join(f"{k}: {v}" for k, v in sorted(res["checker"]["explanations"]["failed"].items())),
         "checker_redrafted": f"{res['checker']['explanations']['redrafted'] + res['checker']['previews']['redrafted']}",

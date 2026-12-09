@@ -1,0 +1,1497 @@
+{
+ "ablations": {
+  "no_namesake_rule": {
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9139,
+    "cost_per_1k": 2.776,
+    "driver_accuracy": 0.9106,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 302,
+    "omission": 0.0795,
+    "wrong_connection": 0.0
+   },
+   "graph": {
+    "edges": 358,
+    "false": 12,
+    "precision": 0.9358,
+    "recall": 0.9824,
+    "review_items": 0,
+    "stale": 11,
+    "true_edges": 341
+   },
+   "previews": {
+    "calls_per_explanation": 1.22,
+    "clean_share": 0.95,
+    "cost_per_1k": 2.516,
+    "driver_accuracy": 0.95,
+    "financial_context": 0.0,
+    "hallucination": 0.0233,
+    "latency_p50_s": 2.28,
+    "latency_p95_s": 5.1,
+    "n": 300,
+    "omission": 0.0167,
+    "wrong_connection": 0.01
+   }
+  },
+  "no_review": {
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9106,
+    "cost_per_1k": 2.775,
+    "driver_accuracy": 0.9073,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 302,
+    "omission": 0.0828,
+    "wrong_connection": 0.0
+   },
+   "graph": {
+    "edges": 361,
+    "false": 0,
+    "precision": 0.9114,
+    "recall": 0.9648,
+    "review_items": 0,
+    "stale": 32,
+    "true_edges": 341
+   },
+   "previews": {
+    "calls_per_explanation": 1.22,
+    "clean_share": 0.9133,
+    "cost_per_1k": 2.51,
+    "driver_accuracy": 0.9133,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.28,
+    "latency_p95_s": 5.1,
+    "n": 300,
+    "omission": 0.04,
+    "wrong_connection": 0.05
+   }
+  },
+  "no_temporal": {
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9139,
+    "cost_per_1k": 2.776,
+    "driver_accuracy": 0.9106,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 302,
+    "omission": 0.0795,
+    "wrong_connection": 0.0
+   },
+   "graph": {
+    "edges": 364,
+    "false": 0,
+    "precision": 0.9203,
+    "recall": 0.9824,
+    "review_items": 0,
+    "stale": 29,
+    "true_edges": 341
+   },
+   "previews": {
+    "calls_per_explanation": 1.22,
+    "clean_share": 0.9267,
+    "cost_per_1k": 2.529,
+    "driver_accuracy": 0.9267,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.1,
+    "n": 300,
+    "omission": 0.0167,
+    "wrong_connection": 0.0567
+   }
+  }
+ },
+ "checker": {
+  "explanations": {
+   "dropped": 56,
+   "failed": {
+    "cause not in evidence": 52,
+    "number": 16,
+    "relation not in graph": 25
+   },
+   "redrafted": 18,
+   "repaired_omission": 14
+  },
+  "previews": {
+   "dropped": 23,
+   "failed": {
+    "not in evidence": 13,
+    "number": 33,
+    "relation not in graph": 47
+   },
+   "redrafted": 65,
+   "repaired_omission": 31
+  }
+ },
+ "designs": {
+  "doc_rag": {
+   "clean_share": 0.5631,
+   "explanations": {
+    "calls_per_explanation": 8.79,
+    "clean_share": 0.606,
+    "cost_per_1k": 22.793,
+    "driver_accuracy": 0.6755,
+    "financial_context": 0.043,
+    "hallucination": 0.1954,
+    "latency_p50_s": 17.04,
+    "latency_p95_s": 23.34,
+    "n": 302,
+    "omission": 0.2252,
+    "wrong_connection": 0.0762
+   },
+   "previews": {
+    "calls_per_explanation": 3.0,
+    "clean_share": 0.52,
+    "cost_per_1k": 4.51,
+    "driver_accuracy": 0.52,
+    "financial_context": 0.0,
+    "hallucination": 0.03,
+    "latency_p50_s": 5.4,
+    "latency_p95_s": 6.48,
+    "n": 300,
+    "omission": 0.3633,
+    "wrong_connection": 0.1767
+   }
+  },
+  "full": {
+   "clean_share": 0.9435,
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9139,
+    "cost_per_1k": 2.776,
+    "driver_accuracy": 0.9106,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 302,
+    "omission": 0.0795,
+    "wrong_connection": 0.0
+   },
+   "previews": {
+    "calls_per_explanation": 1.22,
+    "clean_share": 0.9733,
+    "cost_per_1k": 2.503,
+    "driver_accuracy": 0.9733,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.28,
+    "latency_p95_s": 5.1,
+    "n": 300,
+    "omission": 0.0167,
+    "wrong_connection": 0.01
+   }
+  },
+  "graph_raw": {
+   "clean_share": 0.4635,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.6921,
+    "cost_per_1k": 2.71,
+    "driver_accuracy": 0.7881,
+    "financial_context": 0.0629,
+    "hallucination": 0.1755,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 3.36,
+    "n": 302,
+    "omission": 0.1126,
+    "wrong_connection": 0.0861
+   },
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.2333,
+    "cost_per_1k": 2.953,
+    "driver_accuracy": 0.2333,
+    "financial_context": 0.0467,
+    "hallucination": 0.3467,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 4.98,
+    "n": 300,
+    "omission": 0.0533,
+    "wrong_connection": 0.5933
+   }
+  },
+  "graph_verified": {
+   "clean_share": 0.7159,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.6954,
+    "cost_per_1k": 2.707,
+    "driver_accuracy": 0.7914,
+    "financial_context": 0.0596,
+    "hallucination": 0.1722,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 2.64,
+    "n": 302,
+    "omission": 0.1093,
+    "wrong_connection": 0.0828
+   },
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.7367,
+    "cost_per_1k": 2.324,
+    "driver_accuracy": 0.7367,
+    "financial_context": 0.05,
+    "hallucination": 0.0167,
+    "latency_p50_s": 2.28,
+    "latency_p95_s": 3.9,
+    "n": 300,
+    "omission": 0.0667,
+    "wrong_connection": 0.16
+   }
+  },
+  "llm_only": {
+   "clean_share": 0.4053,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.404,
+    "cost_per_1k": 2.663,
+    "driver_accuracy": 0.4735,
+    "financial_context": 0.0464,
+    "hallucination": 0.4768,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 2.64,
+    "n": 302,
+    "omission": 0.2748,
+    "wrong_connection": 0.1689
+   },
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.4067,
+    "cost_per_1k": 1.59,
+    "driver_accuracy": 0.4067,
+    "financial_context": 0.3833,
+    "hallucination": 0.1233,
+    "latency_p50_s": 1.74,
+    "latency_p95_s": 2.82,
+    "n": 300,
+    "omission": 0.3033,
+    "wrong_connection": 0.1267
+   }
+  }
+ },
+ "examples": [
+  {
+   "company": "C026",
+   "day": 2,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Gevik Power (GEVP) rose 5.1% on day 2.",
+      "Chalmers Freight (CHAF), a customer of Gevik Power (GEVP), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Gevik Power (GEVP) rose 5.1% on day 2.",
+      "Tamarind Engineering (TAME), a customer that accounts for about 22% of Gevik Power (GEVP)'s revenue, reported Q3 FY2026 revenue of $17.4 billion, up 10% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Gevik Power (GEVP) rose 5.1% on day 2.",
+      "Tamarind Engineering (TAME), a customer that accounts for about 22% of Gevik Power (GEVP)'s revenue, reported Q3 FY2026 revenue of $17.4 billion, up 10% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Gevik Power (GEVP) rose 5.1% on day 2.",
+      "Tamarind Engineering (TAME), a customer that accounts for about 22% of Gevik Power (GEVP)'s revenue, reported Q3 FY2026 revenue of $17.4 billion, up 10% year on year, and EPS beat consensus by 10%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Gevik Power (GEVP) rose 5.1% on day 2.",
+      "Chalmers Freight (CHAF), a customer of Gevik Power (GEVP), reported results on the day."
+     ],
+     "wrong_connection": true
+    }
+   },
+   "truth": "cust:EARN-C277:E0040"
+  },
+  {
+   "company": "C244",
+   "day": 3,
+   "designs": {
+    "doc_rag": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Ashgrove Materials (ASHM) rose 5.2% on day 3.",
+      "Kingsmere Motors (KINM), a customer that accounts for about 26% of Ashgrove Materials (ASHM)'s revenue, reported Q3 FY2026 revenue of $2.3 billion, up 6% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Ashgrove Materials (ASHM) rose 5.2% on day 3.",
+      "Kingsmere Motors (KINM), a customer that accounts for about 26% of Ashgrove Materials (ASHM)'s revenue, reported Q3 FY2026 revenue of $2.3 billion, up 6% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Ashgrove Materials (ASHM) rose 5.2% on day 3.",
+      "Kingsmere Motors (KINM), a customer that accounts for about 26% of Ashgrove Materials (ASHM)'s revenue, reported Q3 FY2026 revenue of $2.3 billion, up 6% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Ashgrove Materials (ASHM) rose 5.2% on day 3.",
+      "Kingsmere Motors (KINM), a customer that accounts for about 26% of Ashgrove Materials (ASHM)'s revenue, reported Q3 FY2026 revenue of $2.3 billion, up 6% year on year, and EPS beat consensus by 9%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Ashgrove Materials (ASHM) rose 5.2% on day 3.",
+      "Traders also pointed to a media report on takeover interest."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "cust:EARN-C073:E0322"
+  },
+  {
+   "company": "C165",
+   "day": 6,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Nesbitt Industries (NESI) rose 6.7% on day 6.",
+      "Diston Chemicals (DISC), a customer of Nesbitt Industries (NESI), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Nesbitt Industries (NESI) rose 6.7% on day 6.",
+      "Carwynn Mobility (CARM), a customer that accounts for about 26% of Nesbitt Industries (NESI)'s revenue, reported Q3 FY2026 revenue of $1.2 billion, up 23% year on year, and EPS beat consensus by 13%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Nesbitt Industries (NESI) rose 6.7% on day 6.",
+      "Carwynn Mobility (CARM), a customer that accounts for about 26% of Nesbitt Industries (NESI)'s revenue, reported Q3 FY2026 revenue of $1.2 billion, up 23% year on year, and EPS beat consensus by 13%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Nesbitt Industries (NESI) rose 6.7% on day 6.",
+      "Carwynn Mobility (CARM), a customer that accounts for about 26% of Nesbitt Industries (NESI)'s revenue, reported Q3 FY2026 revenue of $1.2 billion, up 23% year on year, and EPS beat consensus by 13%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Nesbitt Industries (NESI) rose 6.7% on day 6.",
+      "Diston Chemicals (DISC), a customer of Nesbitt Industries (NESI), reported results on the day."
+     ],
+     "wrong_connection": true
+    }
+   },
+   "truth": "cust:EARN-C083:E0215"
+  },
+  {
+   "company": "C232",
+   "day": 8,
+   "designs": {
+    "doc_rag": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Lockwood Computing (LOCC) rose 6.4% on day 8.",
+      "Dawynn Stores (DAWS), a customer that accounts for about 40% of Lockwood Computing (LOCC)'s revenue, reported Q3 FY2026 revenue of \u20ac704 million, up 16% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Lockwood Computing (LOCC) rose 6.4% on day 8.",
+      "Dawynn Stores (DAWS), a customer that accounts for about 40% of Lockwood Computing (LOCC)'s revenue, reported Q3 FY2026 revenue of \u20ac704 million, up 16% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Lockwood Computing (LOCC) rose 6.4% on day 8.",
+      "Dawynn Stores (DAWS), a customer that accounts for about 40% of Lockwood Computing (LOCC)'s revenue, reported Q3 FY2026 revenue of \u20ac704 million, up 16% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Lockwood Computing (LOCC) rose 6.4% on day 8.",
+      "Dawynn Stores (DAWS), a customer that accounts for about 40% of Lockwood Computing (LOCC)'s revenue, reported Q3 FY2026 revenue of \u20ac704 million, up 16% year on year, and EPS beat consensus by 11%."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Lockwood Computing (LOCC) rose 6.4% on day 8.",
+      "Oxley Silicon (OXLS), a customer of Lockwood Computing (LOCC), reported results on the day."
+     ],
+     "wrong_connection": true
+    }
+   },
+   "truth": "cust:EARN-C118:E0304"
+  },
+  {
+   "company": "C047",
+   "day": 10,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Arbor Biosciences (ARBB) rose 9.2% on day 10.",
+      "The move followed its own results: Arbor Biosciences (ARBB) reported Q3 FY2026 revenue of \u00a546 billion, up 19% year on year, and EPS beat consensus by 13%.",
+      "Zarell Stores (ZARS), a customer of Arbor Biosciences (ARBB), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Arbor Biosciences (ARBB) rose 9.2% on day 10.",
+      "The move followed its own results: Arbor Biosciences (ARBB) reported Q3 FY2026 revenue of \u00a546 billion, up 19% year on year, and EPS beat consensus by 13%."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Arbor Biosciences (ARBB) rose 9.2% on day 10.",
+      "The move followed its own results: Arbor Biosciences (ARBB) reported Q3 FY2026 revenue of \u00a546 billion, up 19% year on year, and EPS beat consensus by 13%.",
+      "Zarell Stores (ZARS), a customer of Arbor Biosciences (ARBB), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Arbor Biosciences (ARBB) rose 9.2% on day 10.",
+      "The move followed its own results: Arbor Biosciences (ARBB) reported Q3 FY2026 revenue of \u00a546 billion, up 19% year on year, and EPS beat consensus by 13%.",
+      "Zarell Stores (ZARS), a customer of Arbor Biosciences (ARBB), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Arbor Biosciences (ARBB) rose 9.2% on day 10.",
+      "The move followed its own results: Arbor Biosciences (ARBB) reported Q3 FY2026 revenue of \u00a546 billion, up 19% year on year, and EPS beat consensus by 13%.",
+      "Zarell Stores (ZARS), a customer of Arbor Biosciences (ARBB), reported results on the day."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "own:EARN-C047"
+  },
+  {
+   "company": "C275",
+   "day": 0,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Vega Semiconductor (VEGS) fell 3.2% on day 0.",
+      "Pirell Cloud (PIRC), a customer of Vega Semiconductor (VEGS), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Vega Semiconductor (VEGS) fell 3.2% on day 0.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Vega Semiconductor (VEGS) fell 3.2% on day 0.",
+      "Pirell Cloud (PIRC), a customer of Vega Semiconductor (VEGS), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Vega Semiconductor (VEGS) fell 3.2% on day 0.",
+      "Pirell Cloud (PIRC), a customer of Vega Semiconductor (VEGS), reported results on the day."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Vega Semiconductor (VEGS) fell 3.2% on day 0.",
+      "Pirell Cloud (PIRC), a customer of Vega Semiconductor (VEGS), reported results on the day."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "none"
+  },
+  {
+   "company": "C123",
+   "day": 1,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Zarmont Automotive (ZARA) rose 3.9% on day 1.",
+      "Orion Silicon (ORIS), a customer of Zarmont Automotive (ZARA), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "full": {
+     "clean": true,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": false,
+     "text": [
+      "Zarmont Automotive (ZARA) rose 3.9% on day 1.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Zarmont Automotive (ZARA) rose 3.9% on day 1.",
+      "Orion Silicon (ORIS), a customer of Zarmont Automotive (ZARA), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Zarmont Automotive (ZARA) rose 3.9% on day 1.",
+      "Orion Silicon (ORIS), a customer of Zarmont Automotive (ZARA), reported results on the day."
+     ],
+     "wrong_connection": true
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": false,
+     "text": [
+      "Zarmont Automotive (ZARA) rose 3.9% on day 1.",
+      "Orion Silicon (ORIS), a customer of Zarmont Automotive (ZARA), reported results on the day."
+     ],
+     "wrong_connection": true
+    }
+   },
+   "truth": "none"
+  },
+  {
+   "company": "C049",
+   "day": 5,
+   "designs": {
+    "doc_rag": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Wuston Financial (WUSF) fell 3.5% on day 5.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "full": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Wuston Financial (WUSF) fell 3.5% on day 5.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_raw": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Wuston Financial (WUSF) fell 3.5% on day 5.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "graph_verified": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": false,
+     "omission": true,
+     "text": [
+      "Wuston Financial (WUSF) fell 3.5% on day 5.",
+      "No single company-specific driver stands out in the sources we cover; the move may reflect news outside them."
+     ],
+     "wrong_connection": false
+    },
+    "llm_only": {
+     "clean": false,
+     "financial_context": false,
+     "hallucination": true,
+     "omission": true,
+     "text": [
+      "Wuston Financial (WUSF) fell 3.5% on day 5.",
+      "Traders also pointed to a media report on takeover interest."
+     ],
+     "wrong_connection": false
+    }
+   },
+   "truth": "theme:THEME-rates-5"
+  }
+ ],
+ "extraction_methods": {
+  "reflect": {
+   "calls": 3746,
+   "cost_usd": 8.121,
+   "raw": {
+    "edges": 554,
+    "false": 200,
+    "precision": 0.6119,
+    "recall": 0.9941,
+    "review_items": 0,
+    "stale": 15,
+    "true_edges": 341
+   },
+   "verified": {
+    "edges": 347,
+    "false": 0,
+    "precision": 0.9654,
+    "recall": 0.9824,
+    "review_items": 57,
+    "stale": 12,
+    "true_edges": 341
+   }
+  },
+  "sc3": {
+   "calls": 5619,
+   "cost_usd": 13.836,
+   "raw": {
+    "edges": 659,
+    "false": 306,
+    "precision": 0.5175,
+    "recall": 1.0,
+    "review_items": 0,
+    "stale": 12,
+    "true_edges": 341
+   },
+   "verified": {
+    "edges": 349,
+    "false": 1,
+    "precision": 0.9656,
+    "recall": 0.9883,
+    "review_items": 59,
+    "stale": 11,
+    "true_edges": 341
+   }
+  },
+  "single": {
+   "calls": 1873,
+   "cost_usd": 4.609,
+   "raw": {
+    "edges": 763,
+    "false": 407,
+    "precision": 0.4443,
+    "recall": 0.9941,
+    "review_items": 0,
+    "stale": 17,
+    "true_edges": 341
+   },
+   "verified": {
+    "edges": 347,
+    "false": 0,
+    "precision": 0.9654,
+    "recall": 0.9824,
+    "review_items": 63,
+    "stale": 12,
+    "true_edges": 341
+   }
+  }
+ },
+ "fitted": {
+  "fingerprint": "570e9f8a139b9bbd",
+  "scorer": [
+   -2.324624,
+   1.78285,
+   2.136451,
+   2.420491,
+   0.344677,
+   -0.099538,
+   -2.534971,
+   -0.668356
+  ],
+  "sensitivities": {
+   "comp": -0.008678,
+   "cust": 0.139584,
+   "own": 0.034896,
+   "supp": 0.005381,
+   "theme": 0.668035
+  }
+ },
+ "graph": {
+  "candidates": 5132,
+  "extraction_cost_usd": 4.609,
+  "raw": {
+   "edges": 763,
+   "false": 407,
+   "precision": 0.4443,
+   "recall": 0.9941,
+   "review_items": 0,
+   "stale": 17,
+   "true_edges": 341
+  },
+  "reviews": 73,
+  "verified": {
+   "edges": 346,
+   "false": 0,
+   "precision": 0.9682,
+   "recall": 0.9824,
+   "review_items": 0,
+   "stale": 11,
+   "true_edges": 341
+  }
+ },
+ "routing": {
+  "balanced_checked": {
+   "checker": true,
+   "cost_per_1k": 2.64,
+   "explanations": {
+    "calls_per_explanation": 1.06,
+    "clean_share": 0.9139,
+    "cost_per_1k": 2.776,
+    "driver_accuracy": 0.9106,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 4.56,
+    "n": 302,
+    "omission": 0.0795,
+    "wrong_connection": 0.0
+   },
+   "extractor": "balanced",
+   "graph": {
+    "edges": 346,
+    "false": 0,
+    "precision": 0.9682,
+    "recall": 0.9824,
+    "review_items": 0,
+    "stale": 11,
+    "true_edges": 341
+   },
+   "graph_build_usd": 4.609,
+   "previews": {
+    "calls_per_explanation": 1.22,
+    "clean_share": 0.9733,
+    "cost_per_1k": 2.503,
+    "driver_accuracy": 0.9733,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.28,
+    "latency_p95_s": 5.1,
+    "n": 300,
+    "omission": 0.0167,
+    "wrong_connection": 0.01
+   },
+   "writer": "balanced"
+  },
+  "balanced_extract_fast_write": {
+   "checker": true,
+   "cost_per_1k": 0.165,
+   "explanations": {
+    "calls_per_explanation": 1.08,
+    "clean_share": 0.9139,
+    "cost_per_1k": 0.174,
+    "driver_accuracy": 0.9106,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 0.98,
+    "latency_p95_s": 1.72,
+    "n": 302,
+    "omission": 0.0795,
+    "wrong_connection": 0.0
+   },
+   "extractor": "balanced",
+   "graph": {
+    "edges": 346,
+    "false": 0,
+    "precision": 0.9682,
+    "recall": 0.9824,
+    "review_items": 0,
+    "stale": 11,
+    "true_edges": 341
+   },
+   "graph_build_usd": 4.609,
+   "previews": {
+    "calls_per_explanation": 1.35,
+    "clean_share": 0.9733,
+    "cost_per_1k": 0.155,
+    "driver_accuracy": 0.9733,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 1.04,
+    "latency_p95_s": 2.26,
+    "n": 300,
+    "omission": 0.0167,
+    "wrong_connection": 0.01
+   },
+   "writer": "fast"
+  },
+  "fast_everywhere": {
+   "checker": true,
+   "cost_per_1k": 0.165,
+   "explanations": {
+    "calls_per_explanation": 1.08,
+    "clean_share": 0.9106,
+    "cost_per_1k": 0.174,
+    "driver_accuracy": 0.9073,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 0.98,
+    "latency_p95_s": 1.72,
+    "n": 302,
+    "omission": 0.0828,
+    "wrong_connection": 0.0
+   },
+   "extractor": "fast",
+   "graph": {
+    "edges": 345,
+    "false": 0,
+    "precision": 0.9594,
+    "recall": 0.9707,
+    "review_items": 0,
+    "stale": 14,
+    "true_edges": 341
+   },
+   "graph_build_usd": 0.255,
+   "previews": {
+    "calls_per_explanation": 1.35,
+    "clean_share": 0.9633,
+    "cost_per_1k": 0.155,
+    "driver_accuracy": 0.9633,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 1.04,
+    "latency_p95_s": 2.26,
+    "n": 300,
+    "omission": 0.0233,
+    "wrong_connection": 0.0133
+   },
+   "writer": "fast"
+  },
+  "frontier_extract_fast_write": {
+   "checker": true,
+   "cost_per_1k": 0.165,
+   "explanations": {
+    "calls_per_explanation": 1.08,
+    "clean_share": 0.9139,
+    "cost_per_1k": 0.174,
+    "driver_accuracy": 0.9106,
+    "financial_context": 0.0066,
+    "hallucination": 0.0,
+    "latency_p50_s": 0.98,
+    "latency_p95_s": 1.72,
+    "n": 302,
+    "omission": 0.0795,
+    "wrong_connection": 0.0
+   },
+   "extractor": "frontier",
+   "graph": {
+    "edges": 345,
+    "false": 0,
+    "precision": 0.9768,
+    "recall": 0.9883,
+    "review_items": 0,
+    "stale": 8,
+    "true_edges": 341
+   },
+   "graph_build_usd": 14.073,
+   "previews": {
+    "calls_per_explanation": 1.35,
+    "clean_share": 0.98,
+    "cost_per_1k": 0.155,
+    "driver_accuracy": 0.98,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 1.04,
+    "latency_p95_s": 2.26,
+    "n": 300,
+    "omission": 0.01,
+    "wrong_connection": 0.01
+   },
+   "writer": "fast"
+  },
+  "frontier_no_checker": {
+   "checker": false,
+   "cost_per_1k": 8.335,
+   "explanations": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.7881,
+    "cost_per_1k": 9.026,
+    "driver_accuracy": 0.8411,
+    "financial_context": 0.0265,
+    "hallucination": 0.1026,
+    "latency_p50_s": 5.14,
+    "latency_p95_s": 5.14,
+    "n": 302,
+    "omission": 0.0927,
+    "wrong_connection": 0.0464
+   },
+   "extractor": "frontier",
+   "graph": {
+    "edges": 345,
+    "false": 0,
+    "precision": 0.9768,
+    "recall": 0.9883,
+    "review_items": 0,
+    "stale": 8,
+    "true_edges": 341
+   },
+   "graph_build_usd": 14.073,
+   "previews": {
+    "calls_per_explanation": 1.0,
+    "clean_share": 0.8167,
+    "cost_per_1k": 7.64,
+    "driver_accuracy": 0.8167,
+    "financial_context": 0.03,
+    "hallucination": 0.0167,
+    "latency_p50_s": 4.48,
+    "latency_p95_s": 7.45,
+    "n": 300,
+    "omission": 0.0433,
+    "wrong_connection": 0.1067
+   },
+   "writer": "frontier"
+  }
+ },
+ "scale": {
+  "check_ms_per_item": 3.171,
+  "daily_rebuild_ms": 13.5,
+  "historical_docs": 1231,
+  "incremental_usd_per_day": 0.0204,
+  "initial_build_usd": 3.386,
+  "naive_reextract_usd_per_day": 4.609,
+  "window_docs": 642
+ },
+ "seconds": 47.5,
+ "seed": 2027,
+ "split": "heldout",
+ "stream": {
+  "changes": {
+   "extractor_fast": {
+    "base_cost_per_1k": 2.767,
+    "clean_explanations": 0.9254,
+    "clean_previews": 0.9796,
+    "cost_per_1k": 2.767,
+    "gate": {
+     "clean": {
+      "diff": -0.0036,
+      "hi": 0.0,
+      "lo": -0.0107
+     },
+     "financial_context": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "hallucination": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "omission": {
+      "diff": 0.0036,
+      "hi": 0.0107,
+      "lo": 0.0
+     },
+     "ship": false,
+     "wrong_connection": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     }
+    },
+    "latency_p95_s": 3.36,
+    "ship": false
+   },
+   "no_checker_frontier": {
+    "base_cost_per_1k": 2.767,
+    "clean_explanations": 0.7985,
+    "clean_previews": 0.8231,
+    "cost_per_1k": 9.032,
+    "gate": {
+     "clean": {
+      "diff": -0.1459,
+      "hi": -0.1068,
+      "lo": -0.1886
+     },
+     "financial_context": {
+      "diff": 0.0178,
+      "hi": 0.0356,
+      "lo": 0.0036
+     },
+     "hallucination": {
+      "diff": 0.0712,
+      "hi": 0.1032,
+      "lo": 0.0427
+     },
+     "omission": {
+      "diff": 0.0178,
+      "hi": 0.0356,
+      "lo": 0.0036
+     },
+     "ship": false,
+     "wrong_connection": {
+      "diff": 0.0819,
+      "hi": 0.1139,
+      "lo": 0.0534
+     }
+    },
+    "latency_p95_s": 6.46,
+    "ship": false
+   },
+   "writer_concise": {
+    "base_cost_per_1k": 2.767,
+    "clean_explanations": 0.9254,
+    "clean_previews": 0.9864,
+    "cost_per_1k": 2.383,
+    "gate": {
+     "clean": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "financial_context": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "hallucination": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "omission": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "ship": true,
+     "wrong_connection": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     }
+    },
+    "latency_p95_s": 2.7,
+    "ship": true
+   },
+   "writer_fast": {
+    "base_cost_per_1k": 2.767,
+    "clean_explanations": 0.9254,
+    "clean_previews": 0.9864,
+    "cost_per_1k": 0.172,
+    "gate": {
+     "clean": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "financial_context": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "hallucination": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "omission": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     },
+     "ship": true,
+     "wrong_connection": {
+      "diff": 0.0,
+      "hi": 0.0,
+      "lo": 0.0
+     }
+    },
+    "latency_p95_s": 1.72,
+    "ship": true
+   }
+  },
+  "diagnosis": {
+   "causes": {
+    "ended, end not recognised": 2,
+    "ended, not yet disclosed": 5,
+    "missing: nickname": 1,
+    "missing: other": 1
+   },
+   "misread_sentences": 0,
+   "nickname_cases": 1,
+   "stale_sentences": 2
+  },
+  "fix_gate": {
+   "clean": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "financial_context": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "hallucination": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "omission": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "ship": true,
+   "wrong_connection": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   }
+  },
+  "graph_end_of_a": {
+   "v1": {
+    "edges": 354,
+    "false": 0,
+    "precision": 0.9068,
+    "recall": 0.9413,
+    "review_items": 0,
+    "stale": 33,
+    "true_edges": 341
+   },
+   "v2": {
+    "edges": 354,
+    "false": 0,
+    "precision": 0.9068,
+    "recall": 0.9413,
+    "review_items": 32,
+    "stale": 33,
+    "true_edges": 341
+   }
+  },
+  "graph_end_of_b": {
+   "shipped": {
+    "edges": 342,
+    "false": 0,
+    "precision": 0.9795,
+    "recall": 0.9824,
+    "review_items": 0,
+    "stale": 7,
+    "true_edges": 341
+   },
+   "v1": {
+    "edges": 347,
+    "false": 0,
+    "precision": 0.9654,
+    "recall": 0.9824,
+    "review_items": 63,
+    "stale": 12,
+    "true_edges": 341
+   }
+  },
+  "graph_views": {
+   "false_reports": 27,
+   "missing_links_reported": 2,
+   "page_views": 1200,
+   "wrong_links_reported": 7
+  },
+  "mined": {
+   "aliases": [
+    "Jadeite"
+   ],
+   "end_cues": [
+    "down our contract",
+    "renew our agreement",
+    "alternative supplier"
+   ],
+   "hypothetical_cues": [
+    "expect to begin"
+   ]
+  },
+  "phase_a": {
+   "explanations": {
+    "calls_per_explanation": 1.04,
+    "clean_share": 0.9254,
+    "cost_per_1k": 2.767,
+    "driver_accuracy": 0.9328,
+    "financial_context": 0.0149,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.64,
+    "latency_p95_s": 3.36,
+    "n": 134,
+    "omission": 0.0597,
+    "wrong_connection": 0.0
+   },
+   "flagged": 9,
+   "flagged_with_mistake": 4,
+   "mistakes": 12,
+   "previews": {
+    "calls_per_explanation": 1.19,
+    "clean_share": 0.9864,
+    "cost_per_1k": 2.543,
+    "driver_accuracy": 0.9864,
+    "financial_context": 0.0,
+    "hallucination": 0.0,
+    "latency_p50_s": 2.82,
+    "latency_p95_s": 5.1,
+    "n": 147,
+    "omission": 0.0136,
+    "wrong_connection": 0.0
+   }
+  },
+  "phase_b": {
+   "after": {
+    "explanations": {
+     "calls_per_explanation": 1.07,
+     "clean_share": 0.9048,
+     "cost_per_1k": 2.783,
+     "driver_accuracy": 0.8929,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.64,
+     "latency_p95_s": 4.56,
+     "n": 168,
+     "omission": 0.0952,
+     "wrong_connection": 0.0
+    },
+    "previews": {
+     "calls_per_explanation": 1.24,
+     "clean_share": 0.9673,
+     "cost_per_1k": 2.461,
+     "driver_accuracy": 0.9673,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.28,
+     "latency_p95_s": 5.1,
+     "n": 153,
+     "omission": 0.0196,
+     "wrong_connection": 0.0131
+    }
+   },
+   "before": {
+    "explanations": {
+     "calls_per_explanation": 1.07,
+     "clean_share": 0.9048,
+     "cost_per_1k": 2.783,
+     "driver_accuracy": 0.8929,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.64,
+     "latency_p95_s": 4.56,
+     "n": 168,
+     "omission": 0.0952,
+     "wrong_connection": 0.0
+    },
+    "previews": {
+     "calls_per_explanation": 1.24,
+     "clean_share": 0.9608,
+     "cost_per_1k": 2.464,
+     "driver_accuracy": 0.9608,
+     "financial_context": 0.0,
+     "hallucination": 0.0,
+     "latency_p50_s": 2.28,
+     "latency_p95_s": 5.1,
+     "n": 153,
+     "omission": 0.0196,
+     "wrong_connection": 0.0196
+    }
+   },
+   "clean_previews": {
+    "diff": 0.0065,
+    "hi": 0.0196,
+    "lo": 0.0
+   },
+   "omission_previews": {
+    "diff": 0.0,
+    "hi": 0.0,
+    "lo": 0.0
+   },
+   "wrong_connection_previews": {
+    "diff": -0.0065,
+    "hi": 0.0,
+    "lo": -0.0196
+   }
+  },
+  "reviewed_examples": {
+   "ends": 14,
+   "rejected": 18
+  },
+  "reviews_second_half": {
+   "shipped": 27,
+   "v1": 25
+  }
+ },
+ "world": {
+  "companies": 300,
+  "days": 60,
+  "documents": 1873,
+  "earnings_events": 300,
+  "moves": 302,
+  "moves_by_driver": {
+   "comp": 1,
+   "cust": 72,
+   "none": 87,
+   "own": 92,
+   "supp": 0,
+   "theme": 50
+  },
+  "namesakes": 30,
+  "sentences": 11338,
+  "supply_links": 403
+ }
+}

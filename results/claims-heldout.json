@@ -1,0 +1,194 @@
+[
+ {
+  "check": "designs.full.clean_share - designs.llm_only.clean_share >= 0.40",
+  "holds": true,
+  "id": "full_vs_model_alone",
+  "lhs": 0.5382,
+  "rhs": 0.4,
+  "why": "The full system ships far more clean outputs (explanations and previews pooled) than the model alone."
+ },
+ {
+  "check": "designs.full.clean_share >= 0.88",
+  "holds": true,
+  "id": "full_clean_floor",
+  "lhs": 0.9435,
+  "rhs": 0.88,
+  "why": "At least 88% of everything the full system ships has none of the four error classes."
+ },
+ {
+  "check": "designs.full.explanations.hallucination <= 0.02",
+  "holds": true,
+  "id": "explanations_rarely_invent_causes",
+  "lhs": 0.0,
+  "rhs": 0.02,
+  "why": "Hallucinated causes in shipped explanations stay at or below 2%."
+ },
+ {
+  "check": "designs.graph_verified.explanations.hallucination - designs.full.explanations.hallucination >= 0.12",
+  "holds": true,
+  "id": "checker_removes_invented_causes",
+  "lhs": 0.1722,
+  "rhs": 0.12,
+  "why": "The claim checker, not the graph, is what removes invented causes from explanations."
+ },
+ {
+  "check": "designs.graph_raw.previews.wrong_connection - designs.graph_verified.previews.wrong_connection >= 0.30",
+  "holds": true,
+  "id": "verification_cuts_wrong_links",
+  "lhs": 0.4333,
+  "rhs": 0.3,
+  "why": "Verifying edges cuts wrong connections in impact previews by at least 30 points against a raw LLM-built graph."
+ },
+ {
+  "check": "designs.full.previews.wrong_connection <= 0.06",
+  "holds": true,
+  "id": "previews_wrong_links_low",
+  "lhs": 0.01,
+  "rhs": 0.06,
+  "why": "Shipped impact previews have a wrong connection in at most 6% of cases."
+ },
+ {
+  "check": "graph.verified.precision >= 0.93",
+  "holds": true,
+  "id": "graph_precision",
+  "lhs": 0.9682,
+  "rhs": 0.93,
+  "why": "Live supply links in the verified graph are at least 93% correct on the last day."
+ },
+ {
+  "check": "graph.verified.recall >= graph.raw.recall - 0.02",
+  "holds": true,
+  "id": "graph_recall_kept",
+  "lhs": 0.9824,
+  "rhs": 0.9741,
+  "why": "Verification does not buy precision by dropping true links."
+ },
+ {
+  "check": "designs.doc_rag.previews.omission - designs.full.previews.omission >= 0.25",
+  "holds": true,
+  "id": "graph_beats_document_retrieval",
+  "lhs": 0.3466,
+  "rhs": 0.25,
+  "why": "Previews built from the graph omit far fewer exposed suppliers than retrieving the reporter's own documents."
+ },
+ {
+  "check": "designs.doc_rag.explanations.cost_per_1k >= 4 * designs.full.explanations.cost_per_1k",
+  "holds": true,
+  "id": "retrieval_costs_more",
+  "lhs": 22.793,
+  "rhs": 11.104,
+  "why": "Reading documents at question time costs at least 4x more per explanation than reading them once into a graph."
+ },
+ {
+  "check": "designs.full.explanations.driver_accuracy >= 0.85",
+  "holds": true,
+  "id": "driver_accuracy",
+  "lhs": 0.9106,
+  "rhs": 0.85,
+  "why": "The full system names the true driver (or correctly says there is none) for at least 85% of large moves."
+ },
+ {
+  "check": "routing.balanced_extract_fast_write.explanations.clean_share >= routing.balanced_checked.explanations.clean_share - 0.02",
+  "holds": true,
+  "id": "fast_writer_same_quality",
+  "lhs": 0.9139,
+  "rhs": 0.8939,
+  "why": "Behind the checker, a fast writer model matches the balanced one on clean explanations within 2 points."
+ },
+ {
+  "check": "routing.balanced_extract_fast_write.cost_per_1k <= 0.1 * routing.balanced_checked.cost_per_1k",
+  "holds": true,
+  "id": "fast_writer_cost",
+  "lhs": 0.165,
+  "rhs": 0.264,
+  "why": "The fast writer costs at most 10% of the balanced writer per output."
+ },
+ {
+  "check": "routing.balanced_extract_fast_write.explanations.clean_share - routing.frontier_no_checker.explanations.clean_share >= 0.10",
+  "holds": true,
+  "id": "checked_fast_beats_frontier_alone",
+  "lhs": 0.12580000000000002,
+  "rhs": 0.1,
+  "why": "A fast checked writer beats the frontier model without the checker by at least 10 points of clean explanations."
+ },
+ {
+  "check": "stream.changes.no_checker_frontier.ship == 0",
+  "holds": true,
+  "id": "gate_blocks_frontier_without_checker",
+  "lhs": 0.0,
+  "rhs": 0.0,
+  "why": "The regression gate refuses to ship the frontier model without the claim checker."
+ },
+ {
+  "check": "stream.changes.writer_fast.ship == 1",
+  "holds": true,
+  "id": "gate_ships_fast_writer",
+  "lhs": 1.0,
+  "rhs": 1.0,
+  "why": "The regression gate ships the cheaper writer because no error class rises."
+ },
+ {
+  "check": "stream.fix_gate.ship == 1",
+  "holds": true,
+  "id": "mined_fixes_pass_gate",
+  "lhs": 1.0,
+  "rhs": 1.0,
+  "why": "Fixes mined from reviewer decisions and analyst reports pass the gate on the days they were mined from."
+ },
+ {
+  "check": "stream.graph_end_of_b.shipped.precision - stream.graph_end_of_b.v1.precision >= 0.01",
+  "holds": true,
+  "id": "mined_fixes_help_later",
+  "lhs": 0.014100000000000001,
+  "rhs": 0.01,
+  "why": "On the second half of the window (not used for mining) the shipped fixes raise live-link precision by at least 1 point."
+ },
+ {
+  "check": "extraction_methods.reflect.verified.precision - extraction_methods.single.verified.precision <= 0.01",
+  "holds": true,
+  "id": "costly_extraction_buys_nothing_after_verification",
+  "lhs": 0.0,
+  "rhs": 0.01,
+  "why": "Reflection improves raw extraction precision by 10+ points but adds at most 1 point once edges are verified."
+ },
+ {
+  "check": "extraction_methods.reflect.raw.precision - extraction_methods.single.raw.precision >= 0.10",
+  "holds": true,
+  "id": "reflection_helps_raw",
+  "lhs": 0.16760000000000003,
+  "rhs": 0.1,
+  "why": "The reflection pass does help an unverified graph (so the previous claim is not a broken method)."
+ },
+ {
+  "check": "ablations.no_temporal.previews.wrong_connection - designs.full.previews.wrong_connection >= 0.03",
+  "holds": true,
+  "id": "time_matters",
+  "lhs": 0.0467,
+  "rhs": 0.03,
+  "why": "Ignoring when relationships ended adds at least 3 points of wrong connections to previews."
+ },
+ {
+  "check": "ablations.no_review.previews.wrong_connection - designs.full.previews.wrong_connection >= 0.01",
+  "holds": true,
+  "id": "review_matters",
+  "lhs": 0.04,
+  "rhs": 0.01,
+  "why": "Without the review queue for uncertain edges, previews get at least 1 point more wrong connections."
+ },
+ {
+  "check": "scale.naive_reextract_usd_per_day >= 100 * scale.incremental_usd_per_day",
+  "holds": true,
+  "id": "incremental_updates",
+  "lhs": 4.609,
+  "rhs": 2.04,
+  "why": "Updating the graph from new documents only costs at least 100x less per day than re-reading the corpus daily."
+ },
+ {
+  "check": "routing.balanced_extract_fast_write.explanations.latency_p95_s <= 2.5",
+  "holds": true,
+  "id": "latency_fast_route",
+  "lhs": 1.72,
+  "rhs": 2.5,
+  "why": "With the fast writer, 95% of explanations are ready within 2.5 seconds (simulated model latency plus code)."
+ }
+]
